@@ -1,16 +1,6 @@
 {
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-29",
   "data": {
-    "Carhartt": [
-      {
-        "company_name": "Carhartt",
-        "event_type": "Closing",
-        "Title": "Sam’s Club Is Selling Carhartt Gilliam Jackets, a Cozy Layer for Winter Dog Walks - ParadePets",
-        "Link": "https://paradepets.com/shopping/sams-club-carhartt-gilliam-jacket",
-        "Published": "Thu, 26 Nov 2026 15:30:00 GMT",
-        "Summary": "Sam’s Club Is Selling Carhartt Gilliam Jackets, a Cozy Layer for Winter Dog Walks ParadePets"
-      }
-    ],
     "Calvin Klein": [
       {
         "company_name": "Calvin Klein",
@@ -21,17 +11,25 @@
         "Summary": "David Jones owed $250m to Chanel, Calvin Klein and others when it collapsed. What comes next? The Guardian"
       }
     ],
-    "Cricket Wireless": [
+    "Jersey Mike's Subs": [
       {
-        "company_name": "Cricket Wireless",
+        "company_name": "Jersey Mike's Subs",
         "event_type": "Opening",
-        "Title": "Cricket Wireless Opens New Milpitas Store, City Hall Gives Owner David Ali a Shoutout - Hoodline",
-        "Link": "https://hoodline.com/2026/11/cricket-wireless-opens-new-milpitas-store-city-hall-gives-owner-david-ali-a-shoutout/",
-        "Published": "Thu, 26 Nov 2026 16:08:10 GMT",
-        "Summary": "Cricket Wireless Opens New Milpitas Store, City Hall Gives Owner David Ali a Shoutout Hoodline"
+        "Title": "Major international sandwich chain to open first Vancouver location next week - Daily Hive",
+        "Link": "https://dailyhive.com/vancouver/jersey-mikes-vancouver-2026",
+        "Published": "Fri, 27 Nov 2026 14:30:00 GMT",
+        "Summary": "Major international sandwich chain to open first Vancouver location next week Daily Hive"
       }
     ],
     "Jersey Mike's": [
+      {
+        "company_name": "Jersey Mike's",
+        "event_type": "Opening",
+        "Title": "Jersey Mike's opens new London restaurant with ANOTHER coming soon - Yahoo News UK",
+        "Link": "https://uk.news.yahoo.com/jersey-mikes-opens-london-restaurant-050000178.html",
+        "Published": "Sat, 28 Nov 2026 05:00:00 GMT",
+        "Summary": "Jersey Mike's opens new London restaurant with ANOTHER coming soon Yahoo News UK"
+      },
       {
         "company_name": "Jersey Mike's",
         "event_type": "Opening",
@@ -47,32 +45,16 @@
         "event_type": "Opening",
         "Title": "AFCON Qualifiers: Guinea-Bissau Sink Madagascar To Open 3 Points Gap Over Super Eagles - LEADERSHIP Newspapers",
         "Link": "https://leadership.ng/guinea-bissau-sink-madagascar-to-open-three-point-gap-over-super-eagles/",
-        "Published": "Fri, 27 Nov 2026 07:38:03 GMT",
+        "Published": "Sat, 28 Nov 2026 08:22:46 GMT",
         "Summary": "AFCON Qualifiers: Guinea-Bissau Sink Madagascar To Open 3 Points Gap Over Super Eagles LEADERSHIP Newspapers"
       },
       {
         "company_name": "Gap",
         "event_type": "Closing",
-        "Title": "DRC closes gap on Chile as copper exports surge - Mining.com.au",
-        "Link": "https://mining.com.au/drc-copper-exports-surge-chile/",
-        "Published": "Thu, 26 Nov 2026 19:41:37 GMT",
-        "Summary": "DRC closes gap on Chile as copper exports surge Mining.com.au"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Closing Canada’s AI adoption gap starts with talent and AI literacy - BetaKit",
-        "Link": "https://betakit.com/closing-canadas-ai-adoption-gap-starts-with-talent-and-ai-literacy/",
-        "Published": "Thu, 26 Nov 2026 18:03:26 GMT",
-        "Summary": "Closing Canada’s AI adoption gap starts with talent and AI literacy BetaKit"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "NVIDIA Auto Ontology: Closing the Semantic Trust Gap in Agentic SQL and Enterprise Data Governance + Video - Howl.Link",
-        "Link": "https://t.co/d48feOEjMo",
-        "Published": "Fri, 27 Nov 2026 22:38:29 GMT",
-        "Summary": "NVIDIA Auto Ontology: Closing the Semantic Trust Gap in Agentic SQL and Enterprise Data Governance + Video Howl.Link"
+        "Title": "Metro Vancouver rent is still cheaper than last year with gap narrowing - Daily Hive",
+        "Link": "https://dailyhive.com/vancouver/metro-vancouver-rent-cheaper-year-over-year-november-2026",
+        "Published": "Sat, 28 Nov 2026 14:00:00 GMT",
+        "Summary": "Metro Vancouver rent is still cheaper than last year with gap narrowing Daily Hive"
       },
       {
         "company_name": "Gap",
@@ -83,34 +65,14 @@
         "Summary": "Atletismo Sudamericano's approach towards closing the coaching gender gap worldathletics.org"
       }
     ],
-    "Metro by T-Mobile": [
+    "Levi Strauss & Co.": [
       {
-        "company_name": "Metro by T-Mobile",
+        "company_name": "Levi Strauss & Co.",
         "event_type": "Opening",
-        "Title": "Free iPhone, No Contract, No Credit Check: Metro by T-Mobile’s iPhone 16e Deal Is Real - Kotaku",
-        "Link": "https://kotaku.com/free-iphone-no-contract-no-credit-check-metro-by-t-mobiles-iphone-16e-deal-is-real-2001000337",
-        "Published": "Thu, 26 Nov 2026 14:52:33 GMT",
-        "Summary": "Free iPhone, No Contract, No Credit Check: Metro by T-Mobile’s iPhone 16e Deal Is Real Kotaku"
-      }
-    ],
-    "Jersey Mike's Subs": [
-      {
-        "company_name": "Jersey Mike's Subs",
-        "event_type": "Opening",
-        "Title": "Major international sandwich chain to open first Vancouver location next week - Daily Hive",
-        "Link": "https://dailyhive.com/vancouver/jersey-mikes-vancouver-2026",
-        "Published": "Fri, 27 Nov 2026 14:30:00 GMT",
-        "Summary": "Major international sandwich chain to open first Vancouver location next week Daily Hive"
-      }
-    ],
-    "Panera Bread": [
-      {
-        "company_name": "Panera Bread",
-        "event_type": "Opening",
-        "Title": "CLINTON SCOOP: Panera Bread opening in Clinton on December 4th! - The Connecticut Scoop",
-        "Link": "https://www.theconnecticutscoop.com/all-middlesex-county-posts/clinton-scoop-panera-bread-opening-in-clinton-on-december-4th",
-        "Published": "Thu, 26 Nov 2026 02:06:50 GMT",
-        "Summary": "CLINTON SCOOP: Panera Bread opening in Clinton on December 4th! The Connecticut Scoop"
+        "Title": "Levi Strauss & Co. Opens New Store in Agartala, Tripura - Indian Retailer",
+        "Link": "https://www.indianretailer.com/franchisetv/archives/news/levi-strauss-co-opens-new-store-agartala-tripura",
+        "Published": "Sat, 28 Nov 2026 06:09:33 GMT",
+        "Summary": "Levi Strauss & Co. Opens New Store in Agartala, Tripura Indian Retailer"
       }
     ],
     "Popeyes": [
@@ -123,45 +85,7 @@
         "Summary": "RIP to the Divisadero Popeyes, SF’s most unkillable fast-food joint The San Francisco Standard"
       }
     ],
-    "Sam Edelman": [
-      {
-        "company_name": "Sam Edelman",
-        "event_type": "Opening",
-        "Title": "Store Explore: Sam Edelman reveals its largest store in Malaysia - Lifestyle Asia",
-        "Link": "https://www.lifestyleasia.com/kl/style/store-explore-sam-edelman-reveals-its-largest-store-in-malaysia/",
-        "Published": "Thu, 26 Nov 2026 13:30:00 GMT",
-        "Summary": "Store Explore: Sam Edelman reveals its largest store in Malaysia Lifestyle Asia"
-      }
-    ],
-    "SNIPES": [
-      {
-        "company_name": "SNIPES",
-        "event_type": "Closing",
-        "Title": "I-26 crash cleared in Buncombe County; lane remains closed in Henderson County - FOX Carolina News",
-        "Link": "https://www.foxcarolina.com/2026/11/26/thanksgiving-travel-alert-crashes-shut-down-i-26-two-western-nc-counties/",
-        "Published": "Thu, 26 Nov 2026 13:01:00 GMT",
-        "Summary": "I-26 crash cleared in Buncombe County; lane remains closed in Henderson County FOX Carolina News"
-      }
-    ],
-    "The UPS Store": [
-      {
-        "company_name": "The UPS Store",
-        "event_type": "Opening",
-        "Title": "UPS Store cuts ribbon in Xenia - The Xenia Gazette",
-        "Link": "https://www.xeniagazette.com/2026/11/26/ups-store-cuts-ribbon-in-xenia/",
-        "Published": "Thu, 26 Nov 2026 14:24:00 GMT",
-        "Summary": "UPS Store cuts ribbon in Xenia The Xenia Gazette"
-      }
-    ],
     "Tumbles": [
-      {
-        "company_name": "Tumbles",
-        "event_type": "Opening",
-        "Title": "Nasdaq tumbles, Nvidia slides as Trump opens new tariff battle with 14 trading partners - The Financial Express",
-        "Link": "https://www.financialexpress.com/market/global-markets/nasdaq-tumbles-nvidia-slides-as-trump-opens-new-tariff-battle-with-14-trading-partners/4394087/",
-        "Published": "Thu, 26 Nov 2026 01:43:07 GMT",
-        "Summary": "Nasdaq tumbles, Nvidia slides as Trump opens new tariff battle with 14 trading partners The Financial Express"
-      },
       {
         "company_name": "Tumbles",
         "event_type": "Closing",
@@ -171,14 +95,14 @@
         "Summary": "Stock Market Closing Today, Nov 27: Sensex tumbles 989 points to end at 83,339; Nifty loses 277 points to close at 25,607 ET Now"
       }
     ],
-    "Vans": [
+    "Vanderbilt's": [
       {
-        "company_name": "Vans",
-        "event_type": "Opening",
-        "Title": "How to open bank vaults guide in GTA 6: How to break in, best armor truck routes and all Big Bank Jobs locations - escorenews.com",
-        "Link": "https://escorenews.com/en/article/82995-how-to-open-bank-vaults-guide-in-gta-6-how-to-break-in-best-armor-truck-routes-and-all-big-bank-jobs-locations",
-        "Published": "Thu, 26 Nov 2026 13:40:00 GMT",
-        "Summary": "How to open bank vaults guide in GTA 6: How to break in, best armor truck routes and all Big Bank Jobs locations escorenews.com"
+        "company_name": "Vanderbilt's",
+        "event_type": "Closing",
+        "Title": "No. 7 Tennessee beats Vanderbilt 26-12, closing in on hosting a CFP game at Neyland - Medicine Hat News",
+        "Link": "https://medicinehatnews.com/sports/national-sports/2026/11/28/no-7-tennessee-beats-vanderbilt-26-12-closing-in-on-hosting-a-cfp-game-at-neyland/",
+        "Published": "Sun, 29 Nov 2026 03:43:59 GMT",
+        "Summary": "No. 7 Tennessee beats Vanderbilt 26-12, closing in on hosting a CFP game at Neyland Medicine Hat News"
       }
     ]
   }
