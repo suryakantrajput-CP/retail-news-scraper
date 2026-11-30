@@ -1,24 +1,30 @@
 {
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-11-30",
   "data": {
-    "Calvin Klein": [
+    "Gap": [
       {
-        "company_name": "Calvin Klein",
+        "company_name": "Gap",
         "event_type": "Closing",
-        "Title": "David Jones owed $250m to Chanel, Calvin Klein and others when it collapsed. What comes next? - The Guardian",
-        "Link": "https://www.theguardian.com/business/2026/nov/28/david-jones-owed-250m-to-chanel-calvin-klein-and-others-when-it-collapsed-what-comes-next",
-        "Published": "Fri, 27 Nov 2026 23:02:00 GMT",
-        "Summary": "David Jones owed $250m to Chanel, Calvin Klein and others when it collapsed. What comes next? The Guardian"
-      }
-    ],
-    "Jersey Mike's Subs": [
+        "Title": "Climate change shifts mycotoxin risks: Feed testing alone may not be enough - All about feed",
+        "Link": "https://www.foodagribusiness.world/feed/closing-the-knowledge-gap-in-mycotoxin-risk-management",
+        "Published": "Sun, 29 Nov 2026 07:30:00 GMT",
+        "Summary": "Climate change shifts mycotoxin risks: Feed testing alone may not be enough All about feed"
+      },
       {
-        "company_name": "Jersey Mike's Subs",
-        "event_type": "Opening",
-        "Title": "Major international sandwich chain to open first Vancouver location next week - Daily Hive",
-        "Link": "https://dailyhive.com/vancouver/jersey-mikes-vancouver-2026",
-        "Published": "Fri, 27 Nov 2026 14:30:00 GMT",
-        "Summary": "Major international sandwich chain to open first Vancouver location next week Daily Hive"
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "COSTEP leader: Advanced manufacturing, value-added logistics key to closing South Texas income gap - Rio Grande Guardian",
+        "Link": "https://riograndeguardian.com/stories/costep-leader-advanced-manufacturing-value-added-logistics-key-to-closing-south-texas-income-gap,92016",
+        "Published": "Sun, 29 Nov 2026 01:23:14 GMT",
+        "Summary": "COSTEP leader: Advanced manufacturing, value-added logistics key to closing South Texas income gap Rio Grande Guardian"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Metro Vancouver rent is still cheaper than last year with gap narrowing - Daily Hive",
+        "Link": "https://dailyhive.com/vancouver/metro-vancouver-rent-cheaper-year-over-year-november-2026",
+        "Published": "Sat, 28 Nov 2026 14:00:00 GMT",
+        "Summary": "Metro Vancouver rent is still cheaper than last year with gap narrowing Daily Hive"
       }
     ],
     "Jersey Mike's": [
@@ -29,53 +35,17 @@
         "Link": "https://uk.news.yahoo.com/jersey-mikes-opens-london-restaurant-050000178.html",
         "Published": "Sat, 28 Nov 2026 05:00:00 GMT",
         "Summary": "Jersey Mike's opens new London restaurant with ANOTHER coming soon Yahoo News UK"
-      },
-      {
-        "company_name": "Jersey Mike's",
-        "event_type": "Opening",
-        "Title": "American sandwich chain announces grand opening of first Vancouver location - Vancouver Is Awesome",
-        "Link": "https://www.vancouverisawesome.com/food-and-drink/american-sandwich-chain-announces-grand-opening-of-first-vancouver-location-13062256",
-        "Published": "Fri, 27 Nov 2026 00:15:00 GMT",
-        "Summary": "American sandwich chain announces grand opening of first Vancouver location Vancouver Is Awesome"
-      }
-    ],
-    "Gap": [
-      {
-        "company_name": "Gap",
-        "event_type": "Opening",
-        "Title": "AFCON Qualifiers: Guinea-Bissau Sink Madagascar To Open 3 Points Gap Over Super Eagles - LEADERSHIP Newspapers",
-        "Link": "https://leadership.ng/guinea-bissau-sink-madagascar-to-open-three-point-gap-over-super-eagles/",
-        "Published": "Sat, 28 Nov 2026 08:22:46 GMT",
-        "Summary": "AFCON Qualifiers: Guinea-Bissau Sink Madagascar To Open 3 Points Gap Over Super Eagles LEADERSHIP Newspapers"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Metro Vancouver rent is still cheaper than last year with gap narrowing - Daily Hive",
-        "Link": "https://dailyhive.com/vancouver/metro-vancouver-rent-cheaper-year-over-year-november-2026",
-        "Published": "Sat, 28 Nov 2026 14:00:00 GMT",
-        "Summary": "Metro Vancouver rent is still cheaper than last year with gap narrowing Daily Hive"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Atletismo Sudamericano's approach towards closing the coaching gender gap - worldathletics.org",
-        "Link": "https://worldathletics.org/women-in-athletics/news/atletismo-sudamericano-closing-coaching-gender-gap",
-        "Published": "Fri, 27 Nov 2026 11:25:39 GMT",
-        "Summary": "Atletismo Sudamericano's approach towards closing the coaching gender gap worldathletics.org"
-      }
-    ],
-    "Levi Strauss & Co.": [
-      {
-        "company_name": "Levi Strauss & Co.",
-        "event_type": "Opening",
-        "Title": "Levi Strauss & Co. Opens New Store in Agartala, Tripura - Indian Retailer",
-        "Link": "https://www.indianretailer.com/franchisetv/archives/news/levi-strauss-co-opens-new-store-agartala-tripura",
-        "Published": "Sat, 28 Nov 2026 06:09:33 GMT",
-        "Summary": "Levi Strauss & Co. Opens New Store in Agartala, Tripura Indian Retailer"
       }
     ],
     "Popeyes": [
+      {
+        "company_name": "Popeyes",
+        "event_type": "Closing",
+        "Title": "Down Goes a Legend: Divisadero Popeyes Reportedly Shutters For Good - SFist",
+        "Link": "https://sfist.com/2026/11/28/down-goes-a-legend-divisadero-popeyes-reportedly-shutters-for-good/",
+        "Published": "Sat, 28 Nov 2026 20:59:25 GMT",
+        "Summary": "Down Goes a Legend: Divisadero Popeyes Reportedly Shutters For Good SFist"
+      },
       {
         "company_name": "Popeyes",
         "event_type": "Closing",
@@ -85,24 +55,24 @@
         "Summary": "RIP to the Divisadero Popeyes, SF’s most unkillable fast-food joint The San Francisco Standard"
       }
     ],
-    "Tumbles": [
+    "Shoe Carnival": [
       {
-        "company_name": "Tumbles",
-        "event_type": "Closing",
-        "Title": "Stock Market Closing Today, Nov 27: Sensex tumbles 989 points to end at 83,339; Nifty loses 277 points to close at 25,607 - ET Now",
-        "Link": "https://www.etnownews.com/markets/stock-market-closing-today-nov-27-sensex-tumbles-989-points-to-end-at-83339-nifty-loses-277-points-to-close-at-25607-article-156575148",
-        "Published": "Fri, 27 Nov 2026 10:14:34 GMT",
-        "Summary": "Stock Market Closing Today, Nov 27: Sensex tumbles 989 points to end at 83,339; Nifty loses 277 points to close at 25,607 ET Now"
+        "company_name": "Shoe Carnival",
+        "event_type": "Opening",
+        "Title": "Black Friday 2024: Chicago-area store and mall hours for the holiday shopping rush - SSBCrack",
+        "Link": "https://news.ssbcrack.com/black-friday-2024-chicago-area-store-and-mall-hours-for-the-holiday-shopping-rush/",
+        "Published": "Sat, 28 Nov 2026 12:03:12 GMT",
+        "Summary": "Black Friday 2024: Chicago-area store and mall hours for the holiday shopping rush SSBCrack"
       }
     ],
     "Vanderbilt's": [
       {
         "company_name": "Vanderbilt's",
         "event_type": "Closing",
-        "Title": "No. 7 Tennessee beats Vanderbilt 26-12, closing in on hosting a CFP game at Neyland - Medicine Hat News",
-        "Link": "https://medicinehatnews.com/sports/national-sports/2026/11/28/no-7-tennessee-beats-vanderbilt-26-12-closing-in-on-hosting-a-cfp-game-at-neyland/",
-        "Published": "Sun, 29 Nov 2026 03:43:59 GMT",
-        "Summary": "No. 7 Tennessee beats Vanderbilt 26-12, closing in on hosting a CFP game at Neyland Medicine Hat News"
+        "Title": "No. 7 Tennessee beats Vanderbilt 26-12, closing in on hosting a CFP game at Neyland - ABC News - Breaking News, Latest News and Videos",
+        "Link": "https://abcnews.com/amp/Sports/wireStory/7-tennessee-beats-vanderbilt-26-12-closing-hosting-138508220",
+        "Published": "Sun, 29 Nov 2026 03:39:00 GMT",
+        "Summary": "No. 7 Tennessee beats Vanderbilt 26-12, closing in on hosting a CFP game at Neyland ABC News - Breaking News, Latest News and Videos"
       }
     ]
   }
