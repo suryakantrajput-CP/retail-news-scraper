@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-02",
   "data": {
-    "Disney Store": [
+    "Brandy Melville": [
       {
-        "company_name": "Disney Store",
+        "company_name": "Brandy Melville",
         "event_type": "Opening",
-        "Title": "Is This a Hint That the NEW Disney BoardWalk Store Is Opening Soon? - AllEars.Net",
-        "Link": "https://allears.net/2026/11/30/is-this-a-hint-that-the-new-disney-boardwalk-store-is-opening-soon/",
-        "Published": "Mon, 30 Nov 2026 15:59:03 GMT",
-        "Summary": "Is This a Hint That the NEW Disney BoardWalk Store Is Opening Soon? AllEars.Net"
+        "Title": "My Very Strange Visit to the Brandy Melville Café - Bon Appétit: Recipes, Cooking, Entertaining, Restaurants | Bon Appétit",
+        "Link": "https://www.bonappetit.com/story/brandy-melville-st-george-cafe-tanya-bush",
+        "Published": "Wed, 02 Dec 2026 11:00:00 GMT",
+        "Summary": "My Very Strange Visit to the Brandy Melville Café Bon Appétit: Recipes, Cooking, Entertaining, Restaurants | Bon Appétit"
       }
     ],
     "Eyemart Express": [
@@ -21,6 +21,52 @@
         "Summary": "Eyemart Express to Open First Greenville Location December 18, Offering Same-Day Glasses and Eye Exams Greenville Chronicle"
       }
     ],
+    "Jersey Mike's": [
+      {
+        "company_name": "Jersey Mike's",
+        "event_type": "Opening",
+        "Title": "Four New Businesses Coming to Sayreville, Including Jersey Mike's Subs, Starbucks, and Panera Bread at Riverton - TAPinto",
+        "Link": "https://www.tapinto.net/towns/raritan-bay/sections/business-and-finance/articles/four-new-businesses-coming-to-sayreville-including-jersey-mike-s-subs-starbucks-and-panera-bread-at-riverton",
+        "Published": "Tue, 01 Dec 2026 16:19:13 GMT",
+        "Summary": "Four New Businesses Coming to Sayreville, Including Jersey Mike's Subs, Starbucks, and Panera Bread at Riverton TAPinto"
+      }
+    ],
+    "Jersey Mike's Subs": [
+      {
+        "company_name": "Jersey Mike's Subs",
+        "event_type": "Opening",
+        "Title": "Four New Businesses Coming to Sayreville, Including Jersey Mike's Subs, Starbucks, and Panera Bread at Riverton - TAPinto",
+        "Link": "https://www.tapinto.net/towns/raritan-bay/sections/business-and-finance/articles/four-new-businesses-coming-to-sayreville-including-jersey-mike-s-subs-starbucks-and-panera-bread-at-riverton",
+        "Published": "Tue, 01 Dec 2026 16:19:13 GMT",
+        "Summary": "Four New Businesses Coming to Sayreville, Including Jersey Mike's Subs, Starbucks, and Panera Bread at Riverton TAPinto"
+      }
+    ],
+    "Disney Store": [
+      {
+        "company_name": "Disney Store",
+        "event_type": "Opening",
+        "Title": "Limited Edition Anastasia Disney Designer Doll Coming Soon Ahead of Film's 30th Anniversary - WDW News Today",
+        "Link": "https://wdwnt.com/2026/12/limited-edition-anastasia-disney-designer-doll-coming-soon-ahead-of-films-30th-anniversary/",
+        "Published": "Wed, 02 Dec 2026 17:10:41 GMT",
+        "Summary": "Limited Edition Anastasia Disney Designer Doll Coming Soon Ahead of Film's 30th Anniversary WDW News Today"
+      },
+      {
+        "company_name": "Disney Store",
+        "event_type": "Opening",
+        "Title": "Disney Opens New Character Warehouse Location Selling Disney World Parks Merchandise at Steep Discounts - Mickey Visit",
+        "Link": "https://mickeyvisit.com/new-disney-warehouse-major-discounts-december-1-2026/",
+        "Published": "Tue, 01 Dec 2026 18:51:10 GMT",
+        "Summary": "Disney Opens New Character Warehouse Location Selling Disney World Parks Merchandise at Steep Discounts Mickey Visit"
+      },
+      {
+        "company_name": "Disney Store",
+        "event_type": "Opening",
+        "Title": "Is This a Hint That the NEW Disney BoardWalk Store Is Opening Soon? - AllEars.Net",
+        "Link": "https://allears.net/2026/11/30/is-this-a-hint-that-the-new-disney-boardwalk-store-is-opening-soon/",
+        "Published": "Mon, 30 Nov 2026 15:59:03 GMT",
+        "Summary": "Is This a Hint That the NEW Disney BoardWalk Store Is Opening Soon? AllEars.Net"
+      }
+    ],
     "Metro by T-Mobile": [
       {
         "company_name": "Metro by T-Mobile",
@@ -31,76 +77,152 @@
         "Summary": "The Stew: Restaurant news bites for 12.1.26 Richmond BizSense"
       }
     ],
-    "Mr. Hero": [
+    "Panera Bread": [
       {
-        "company_name": "Mr. Hero",
-        "event_type": "Closing",
-        "Title": "DOST-I ADVOCATES FOOD SAFETY IN ALL SECTORS IN THE REGION - Science PH",
-        "Link": "https://science.ph/articles/dost-i-advocates-food-safety-in-all-sectors-in-the-region?category=nuclear",
-        "Published": "Mon, 30 Nov 2026 00:16:29 GMT",
-        "Summary": "DOST-I ADVOCATES FOOD SAFETY IN ALL SECTORS IN THE REGION Science PH"
-      }
-    ],
-    "Popeyes": [
-      {
-        "company_name": "Popeyes",
+        "company_name": "Panera Bread",
         "event_type": "Opening",
-        "Title": "Costco, Whataburger among projects reshaping Smokey Park Highway - 828 News Now",
-        "Link": "https://828newsnow.com/news/228822-costco-whataburger-among-projects-reshaping-smokey-park-highway/",
-        "Published": "Sun, 29 Nov 2026 15:03:36 GMT",
-        "Summary": "Costco, Whataburger among projects reshaping Smokey Park Highway 828 News Now"
-      }
-    ],
-    "Toyo Tire": [
+        "Title": "Opening date set for new Panera Bread in Clinton at Indian River Shops - Stamford Advocate",
+        "Link": "https://www.stamfordadvocate.com/food/article/panera-bread-clinton-opening-22558380.php",
+        "Published": "Tue, 01 Dec 2026 22:41:31 GMT",
+        "Summary": "Opening date set for new Panera Bread in Clinton at Indian River Shops Stamford Advocate"
+      },
       {
-        "company_name": "Toyo Tire",
-        "event_type": "Closing",
-        "Title": "Toyo Tire (TSE:5105) Stock Trades At A Discount As Its 179% Run Continues - Yahoo Finance",
-        "Link": "https://finance.yahoo.com/markets/stocks/articles/toyo-tire-tse-5105-stock-100853797.html",
-        "Published": "Sun, 29 Nov 2026 10:08:53 GMT",
-        "Summary": "Toyo Tire (TSE:5105) Stock Trades At A Discount As Its 179% Run Continues Yahoo Finance"
+        "company_name": "Panera Bread",
+        "event_type": "Opening",
+        "Title": "Four New Businesses Coming to Sayreville, Including Jersey Mike's Subs, Starbucks, and Panera Bread at Riverton - TAPinto",
+        "Link": "https://www.tapinto.net/towns/raritan-bay/sections/business-and-finance/articles/four-new-businesses-coming-to-sayreville-including-jersey-mike-s-subs-starbucks-and-panera-bread-at-riverton",
+        "Published": "Tue, 01 Dec 2026 16:19:13 GMT",
+        "Summary": "Four New Businesses Coming to Sayreville, Including Jersey Mike's Subs, Starbucks, and Panera Bread at Riverton TAPinto"
       }
     ],
     "Gap": [
       {
         "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Closing the skills visibility gap - Chief Learning Officer",
-        "Link": "https://www.chieflearningofficer.com/2026/12/01/closing-the-skills-visibility-gap/",
-        "Published": "Tue, 01 Dec 2026 07:00:00 GMT",
-        "Summary": "Closing the skills visibility gap Chief Learning Officer"
+        "event_type": "Opening",
+        "Title": "2026 World Aquatics Swimming Championships: Claire Curzan, Van Mathias and U.S. mixed medley relay break world records on Day 2 - Yahoo Sports",
+        "Link": "https://sports.yahoo.com/olympics/article/2026-world-aquatics-swimming-championships-claire-curzan-van-mathias-and-us-mixed-medley-relay-break-world-records-on-day-2-141701931.html",
+        "Published": "Wed, 02 Dec 2026 14:17:01 GMT",
+        "Summary": "2026 World Aquatics Swimming Championships: Claire Curzan, Van Mathias and U.S. mixed medley relay break world records on Day 2 Yahoo Sports"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Opening",
+        "Title": "Nifty faces gap-down start as crude oil prices and US yields rise - TradingView",
+        "Link": "https://www.tradingview.com/news/moodys:8c2cefb0fae79:0-nifty-faces-gap-down-start-as-crude-oil-prices-and-us-yields-rise/",
+        "Published": "Wed, 02 Dec 2026 03:44:00 GMT",
+        "Summary": "Nifty faces gap-down start as crude oil prices and US yields rise TradingView"
       },
       {
         "company_name": "Gap",
         "event_type": "Closing",
-        "Title": "Closing the marine knowledge-action gap: China's indispensable role - China Daily",
-        "Link": "https://www.chinadaily.com.cn/a/202612/01/WS6b0e4c49e4b03ebf8519fa47.html",
-        "Published": "Tue, 01 Dec 2026 04:25:43 GMT",
-        "Summary": "Closing the marine knowledge-action gap: China's indispensable role China Daily"
+        "Title": "Checkmarx CEO Sandeep Johri on ‘closing the widening risk gap’ for cybersecurity - qz.com",
+        "Link": "https://qz.com/checkmarx-ceo-on-closing-risk-gap-cybersecurity",
+        "Published": "Wed, 02 Dec 2026 14:48:29 GMT",
+        "Summary": "Checkmarx CEO Sandeep Johri on ‘closing the widening risk gap’ for cybersecurity qz.com"
       },
       {
         "company_name": "Gap",
         "event_type": "Closing",
-        "Title": "Climate change shifts mycotoxin risks: Feed testing alone may not be enough - All about feed",
-        "Link": "https://www.foodagribusiness.world/feed/closing-the-knowledge-gap-in-mycotoxin-risk-management",
-        "Published": "Sun, 29 Nov 2026 07:30:00 GMT",
-        "Summary": "Climate change shifts mycotoxin risks: Feed testing alone may not be enough All about feed"
+        "Title": "America’s religious gender gap is closing - SRN News",
+        "Link": "https://srnnews.com/americas-religious-gender-gap-is-closing-2/",
+        "Published": "Wed, 02 Dec 2026 13:05:44 GMT",
+        "Summary": "America’s religious gender gap is closing SRN News"
       },
       {
         "company_name": "Gap",
         "event_type": "Closing",
-        "Title": "COSTEP leader: Advanced manufacturing, value-added logistics key to closing South Texas income gap - Rio Grande Guardian",
-        "Link": "https://riograndeguardian.com/stories/costep-leader-advanced-manufacturing-value-added-logistics-key-to-closing-south-texas-income-gap,92016",
-        "Published": "Sun, 29 Nov 2026 01:23:14 GMT",
-        "Summary": "COSTEP leader: Advanced manufacturing, value-added logistics key to closing South Texas income gap Rio Grande Guardian"
+        "Title": "America’s religious gender gap is closing - SRN News",
+        "Link": "https://srnnews.com/audio-news/americas-religious-gender-gap-is-closing/",
+        "Published": "Wed, 02 Dec 2026 12:54:39 GMT",
+        "Summary": "America’s religious gender gap is closing SRN News"
       },
       {
         "company_name": "Gap",
         "event_type": "Closing",
-        "Title": "Is WhatsApp Evolution Closing the Gap with Telegram? - Innovation Village",
-        "Link": "https://innovation-village.com/is-whatsapp-evolution-closing-the-gap-with-telegram/",
-        "Published": "Mon, 30 Nov 2026 20:09:08 GMT",
-        "Summary": "Is WhatsApp Evolution Closing the Gap with Telegram? Innovation Village"
+        "Title": "Brevard Public Schools considers school closures due to budget gap - WFTV",
+        "Link": "https://www.wftv.com/news/brevard-public-schools-considers-school-closures-due-budget-gap/32f4e388-dc5b-4fd9-b8f0-0c6471a21060/",
+        "Published": "Wed, 02 Dec 2026 12:22:45 GMT",
+        "Summary": "Brevard Public Schools considers school closures due to budget gap WFTV"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Closing the gap between performative and real psychological safety - HRZone",
+        "Link": "https://hrzone.com/performative-versus-real-psychological-safety/",
+        "Published": "Wed, 02 Dec 2026 10:44:45 GMT",
+        "Summary": "Closing the gap between performative and real psychological safety HRZone"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Navigating AI, Closing The Trust Gap With LSports - iGamingFuture",
+        "Link": "https://igamingfuture.com/navigating-ai-closing-the-trust-gap-with-lsports/",
+        "Published": "Wed, 02 Dec 2026 08:00:56 GMT",
+        "Summary": "Navigating AI, Closing The Trust Gap With LSports iGamingFuture"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Closing the gap between discovery and care – December 2026 - Healthcare Today",
+        "Link": "https://healthcaretoday.com/article/closing-the-gap-between-discovery-and-care-december-2026",
+        "Published": "Wed, 02 Dec 2026 07:10:48 GMT",
+        "Summary": "Closing the gap between discovery and care – December 2026 Healthcare Today"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Closing the AI investment risk-value gap - IBM",
+        "Link": "https://www.ibm.com/think/leadership/the-phantom-roi/closing-the-ai-investment-gap",
+        "Published": "Wed, 02 Dec 2026 00:09:26 GMT",
+        "Summary": "Closing the AI investment risk-value gap IBM"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Closing the Gap in Lung Cancer Screening and Countering Stigma - CancerNetwork",
+        "Link": "https://www.cancernetwork.com/view/closing-the-gap-in-lung-cancer-screening-and-countering-stigma",
+        "Published": "Tue, 01 Dec 2026 22:07:31 GMT",
+        "Summary": "Closing the Gap in Lung Cancer Screening and Countering Stigma CancerNetwork"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Closing The Practice-readiness Gap In The AI Era - Legal 500",
+        "Link": "https://www.legal500.com/intelligence/united-states/strategy/closing-the-practice-readiness-gap-in-the-ai-era",
+        "Published": "Tue, 01 Dec 2026 22:03:24 GMT",
+        "Summary": "Closing The Practice-readiness Gap In The AI Era Legal 500"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Closing Mexico’s Major Auto Insurance Gap With AI - Mexico Business News",
+        "Link": "https://mexicobusiness.news/automotive/news/closing-mexicos-major-auto-insurance-gap-ai",
+        "Published": "Tue, 01 Dec 2026 19:33:11 GMT",
+        "Summary": "Closing Mexico’s Major Auto Insurance Gap With AI Mexico Business News"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Updated NFL DPOY Odds After Week 12 – Simmons, Warner Closing Gap on Anderson - Sports Betting Dime",
+        "Link": "https://www.sportsbettingdime.com/news/nfl/updated-nfl-dpoy-odds-after-week-12-simmons-warner-closing-gap-on-anderson/",
+        "Published": "Tue, 01 Dec 2026 18:44:22 GMT",
+        "Summary": "Updated NFL DPOY Odds After Week 12 – Simmons, Warner Closing Gap on Anderson Sports Betting Dime"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Three COPs and a moving horizon: Closing the accountability gap - Forests News, Center for International Forestry Research",
+        "Link": "https://www.forestsnews.org/165808/three-cops-accountability-gap",
+        "Published": "Tue, 01 Dec 2026 01:00:00 GMT",
+        "Summary": "Three COPs and a moving horizon: Closing the accountability gap Forests News, Center for International Forestry Research"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Scanlan says he's closing gap on Beriont as secretary of state election looms - WMUR",
+        "Link": "https://www.wmur.com/article/nh-sec-of-state-gap-democratic-challenger-election/74566587",
+        "Published": "Mon, 30 Nov 2026 23:24:00 GMT",
+        "Summary": "Scanlan says he's closing gap on Beriont as secretary of state election looms WMUR"
       },
       {
         "company_name": "Gap",
@@ -113,42 +235,10 @@
       {
         "company_name": "Gap",
         "event_type": "Closing",
-        "Title": "St. Peter meets graduation targets, falls short in closing achievement gap - Southernminn.com",
-        "Link": "https://www.southernminn.com/townnews/school/st-peter-meets-graduation-targets-falls-short-in-closing-achievement-gap/article_2af610b5-442f-436a-b034-8363873229f0.html",
-        "Published": "Mon, 30 Nov 2026 18:57:00 GMT",
-        "Summary": "St. Peter meets graduation targets, falls short in closing achievement gap Southernminn.com"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "As loyalty and payments converge, are we finally closing the ‘customer identity gap’? - The Drum",
-        "Link": "https://www.thedrum.com/news/as-loyalty-and-payments-converge-are-we-finally-closing-the-customer-identity-gap",
-        "Published": "Mon, 30 Nov 2026 16:57:10 GMT",
-        "Summary": "As loyalty and payments converge, are we finally closing the ‘customer identity gap’? The Drum"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "ClassDojo Webinar Alert: Closing the Family Engagement Gap - StreetInsider",
-        "Link": "https://www.streetinsider.com/PRNewswire/ClassDojo+Webinar+Alert%3A+Closing+the+Family+Engagement+Gap/27411928.html",
-        "Published": "Mon, 30 Nov 2026 14:19:34 GMT",
-        "Summary": "ClassDojo Webinar Alert: Closing the Family Engagement Gap StreetInsider"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
         "Title": "Paying a Premium Rather Than Closing the Gap: Hard Constraints on Restructuring the Ex-China Heavy Rare Earth Supply Chain [SMM Analysis] - Shanghai Metals Market",
         "Link": "https://news.metal.com/newscontent/VZXQMVIO6EKXWZV2XIHVRGVGFZ6GOZQDHMOTC4A-paying-a-premium-rather-than-closing-the-gap-hard-constraints-on-restructuring-the-ex-china-heavy-rare-earth-supply-chain-smm-analysis",
         "Published": "Mon, 30 Nov 2026 12:05:00 GMT",
         "Summary": "Paying a Premium Rather Than Closing the Gap: Hard Constraints on Restructuring the Ex-China Heavy Rare Earth Supply Chain [SMM Analysis] Shanghai Metals Market"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Closing the AI Skills Gap: Neysa's Approach to Talent and Workforce Development - Analytics Insight",
-        "Link": "https://www.analyticsinsight.net/interview/closing-the-ai-skills-gap-neysas-approach-to-talent-and-workforce-development",
-        "Published": "Mon, 30 Nov 2026 10:45:00 GMT",
-        "Summary": "Closing the AI Skills Gap: Neysa's Approach to Talent and Workforce Development Analytics Insight"
       },
       {
         "company_name": "Gap",
@@ -165,14 +255,96 @@
         "Link": "https://impactalpha.com/closing-the-wealth-gap-depends-on-parents-seeing-themselves-as-investors/",
         "Published": "Mon, 30 Nov 2026 10:06:57 GMT",
         "Summary": "Closing the wealth gap depends on parents seeing themselves as investors ImpactAlpha"
+      }
+    ],
+    "Standard Optical": [
+      {
+        "company_name": "Standard Optical",
+        "event_type": "Closing",
+        "Title": "As Beam Expanders Evolve, the Transition from Passive Optics to Engineered Subsystems Unfolds - Photonics Spectra",
+        "Link": "https://www.photonics.com/Articles/As-Beam-Expanders-Evolve-the-Transition-from/p5/a72555",
+        "Published": "Tue, 01 Dec 2026 07:00:00 GMT",
+        "Summary": "As Beam Expanders Evolve, the Transition from Passive Optics to Engineered Subsystems Unfolds Photonics Spectra"
+      }
+    ],
+    "Stuart Weitzman": [
+      {
+        "company_name": "Stuart Weitzman",
+        "event_type": "Opening",
+        "Title": "Stuart Weitzman Under Caleres’ Leadership: Four Store Openings a Year and a Retail Push - Modaes",
+        "Link": "https://www.modaes.com/global/companies/stuart-weitzman-under-caleres-leadership-four-store-openings-a-year-and-a-focus-on-retail",
+        "Published": "Tue, 01 Dec 2026 07:11:00 GMT",
+        "Summary": "Stuart Weitzman Under Caleres’ Leadership: Four Store Openings a Year and a Retail Push Modaes"
       },
       {
-        "company_name": "Gap",
+        "company_name": "Stuart Weitzman",
+        "event_type": "Opening",
+        "Title": "After 40 Years, Stuart Weitzman Is Embracing Its New Era - WWD",
+        "Link": "https://wwd.com/footwear-news/shoe-features/stuart-weitzman-milestone-executive-interview-future-growth-1239469442/",
+        "Published": "Mon, 30 Nov 2026 16:10:13 GMT",
+        "Summary": "After 40 Years, Stuart Weitzman Is Embracing Its New Era WWD"
+      }
+    ],
+    "Steve Madden": [
+      {
+        "company_name": "Steve Madden",
         "event_type": "Closing",
-        "Title": "Dr. Hanan calls for global focus on closing 10-year health span gap - The Peninsula Qatar",
-        "Link": "https://thepeninsulaqatar.com/article/30/11/2026/dr-hanan-calls-for-global-focus-on-closing-10-year-health-span-gap",
-        "Published": "Mon, 30 Nov 2026 05:19:17 GMT",
-        "Summary": "Dr. Hanan calls for global focus on closing 10-year health span gap The Peninsula Qatar"
+        "Title": "Rockdale Winter Wonderland festival and parade to bring road closures Saturday - KXXV",
+        "Link": "https://www.kxxv.com/news/local-news/rockdale-winter-wonderland-festival-and-parade-to-bring-road-closures-saturday",
+        "Published": "Wed, 02 Dec 2026 14:05:00 GMT",
+        "Summary": "Rockdale Winter Wonderland festival and parade to bring road closures Saturday KXXV"
+      },
+      {
+        "company_name": "Steve Madden",
+        "event_type": "Closing",
+        "Title": "Christmas in Cameron parade brings road closures and parking restrictions to downtown Thursday - KXXV",
+        "Link": "https://www.kxxv.com/news/local-news/christmas-in-cameron-parade-brings-road-closures-and-parking-restrictions-to-downtown-thursday",
+        "Published": "Wed, 02 Dec 2026 13:22:19 GMT",
+        "Summary": "Christmas in Cameron parade brings road closures and parking restrictions to downtown Thursday KXXV"
+      },
+      {
+        "company_name": "Steve Madden",
+        "event_type": "Closing",
+        "Title": "Blake Shelton’s Oklahoma restaurant is closing, City of Tishomingo says - News On 6",
+        "Link": "https://www.newson6.com/arts-culture/blake-shelton-ole-red-tishomingo-closing",
+        "Published": "Wed, 02 Dec 2026 12:53:43 GMT",
+        "Summary": "Blake Shelton’s Oklahoma restaurant is closing, City of Tishomingo says News On 6"
+      },
+      {
+        "company_name": "Steve Madden",
+        "event_type": "Closing",
+        "Title": "Herriman pipeline project to bring road closures as Southwest Valley prepares for population growth - FOX 13 News Utah",
+        "Link": "https://www.fox13now.com/news/local-news/salt-lake-county/herriman-pipeline-project-to-bring-road-closures-as-southwest-valley-prepares-for-population-growth",
+        "Published": "Wed, 02 Dec 2026 00:34:38 GMT",
+        "Summary": "Herriman pipeline project to bring road closures as Southwest Valley prepares for population growth FOX 13 News Utah"
+      },
+      {
+        "company_name": "Steve Madden",
+        "event_type": "Closing",
+        "Title": "Major Kansas City highway closures to overlap as Roy Blunt Luminary Park construction begins - KSHB 41 Kansas City",
+        "Link": "https://www.kshb.com/news/local-news/major-kansas-city-highway-closures-to-overlap-as-roy-blunt-luminary-park-construction-begins",
+        "Published": "Tue, 01 Dec 2026 23:46:00 GMT",
+        "Summary": "Major Kansas City highway closures to overlap as Roy Blunt Luminary Park construction begins KSHB 41 Kansas City"
+      }
+    ],
+    "Vanderbilt's": [
+      {
+        "company_name": "Vanderbilt's",
+        "event_type": "Opening",
+        "Title": "Soccer: Three Takeaways from Vanderbilt’s 3-1 Sweet 16 Triumph over Florida State - The Vanderbilt Hustler",
+        "Link": "https://vanderbilthustler.com/2026/11/30/soccer-three-takeaways-from-vanderbilts-3-1-sweet-sixteen-triumph-over-florida-state/",
+        "Published": "Tue, 01 Dec 2026 08:11:06 GMT",
+        "Summary": "Soccer: Three Takeaways from Vanderbilt’s 3-1 Sweet 16 Triumph over Florida State The Vanderbilt Hustler"
+      }
+    ],
+    "Waldorf Astoria Hotels & Resorts": [
+      {
+        "company_name": "Waldorf Astoria Hotels & Resorts",
+        "event_type": "Closing",
+        "Title": "Hilton Luxury Sets the Stage for 2027 with Landmark Openings and Culture-Rich Experiences - Hospitality Net",
+        "Link": "https://www.hospitalitynet.org/news/4135775/hilton-luxury-sets-the-stage-for-2027-with-landmark-openings-and-culture-rich-experiences",
+        "Published": "Tue, 01 Dec 2026 12:19:43 GMT",
+        "Summary": "Hilton Luxury Sets the Stage for 2027 with Landmark Openings and Culture-Rich Experiences Hospitality Net"
       }
     ],
     "Tumbles": [
@@ -185,22 +357,22 @@
         "Summary": "Nifty plunges 3% in closing auction on F&O expiry; Bank Nifty also tumbles FlipItMoney"
       }
     ],
-    "Vanderbilt's": [
+    "World Market": [
       {
-        "company_name": "Vanderbilt's",
+        "company_name": "World Market",
         "event_type": "Opening",
-        "Title": "Soccer: Three Takeaways from Vanderbilt’s 3-1 Sweet 16 Triumph over Florida State - The Vanderbilt Hustler",
-        "Link": "https://vanderbilthustler.com/2026/11/30/soccer-three-takeaways-from-vanderbilts-3-1-sweet-sixteen-triumph-over-florida-state/",
-        "Published": "Tue, 01 Dec 2026 08:11:06 GMT",
-        "Summary": "Soccer: Three Takeaways from Vanderbilt’s 3-1 Sweet 16 Triumph over Florida State The Vanderbilt Hustler"
+        "Title": "Italian market to open sixth N.J. location in Toms River. Here’s what we know. - NJ.com",
+        "Link": "https://www.nj.com/business/2026/12/italian-market-to-open-6th-nj-location-heres-what-we-know.html",
+        "Published": "Wed, 02 Dec 2026 18:26:00 GMT",
+        "Summary": "Italian market to open sixth N.J. location in Toms River. Here’s what we know. NJ.com"
       },
       {
-        "company_name": "Vanderbilt's",
-        "event_type": "Closing",
-        "Title": "No. 7 Tennessee beats Vanderbilt 26-12, closing in on hosting a CFP game at Neyland - ABC News - Breaking News, Latest News and Videos",
-        "Link": "https://abcnews.com/amp/Sports/wireStory/7-tennessee-beats-vanderbilt-26-12-closing-hosting-138508220",
-        "Published": "Sun, 29 Nov 2026 03:39:00 GMT",
-        "Summary": "No. 7 Tennessee beats Vanderbilt 26-12, closing in on hosting a CFP game at Neyland ABC News - Breaking News, Latest News and Videos"
+        "company_name": "World Market",
+        "event_type": "Opening",
+        "Title": "Livoti's Market to Open at Toms River Bellcrest Plaza - Wisevoter",
+        "Link": "https://wisevoter.com/world/us/nj/toms-river/2026/12/01/livotis-old-world-market-toms-river-bellcrest",
+        "Published": "Tue, 01 Dec 2026 15:39:38 GMT",
+        "Summary": "Livoti's Market to Open at Toms River Bellcrest Plaza Wisevoter"
       }
     ],
     "WSS": [
@@ -208,8 +380,8 @@
         "company_name": "WSS",
         "event_type": "Closing",
         "Title": "Major Sporting Goods Giant Shuts Down 134 Stores - TipHero",
-        "Link": "https://tiphero.com/major-sporting-goods-giant-shuts-down-134-stores",
-        "Published": "Mon, 30 Nov 2026 18:50:41 GMT",
+        "Link": "https://tiphero.com/major-sporting-goods-giant-shuts-down-134-stores/amp/",
+        "Published": "Mon, 30 Nov 2026 18:50:42 GMT",
         "Summary": "Major Sporting Goods Giant Shuts Down 134 Stores TipHero"
       },
       {
@@ -219,6 +391,14 @@
         "Link": "https://ats.io/matchup/college-basketball/se-missouri-st-redhawks-vs-wichita-st-shockers-prediction-30-11-2026/",
         "Published": "Mon, 30 Nov 2026 13:49:51 GMT",
         "Summary": "SE Missouri St vs Wichita St Prediction | Nov. 30, 2026 ATS.io"
+      },
+      {
+        "company_name": "WSS",
+        "event_type": "Closing",
+        "Title": "78-year-old sporting goods giant closes 134 stores across multiple chains - شبكة تواصل الإخبارية",
+        "Link": "https://twaslnews1.twaslnews.com/8538397/",
+        "Published": "Mon, 30 Nov 2026 11:40:52 GMT",
+        "Summary": "78-year-old sporting goods giant closes 134 stores across multiple chains شبكة تواصل الإخبارية"
       }
     ]
   }
