@@ -1,6 +1,16 @@
 {
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "data": {
+    "Boost Mobile": [
+      {
+        "company_name": "Boost Mobile",
+        "event_type": "Opening",
+        "Title": "TVNZ to enter mobile market fray as Boost Mobile delays launch - Reseller News",
+        "Link": "https://www.reseller.co.nz/article/4255918/tvnz-to-enter-mobile-market-fray-as-boost-mobile-goes-live.html",
+        "Published": "Thu, 03 Dec 2026 03:25:35 GMT",
+        "Summary": "TVNZ to enter mobile market fray as Boost Mobile delays launch Reseller News"
+      }
+    ],
     "Brandy Melville": [
       {
         "company_name": "Brandy Melville",
@@ -11,78 +21,52 @@
         "Summary": "My Very Strange Visit to the Brandy Melville Café Bon Appétit: Recipes, Cooking, Entertaining, Restaurants | Bon Appétit"
       }
     ],
-    "Consumer Cellular": [
+    "Boucheron": [
       {
-        "company_name": "Consumer Cellular",
-        "event_type": "Opening",
-        "Title": "Consumer Cellular opens store in Katy - Katy Times",
-        "Link": "https://katytimes.com/stories/consumer-cellular-opens-store-in-katy,183811",
-        "Published": "Tue, 01 Dec 2026 22:24:00 GMT",
-        "Summary": "Consumer Cellular opens store in Katy Katy Times"
+        "company_name": "Boucheron",
+        "event_type": "Closing",
+        "Title": "Han So-hee Steps Into Boucheron's Winter - PAP Magazine",
+        "Link": "https://www.pap-magazine.com/en/article/han-so-hee-boucheron-winter-in-paris-grand-hyatt-seoul",
+        "Published": "Thu, 03 Dec 2026 00:00:00 GMT",
+        "Summary": "Han So-hee Steps Into Boucheron's Winter PAP Magazine"
       }
     ],
-    "Boost Mobile": [
+    "Cricket Wireless": [
       {
-        "company_name": "Boost Mobile",
+        "company_name": "Cricket Wireless",
         "event_type": "Opening",
-        "Title": "TVNZ to enter mobile market fray as Boost Mobile delays launch - Reseller News",
-        "Link": "https://www.reseller.co.nz/article/4255918/tvnz-to-enter-mobile-market-fray-as-boost-mobile-goes-live.html",
-        "Published": "Thu, 03 Dec 2026 03:25:35 GMT",
-        "Summary": "TVNZ to enter mobile market fray as Boost Mobile delays launch Reseller News"
-      },
+        "Title": "New Coffee, Nut Shop Sets Grand Opening In Worcester: Here's When - Patch",
+        "Link": "https://patch.com/massachusetts/worcester/new-coffee-nut-shop-sets-grand-opening-worcester-heres-when",
+        "Published": "Wed, 02 Dec 2026 15:33:55 GMT",
+        "Summary": "New Coffee, Nut Shop Sets Grand Opening In Worcester: Here's When Patch"
+      }
+    ],
+    "Carhartt": [
       {
-        "company_name": "Boost Mobile",
+        "company_name": "Carhartt",
         "event_type": "Closing",
-        "Title": "Ryke's Bakery closing Grand Rapids location - NewsBreak: Local News & Alerts",
-        "Link": "https://www.newsbreak.com/13-on-your-side-524574/5040047940704-ryke-s-bakery-closing-grand-rapids-location",
-        "Published": "Tue, 01 Dec 2026 07:25:27 GMT",
-        "Summary": "Ryke's Bakery closing Grand Rapids location NewsBreak: Local News & Alerts"
+        "Title": "Carhartt’s Filson-Inspired, Heavy-Duty Duffel Is Way Below Retail - Gear Patrol",
+        "Link": "https://www.gearpatrol.com/deals/carhartt-55l-nylon-heavy-haul-utility-duffel/",
+        "Published": "Wed, 02 Dec 2026 17:43:13 GMT",
+        "Summary": "Carhartt’s Filson-Inspired, Heavy-Duty Duffel Is Way Below Retail Gear Patrol"
       }
     ],
     "Disney Store": [
       {
         "company_name": "Disney Store",
         "event_type": "Opening",
-        "Title": "Disney Opens New Character Warehouse Location Selling Disney World Parks Merchandise at Steep Discounts - Mickey Visit",
-        "Link": "https://mickeyvisit.com/new-disney-warehouse-major-discounts-december-1-2026/",
-        "Published": "Tue, 01 Dec 2026 18:51:10 GMT",
-        "Summary": "Disney Opens New Character Warehouse Location Selling Disney World Parks Merchandise at Steep Discounts Mickey Visit"
-      }
-    ],
-    "HCA Healthcare": [
-      {
-        "company_name": "HCA Healthcare",
-        "event_type": "Closing",
-        "Title": "Deals tracker: Allegheny Health Network to acquire St. Clair Health - Modern Healthcare News",
-        "Link": "https://www.modernhealthcare.com/mergers-acquisitions/mh-healthcare-deals-live-updates/",
-        "Published": "Wed, 02 Dec 2026 08:00:00 GMT",
-        "Summary": "Deals tracker: Allegheny Health Network to acquire St. Clair Health Modern Healthcare News"
-      }
-    ],
-    "Guardian Pharmacy": [
-      {
-        "company_name": "Guardian Pharmacy",
-        "event_type": "Opening",
-        "Title": "Guardian Pharmacy opens new locations in Alabama and Texas By Investing.com - Investing.com India",
-        "Link": "https://in.investing.com/news/stock-market-news/guardian-pharmacy-opens-new-locations-in-alabama-and-texas-93CH-5738894",
-        "Published": "Thu, 03 Dec 2026 21:52:26 GMT",
-        "Summary": "Guardian Pharmacy opens new locations in Alabama and Texas By Investing.com Investing.com India"
+        "Title": "Limited Edition Anastasia Disney Designer Doll Coming Soon Ahead of Film's 30th Anniversary - WDW News Today",
+        "Link": "https://wdwnt.com/2026/12/limited-edition-anastasia-disney-designer-doll-coming-soon-ahead-of-films-30th-anniversary/",
+        "Published": "Wed, 02 Dec 2026 17:10:41 GMT",
+        "Summary": "Limited Edition Anastasia Disney Designer Doll Coming Soon Ahead of Film's 30th Anniversary WDW News Today"
       },
       {
-        "company_name": "Guardian Pharmacy",
+        "company_name": "Disney Store",
         "event_type": "Opening",
-        "Title": "Guardian Pharmacy opens new locations in Alabama and Texas By Investing.com - Investing.com Canada",
-        "Link": "https://ca.investing.com/news/stock-market-news/guardian-pharmacy-opens-new-locations-in-alabama-and-texas-93CH-4994362",
-        "Published": "Thu, 03 Dec 2026 21:47:11 GMT",
-        "Summary": "Guardian Pharmacy opens new locations in Alabama and Texas By Investing.com Investing.com Canada"
-      },
-      {
-        "company_name": "Guardian Pharmacy",
-        "event_type": "Opening",
-        "Title": "Guardian Pharmacy opens new locations in Alabama and Texas - StreetInsider",
-        "Link": "https://www.streetinsider.com/Corporate+News/Guardian+Pharmacy+opens+new+locations+in+Alabama+and+Texas/27434986.html",
-        "Published": "Thu, 03 Dec 2026 21:33:54 GMT",
-        "Summary": "Guardian Pharmacy opens new locations in Alabama and Texas StreetInsider"
+        "Title": "'The Muppet Christmas Carol' BaubleBar Ear Headbands Coming Soon to Disney Store - WDW News Today",
+        "Link": "https://wdwnt.com/2026/12/muppet-christmas-carol-baublebar-ear-headbands-coming-soon-to-disney-store/",
+        "Published": "Fri, 04 Dec 2026 00:06:35 GMT",
+        "Summary": "'The Muppet Christmas Carol' BaubleBar Ear Headbands Coming Soon to Disney Store WDW News Today"
       }
     ],
     "Joss & Main": [
@@ -95,15 +79,25 @@
         "Summary": "Wayfair to open first Washington D.C.-area store in 2028 Chain Store Age"
       }
     ],
-    "Jersey Mike's Subs": [
+    "Guardian Pharmacy": [
       {
-        "company_name": "Jersey Mike's Subs",
+        "company_name": "Guardian Pharmacy",
         "event_type": "Opening",
-        "Title": "Four New Businesses Coming to Sayreville, Including Jersey Mike's Subs, Starbucks, and Panera Bread at Riverton - TAPinto",
-        "Link": "https://www.tapinto.net/towns/raritan-bay/sections/business-and-finance/articles/four-new-businesses-coming-to-sayreville-including-jersey-mike-s-subs-starbucks-and-panera-bread-at-riverton",
-        "Published": "Tue, 01 Dec 2026 16:19:13 GMT",
-        "Summary": "Four New Businesses Coming to Sayreville, Including Jersey Mike's Subs, Starbucks, and Panera Bread at Riverton TAPinto"
+        "Title": "Guardian Pharmacy opens new locations in Alabama and Texas By Investing.com - Investing.com UK",
+        "Link": "https://uk.investing.com/news/stock-market-news/guardian-pharmacy-opens-new-locations-in-alabama-and-texas-93CH-5017437",
+        "Published": "Thu, 03 Dec 2026 21:42:00 GMT",
+        "Summary": "Guardian Pharmacy opens new locations in Alabama and Texas By Investing.com Investing.com UK"
       },
+      {
+        "company_name": "Guardian Pharmacy",
+        "event_type": "Opening",
+        "Title": "Guardian Pharmacy opens new locations in Alabama and Texas - StreetInsider",
+        "Link": "https://www.streetinsider.com/Corporate+News/Guardian+Pharmacy+opens+new+locations+in+Alabama+and+Texas/27434986.html",
+        "Published": "Thu, 03 Dec 2026 21:33:45 GMT",
+        "Summary": "Guardian Pharmacy opens new locations in Alabama and Texas StreetInsider"
+      }
+    ],
+    "Jersey Mike's Subs": [
       {
         "company_name": "Jersey Mike's Subs",
         "event_type": "Opening",
@@ -111,6 +105,14 @@
         "Link": "https://patch.com/connecticut/stratford/jersey-mike-s-subs-sets-opening-date-stratford",
         "Published": "Thu, 03 Dec 2026 18:34:39 GMT",
         "Summary": "Jersey Mike's Subs Sets Opening Date In Stratford Patch"
+      },
+      {
+        "company_name": "Jersey Mike's Subs",
+        "event_type": "Opening",
+        "Title": "Jersey Mike’s Subs plans new location in Johnstown - WTAJ",
+        "Link": "https://www.wtaj.com/news/the-tribune-democrat/jersey-mikes-subs-plans-new-location-in-johnstown/",
+        "Published": "Thu, 03 Dec 2026 18:16:36 GMT",
+        "Summary": "Jersey Mike’s Subs plans new location in Johnstown WTAJ"
       },
       {
         "company_name": "Jersey Mike's Subs",
@@ -141,18 +143,18 @@
       {
         "company_name": "Jersey Mike's",
         "event_type": "Opening",
-        "Title": "Four New Businesses Coming to Sayreville, Including Jersey Mike's Subs, Starbucks, and Panera Bread at Riverton - TAPinto",
-        "Link": "https://www.tapinto.net/towns/raritan-bay/sections/business-and-finance/articles/four-new-businesses-coming-to-sayreville-including-jersey-mike-s-subs-starbucks-and-panera-bread-at-riverton",
-        "Published": "Tue, 01 Dec 2026 16:19:13 GMT",
-        "Summary": "Four New Businesses Coming to Sayreville, Including Jersey Mike's Subs, Starbucks, and Panera Bread at Riverton TAPinto"
-      },
-      {
-        "company_name": "Jersey Mike's",
-        "event_type": "Opening",
         "Title": "Jersey Mike's Subs Sets Opening Date In Stratford - Patch",
         "Link": "https://patch.com/connecticut/stratford/jersey-mike-s-subs-sets-opening-date-stratford",
         "Published": "Thu, 03 Dec 2026 18:34:39 GMT",
         "Summary": "Jersey Mike's Subs Sets Opening Date In Stratford Patch"
+      },
+      {
+        "company_name": "Jersey Mike's",
+        "event_type": "Opening",
+        "Title": "Jersey Mike’s Subs plans new location in Johnstown - WTAJ",
+        "Link": "https://www.wtaj.com/news/the-tribune-democrat/jersey-mikes-subs-plans-new-location-in-johnstown/",
+        "Published": "Thu, 03 Dec 2026 18:16:36 GMT",
+        "Summary": "Jersey Mike’s Subs plans new location in Johnstown WTAJ"
       },
       {
         "company_name": "Jersey Mike's",
@@ -171,6 +173,24 @@
         "Summary": "Jersey Mike's Subs slated to open location in Richland Township The Tribune-Democrat"
       }
     ],
+    "Levi Strauss & Co.": [
+      {
+        "company_name": "Levi Strauss & Co.",
+        "event_type": "Closing",
+        "Title": "Iconic American company closing down its business after 30 years in South Africa - BusinessTech",
+        "Link": "https://businesstech.co.za/news/business/887781/iconic-american-company-closing-down-its-business-after-30-years-in-south-africa/",
+        "Published": "Fri, 04 Dec 2026 11:31:13 GMT",
+        "Summary": "Iconic American company closing down its business after 30 years in South Africa BusinessTech"
+      },
+      {
+        "company_name": "Levi Strauss & Co.",
+        "event_type": "Closing",
+        "Title": "Shein and Temu are why Levi’s plant in Cape Town is closing, says Sactwu - Business Day",
+        "Link": "https://www.businessday.co.za/news/2026-12-04-sactwu-blames-shein-and-temu-for-levis-plant-shutdown/",
+        "Published": "Fri, 04 Dec 2026 03:00:00 GMT",
+        "Summary": "Shein and Temu are why Levi’s plant in Cape Town is closing, says Sactwu Business Day"
+      }
+    ],
     "One Medical": [
       {
         "company_name": "One Medical",
@@ -181,14 +201,42 @@
         "Summary": "Amazon Paid $18 a Share for One Medical; Stock Up 174% FourWeekMBA"
       }
     ],
-    "Metro by T-Mobile": [
+    "Quest Diagnostics": [
       {
-        "company_name": "Metro by T-Mobile",
-        "event_type": "Opening",
-        "Title": "The Stew: Restaurant news bites for 12.1.26 - Richmond BizSense",
-        "Link": "https://richmondbizsense.com/2026/12/01/the-stew-restaurant-news-bites-for-12-1-26/",
-        "Published": "Tue, 01 Dec 2026 07:00:22 GMT",
-        "Summary": "The Stew: Restaurant news bites for 12.1.26 Richmond BizSense"
+        "company_name": "Quest Diagnostics",
+        "event_type": "Closing",
+        "Title": "Toms River Senior Center December Calendar: Christmas Party, Lunch and Learn and Holiday Closures - Shore News Network",
+        "Link": "https://www.shorenewsnetwork.com/toms-river-senior-center-december-calendar-christmas-party-lunch-and-learn-and-holiday-closures/",
+        "Published": "Thu, 03 Dec 2026 20:04:00 GMT",
+        "Summary": "Toms River Senior Center December Calendar: Christmas Party, Lunch and Learn and Holiday Closures Shore News Network"
+      }
+    ],
+    "Quiznos": [
+      {
+        "company_name": "Quiznos",
+        "event_type": "Closing",
+        "Title": "The nostalgic 90s fast food chain diners still can’t quit despite hundreds of closures: ‘God-tier’ - New York Post",
+        "Link": "https://nypost.com/2026/12/02/lifestyle/the-nostalgic-90s-fast-food-chain-diners-still-cant-quit-despite-hundreds-of-closures-god-tier/",
+        "Published": "Wed, 02 Dec 2026 15:05:00 GMT",
+        "Summary": "The nostalgic 90s fast food chain diners still can’t quit despite hundreds of closures: ‘God-tier’ New York Post"
+      },
+      {
+        "company_name": "Quiznos",
+        "event_type": "Closing",
+        "Title": "The nostalgic 90s fast food chain diners still can’t quit despite hundreds of closures: ‘God-tier’ - New York Post",
+        "Link": "https://nypost.com/2026/12/02/lifestyle/the-nostalgic-90s-fast-food-chain-diners-still-cant-quit-despite-hundreds-of-closures-god-tier/?utm_campaign=nypost&utm_medium=referral",
+        "Published": "Wed, 02 Dec 2026 15:05:00 GMT",
+        "Summary": "The nostalgic 90s fast food chain diners still can’t quit despite hundreds of closures: ‘God-tier’ New York Post"
+      }
+    ],
+    "Sam Edelman": [
+      {
+        "company_name": "Sam Edelman",
+        "event_type": "Closing",
+        "Title": "Caleres (CAL) Q3 2026 Earnings Call Transcript - The Globe and Mail",
+        "Link": "https://www.theglobeandmail.com/investing/markets/markets-news/motley/9131967/caleres-cal-q3-2026-earnings-call-transcript/",
+        "Published": "Fri, 04 Dec 2026 00:12:57 GMT",
+        "Summary": "Caleres (CAL) Q3 2026 Earnings Call Transcript The Globe and Mail"
       }
     ],
     "Shoe Carnival": [
@@ -199,44 +247,6 @@
         "Link": "https://lbbonline.com/news/shoe-station-doner-something-for-everyone",
         "Published": "Wed, 02 Dec 2026 17:26:38 GMT",
         "Summary": "Shoe Station Reimagines Santa’s Reindeer as Shoe-Loving Personalities — LBB LBB - Little Black Book"
-      }
-    ],
-    "Panera Bread": [
-      {
-        "company_name": "Panera Bread",
-        "event_type": "Opening",
-        "Title": "Opening date set for new Panera Bread in Clinton at Indian River Shops - CTPost",
-        "Link": "https://www.ctpost.com/food/article/panera-bread-clinton-opening-22558380.php",
-        "Published": "Tue, 01 Dec 2026 23:59:12 GMT",
-        "Summary": "Opening date set for new Panera Bread in Clinton at Indian River Shops CTPost"
-      },
-      {
-        "company_name": "Panera Bread",
-        "event_type": "Opening",
-        "Title": "Four New Businesses Coming to Sayreville, Including Jersey Mike's Subs, Starbucks, and Panera Bread at Riverton - TAPinto",
-        "Link": "https://www.tapinto.net/towns/raritan-bay/sections/business-and-finance/articles/four-new-businesses-coming-to-sayreville-including-jersey-mike-s-subs-starbucks-and-panera-bread-at-riverton",
-        "Published": "Tue, 01 Dec 2026 16:19:13 GMT",
-        "Summary": "Four New Businesses Coming to Sayreville, Including Jersey Mike's Subs, Starbucks, and Panera Bread at Riverton TAPinto"
-      }
-    ],
-    "Standard Optical": [
-      {
-        "company_name": "Standard Optical",
-        "event_type": "Closing",
-        "Title": "As Beam Expanders Evolve, the Transition from Passive Optics to Engineered Subsystems Unfolds - Photonics Spectra",
-        "Link": "https://www.photonics.com/Articles/As-Beam-Expanders-Evolve-the-Transition-from/p5/a72555",
-        "Published": "Tue, 01 Dec 2026 07:00:00 GMT",
-        "Summary": "As Beam Expanders Evolve, the Transition from Passive Optics to Engineered Subsystems Unfolds Photonics Spectra"
-      }
-    ],
-    "Stuart Weitzman": [
-      {
-        "company_name": "Stuart Weitzman",
-        "event_type": "Opening",
-        "Title": "Stuart Weitzman Under Caleres’ Leadership: Four Store Openings a Year and a Retail Push - Modaes",
-        "Link": "https://www.modaes.com/global/companies/stuart-weitzman-under-caleres-leadership-four-store-openings-a-year-and-a-focus-on-retail",
-        "Published": "Tue, 01 Dec 2026 07:11:00 GMT",
-        "Summary": "Stuart Weitzman Under Caleres’ Leadership: Four Store Openings a Year and a Retail Push Modaes"
       }
     ],
     "Gap": [
@@ -292,17 +302,9 @@
         "company_name": "Gap",
         "event_type": "Closing",
         "Title": "America’s religious gender gap is closing - SRN News",
-        "Link": "https://srnnews.com/americas-religious-gender-gap-is-closing-2/",
-        "Published": "Wed, 02 Dec 2026 13:05:44 GMT",
+        "Link": "https://srnnews.com/audio-news/americas-religious-gender-gap-is-closing/",
+        "Published": "Wed, 02 Dec 2026 12:54:39 GMT",
         "Summary": "America’s religious gender gap is closing SRN News"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Brevard Public Schools considers school closures due to budget gap - WFTV",
-        "Link": "https://www.wftv.com/news/brevard-public-schools-considers-school-closures-due-budget-gap/32f4e388-dc5b-4fd9-b8f0-0c6471a21060/",
-        "Published": "Wed, 02 Dec 2026 12:22:45 GMT",
-        "Summary": "Brevard Public Schools considers school closures due to budget gap WFTV"
       },
       {
         "company_name": "Gap",
@@ -323,6 +325,14 @@
       {
         "company_name": "Gap",
         "event_type": "Closing",
+        "Title": "Closing the gap between discovery and care – December 2026 - Healthcare Today",
+        "Link": "https://healthcaretoday.com/article/closing-the-gap-between-discovery-and-care-december-2026",
+        "Published": "Wed, 02 Dec 2026 07:10:48 GMT",
+        "Summary": "Closing the gap between discovery and care – December 2026 Healthcare Today"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
         "Title": "Closing the AI investment risk-value gap - IBM",
         "Link": "https://www.ibm.com/think/leadership/the-phantom-roi/closing-the-ai-investment-gap",
         "Published": "Wed, 02 Dec 2026 00:09:26 GMT",
@@ -331,42 +341,10 @@
       {
         "company_name": "Gap",
         "event_type": "Closing",
-        "Title": "Closing the Gap in Lung Cancer Screening and Countering Stigma - CancerNetwork",
-        "Link": "https://www.cancernetwork.com/view/closing-the-gap-in-lung-cancer-screening-and-countering-stigma",
-        "Published": "Tue, 01 Dec 2026 22:07:31 GMT",
-        "Summary": "Closing the Gap in Lung Cancer Screening and Countering Stigma CancerNetwork"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Closing The Practice-readiness Gap In The AI Era - Legal 500",
-        "Link": "https://www.legal500.com/intelligence/united-states/strategy/closing-the-practice-readiness-gap-in-the-ai-era",
-        "Published": "Tue, 01 Dec 2026 22:03:24 GMT",
-        "Summary": "Closing The Practice-readiness Gap In The AI Era Legal 500"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Updated NFL DPOY Odds After Week 12 – Simmons, Warner Closing Gap on Anderson - Sports Betting Dime",
-        "Link": "https://www.sportsbettingdime.com/news/nfl/updated-nfl-dpoy-odds-after-week-12-simmons-warner-closing-gap-on-anderson/",
-        "Published": "Tue, 01 Dec 2026 18:42:00 GMT",
-        "Summary": "Updated NFL DPOY Odds After Week 12 – Simmons, Warner Closing Gap on Anderson Sports Betting Dime"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Closing the skills visibility gap - Chief Learning Officer",
-        "Link": "https://www.chieflearningofficer.com/2026/12/01/closing-the-skills-visibility-gap/",
-        "Published": "Tue, 01 Dec 2026 07:00:00 GMT",
-        "Summary": "Closing the skills visibility gap Chief Learning Officer"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Three COPs and a moving horizon: Closing the accountability gap - Forests News, Center for International Forestry Research",
-        "Link": "https://www.forestsnews.org/165808/three-cops-accountability-gap",
-        "Published": "Tue, 01 Dec 2026 01:00:00 GMT",
-        "Summary": "Three COPs and a moving horizon: Closing the accountability gap Forests News, Center for International Forestry Research"
+        "Title": "Armstrong presents 2027-29 executive budget, calling for more property tax relief, closing general fund gap - North Dakota Office of the Governor (.gov)",
+        "Link": "https://www.governor.nd.gov/news/armstrong-presents-2027-29-executive-budget-calling-more-property-tax-relief-closing-general",
+        "Published": "Thu, 03 Dec 2026 22:45:00 GMT",
+        "Summary": "Armstrong presents 2027-29 executive budget, calling for more property tax relief, closing general fund gap North Dakota Office of the Governor (.gov)"
       },
       {
         "company_name": "Gap",
@@ -407,24 +385,68 @@
         "Link": "https://www.latimes.com/opinion/story/2026-12-03/xavier-becerra-rural-early-childhood-education",
         "Published": "Thu, 03 Dec 2026 11:09:00 GMT",
         "Summary": "Contributor: Becerra's legacy can begin with closing the rural gap in early childhood education Los Angeles Times"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Man City punishments latest as ‘most likely outcome’ for appeal revealed after closing gap to Arsenal - London Evening Standard",
+        "Link": "https://www.standard.co.uk/sport/football/man-city-punishments-latest-appeal-outcome-arsenal-fc-b1306744.html",
+        "Published": "Fri, 04 Dec 2026 08:26:44 GMT",
+        "Summary": "Man City punishments latest as ‘most likely outcome’ for appeal revealed after closing gap to Arsenal London Evening Standard"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Closing the skills gap: How mid-sized organisations can build data resilience without a big team - ITWeb Africa",
+        "Link": "https://itweb.africa/article/closing-the-skills-gap-how-mid-sized-organisations-can-build-data-resilience-without-a-big-team/JBwEr7n3j1aM6Db2",
+        "Published": "Fri, 04 Dec 2026 07:55:13 GMT",
+        "Summary": "Closing the skills gap: How mid-sized organisations can build data resilience without a big team ITWeb Africa"
+      }
+    ],
+    "Stuart Weitzman": [
+      {
+        "company_name": "Stuart Weitzman",
+        "event_type": "Closing",
+        "Title": "Caleres' Q3 earnings rise, but retailer trims profit outlook on softer demand - The Business Journals",
+        "Link": "https://www.bizjournals.com/stlouis/news/2026/12/03/caleres-third-quarter-earnings-famous-footwear.html",
+        "Published": "Thu, 03 Dec 2026 20:32:00 GMT",
+        "Summary": "Caleres' Q3 earnings rise, but retailer trims profit outlook on softer demand The Business Journals"
+      },
+      {
+        "company_name": "Stuart Weitzman",
+        "event_type": "Closing",
+        "Title": "Caleres Earnings Call Shows Profit Gains Amid Caution - TipRanks",
+        "Link": "https://www.tipranks.com/news/company-announcements/caleres-earnings-call-shows-profit-gains-amid-caution",
+        "Published": "Fri, 04 Dec 2026 00:13:09 GMT",
+        "Summary": "Caleres Earnings Call Shows Profit Gains Amid Caution TipRanks"
       }
     ],
     "Tumbles": [
       {
         "company_name": "Tumbles",
         "event_type": "Closing",
-        "Title": "Closing Market Update: Canola tumbles, U.S. grains, oilseeds mixed | December 3, 2026 - The Western Producer",
-        "Link": "https://www.producer.com/video/closing-market-update-canola-tumbles-u-s-grains-oilseeds-mixed-december-3-2026/",
-        "Published": "Thu, 03 Dec 2026 20:39:52 GMT",
-        "Summary": "Closing Market Update: Canola tumbles, U.S. grains, oilseeds mixed | December 3, 2026 The Western Producer"
+        "Title": "Closing Market Update: Canola tumbles, U.S. grains, oilseeds mixed | December 3, 2026 - Farmtario",
+        "Link": "https://farmtario.com/video/closing-market-update-canola-tumbles-u-s-grains-oilseeds-mixed-december-3-2026/",
+        "Published": "Thu, 03 Dec 2026 20:47:05 GMT",
+        "Summary": "Closing Market Update: Canola tumbles, U.S. grains, oilseeds mixed | December 3, 2026 Farmtario"
       },
       {
         "company_name": "Tumbles",
         "event_type": "Closing",
-        "Title": "ICE Closing Review: Canola tumbles Thursday - The Western Producer",
-        "Link": "https://www.producer.com/market-update/ice-closing-review-canola-tumbles-thursday/",
-        "Published": "Thu, 03 Dec 2026 20:35:54 GMT",
-        "Summary": "ICE Closing Review: Canola tumbles Thursday The Western Producer"
+        "Title": "ICE Closing Review: Canola tumbles Thursday - Alberta Farmer Express",
+        "Link": "https://www.albertafarmexpress.ca/market-update/ice-closing-review-canola-tumbles-thursday/",
+        "Published": "Thu, 03 Dec 2026 20:25:53 GMT",
+        "Summary": "ICE Closing Review: Canola tumbles Thursday Alberta Farmer Express"
+      }
+    ],
+    "Westin Hotels & Resorts": [
+      {
+        "company_name": "Westin Hotels & Resorts",
+        "event_type": "Closing",
+        "Title": "Sheraton Raleigh to Undergo Transformative Renovation, Reopening as Westin Raleigh Downtown in Spring 2028 - Hospitality Net",
+        "Link": "https://www.hospitalitynet.org/announcement/41015537/sheraton-raleigh-to-undergo-transformative-renovation-reopening-as-westin-raleigh-downtown-in-spring-2028",
+        "Published": "Thu, 03 Dec 2026 08:44:12 GMT",
+        "Summary": "Sheraton Raleigh to Undergo Transformative Renovation, Reopening as Westin Raleigh Downtown in Spring 2028 Hospitality Net"
       }
     ],
     "Wayfair": [
@@ -437,24 +459,30 @@
         "Summary": "Wayfair to open first Washington D.C.-area store in 2028 Chain Store Age"
       }
     ],
-    "Waldorf Astoria Hotels & Resorts": [
+    "Whole Earth Provision Co": [
       {
-        "company_name": "Waldorf Astoria Hotels & Resorts",
-        "event_type": "Closing",
-        "Title": "Hilton Luxury Sets the Stage for 2027 with Landmark Openings and Culture-Rich Experiences - Hospitality Net",
-        "Link": "https://www.hospitalitynet.org/news/4135775/hilton-luxury-sets-the-stage-for-2027-with-landmark-openings-and-culture-rich-experiences",
-        "Published": "Tue, 01 Dec 2026 12:19:43 GMT",
-        "Summary": "Hilton Luxury Sets the Stage for 2027 with Landmark Openings and Culture-Rich Experiences Hospitality Net"
-      }
-    ],
-    "Westin Hotels & Resorts": [
+        "company_name": "Whole Earth Provision Co",
+        "event_type": "Opening",
+        "Title": "Whole Earth Provision Co. to shutter first store in Dallas after 35 years - The Business Journals",
+        "Link": "https://www.bizjournals.com/dallas/news/2026/12/03/whole-earth-provision-mockingbird-lane-to-close.html",
+        "Published": "Thu, 03 Dec 2026 20:45:00 GMT",
+        "Summary": "Whole Earth Provision Co. to shutter first store in Dallas after 35 years The Business Journals"
+      },
       {
-        "company_name": "Westin Hotels & Resorts",
+        "company_name": "Whole Earth Provision Co",
         "event_type": "Closing",
-        "Title": "Sheraton Raleigh to Undergo Transformative Renovation, Reopening as Westin Raleigh Downtown in Spring 2028 - Hospitality Net",
-        "Link": "https://www.hospitalitynet.org/announcement/41015537/sheraton-raleigh-to-undergo-transformative-renovation-reopening-as-westin-raleigh-downtown-in-spring-2028",
-        "Published": "Thu, 03 Dec 2026 08:44:12 GMT",
-        "Summary": "Sheraton Raleigh to Undergo Transformative Renovation, Reopening as Westin Raleigh Downtown in Spring 2028 Hospitality Net"
+        "Title": "Whole Earth Provision Co. Closing Mockingbird Lane Store After 35 Years in Dallas - Hoodline",
+        "Link": "https://hoodline.com/2026/12/whole-earth-provision-co-closing-mockingbird-lane-store-after-35-years-in-dallas/",
+        "Published": "Thu, 03 Dec 2026 23:39:52 GMT",
+        "Summary": "Whole Earth Provision Co. Closing Mockingbird Lane Store After 35 Years in Dallas Hoodline"
+      },
+      {
+        "company_name": "Whole Earth Provision Co",
+        "event_type": "Closing",
+        "Title": "Whole Earth Provision Co. to shutter first store in Dallas after 35 years - The Business Journals",
+        "Link": "https://www.bizjournals.com/dallas/news/2026/12/03/whole-earth-provision-mockingbird-lane-to-close.html",
+        "Published": "Thu, 03 Dec 2026 20:45:00 GMT",
+        "Summary": "Whole Earth Provision Co. to shutter first store in Dallas after 35 years The Business Journals"
       }
     ],
     "World Market": [
@@ -469,44 +497,10 @@
       {
         "company_name": "World Market",
         "event_type": "Opening",
-        "Title": "Livoti's Market to Open at Toms River Bellcrest Plaza - Wisevoter",
-        "Link": "https://wisevoter.com/world/us/nj/toms-river/2026/12/01/livotis-old-world-market-toms-river-bellcrest",
-        "Published": "Tue, 01 Dec 2026 15:39:38 GMT",
-        "Summary": "Livoti's Market to Open at Toms River Bellcrest Plaza Wisevoter"
-      }
-    ],
-    "Whole Earth Provision Co": [
-      {
-        "company_name": "Whole Earth Provision Co",
-        "event_type": "Opening",
-        "Title": "Whole Earth Provision Co. to shutter first store in Dallas after 35 years - The Business Journals",
-        "Link": "https://www.bizjournals.com/dallas/news/2026/12/03/whole-earth-provision-mockingbird-lane-to-close.html",
-        "Published": "Thu, 03 Dec 2026 20:45:00 GMT",
-        "Summary": "Whole Earth Provision Co. to shutter first store in Dallas after 35 years The Business Journals"
-      },
-      {
-        "company_name": "Whole Earth Provision Co",
-        "event_type": "Opening",
-        "Title": "Whole Earth Provision Co. pulls up stakes on Dallas store after 35 years - CultureMap Dallas",
-        "Link": "https://dallas.culturemap.com/news/fashion/whole-earth-provision-leaves-mockingbird/",
-        "Published": "Thu, 03 Dec 2026 17:15:00 GMT",
-        "Summary": "Whole Earth Provision Co. pulls up stakes on Dallas store after 35 years CultureMap Dallas"
-      },
-      {
-        "company_name": "Whole Earth Provision Co",
-        "event_type": "Closing",
-        "Title": "Trustee Pushes Second Vote on Closing J.J. Rhoads - Wisevoter",
-        "Link": "https://wisevoter.com/world/us/tx/dallas/2026/12/03/dallas-isd-trustee-second-vote-jj-rhoads",
-        "Published": "Thu, 03 Dec 2026 20:54:56 GMT",
-        "Summary": "Trustee Pushes Second Vote on Closing J.J. Rhoads Wisevoter"
-      },
-      {
-        "company_name": "Whole Earth Provision Co",
-        "event_type": "Closing",
-        "Title": "Whole Earth Provision Co. to shutter first store in Dallas after 35 years - The Business Journals",
-        "Link": "https://www.bizjournals.com/dallas/news/2026/12/03/whole-earth-provision-mockingbird-lane-to-close.html",
-        "Published": "Thu, 03 Dec 2026 20:45:00 GMT",
-        "Summary": "Whole Earth Provision Co. to shutter first store in Dallas after 35 years The Business Journals"
+        "Title": "Livoti's Old World Market plans newest Shore area store in Toms River - New Jersey 101.5",
+        "Link": "https://nj1015.com/livotis-new-ocean-county-location/",
+        "Published": "Thu, 03 Dec 2026 22:46:29 GMT",
+        "Summary": "Livoti's Old World Market plans newest Shore area store in Toms River New Jersey 101.5"
       }
     ]
   }
