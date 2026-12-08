@@ -1,44 +1,108 @@
 {
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "data": {
-    "Consumer Cellular": [
+    "HCA Healthcare": [
       {
-        "company_name": "Consumer Cellular",
+        "company_name": "HCA Healthcare",
         "event_type": "Opening",
-        "Title": "Check out 21 business updates in south Frisco - Community Impact Newspaper",
-        "Link": "https://communityimpact.com/frisco/business/check-out-21-business-updates-in-south-frisco/",
-        "Published": "Sat, 05 Dec 2026 03:00:00 GMT",
-        "Summary": "Check out 21 business updates in south Frisco Community Impact Newspaper"
-      }
-    ],
-    "J.Crew": [
+        "Title": "HCA Healthcare to open no-cost mental health assessment center in Summerville - WTMA-AM",
+        "Link": "https://www.wtma.com/2026/12/07/hca-healthcare-to-open-no-cost-mental-health-assessment-center-in-summerville/",
+        "Published": "Mon, 07 Dec 2026 16:05:24 GMT",
+        "Summary": "HCA Healthcare to open no-cost mental health assessment center in Summerville WTMA-AM"
+      },
       {
-        "company_name": "J.Crew",
+        "company_name": "HCA Healthcare",
         "event_type": "Opening",
-        "Title": "Huge line at Mall of America for grand opening of viral apparel store Comfrt - NewsBreak: Local News & Alerts",
-        "Link": "https://www.newsbreak.com/bring-me-the-news-560130/5050121147163-huge-line-at-mall-of-america-for-grand-opening-of-viral-apparel-store-comfrt",
-        "Published": "Sat, 05 Dec 2026 15:57:19 GMT",
-        "Summary": "Huge line at Mall of America for grand opening of viral apparel store Comfrt NewsBreak: Local News & Alerts"
+        "Title": "HCA Healthcare to open no-cost mental health assessment center in Summerville - WCIV",
+        "Link": "https://abcnews4.com/news/local/hca-healthcare-to-open-no-cost-mental-health-assessment-center-in-summerville",
+        "Published": "Mon, 07 Dec 2026 15:46:12 GMT",
+        "Summary": "HCA Healthcare to open no-cost mental health assessment center in Summerville WCIV"
+      },
+      {
+        "company_name": "HCA Healthcare",
+        "event_type": "Closing",
+        "Title": "HCA Healthcare closing Yulee emergency room - Jacksonville Daily Record",
+        "Link": "https://www.jaxdailyrecord.com/news/2026/dec/07/hca-healthcare-closing-yulee-emergency-room/",
+        "Published": "Mon, 07 Dec 2026 19:01:00 GMT",
+        "Summary": "HCA Healthcare closing Yulee emergency room Jacksonville Daily Record"
       }
     ],
     "Jersey Mike's Subs": [
       {
         "company_name": "Jersey Mike's Subs",
+        "event_type": "Opening",
+        "Title": "Jersey Mike’s Subs continuing regional expansion with new location set to open Wednesday - WFMZ.com",
+        "Link": "https://www.wfmz.com/features/eat-sip-shop/jersey-mike-s-subs-continues-regional-expansion-with-new-location-opening-wednesday/article_4e2c4095-5c90-4f9c-a150-4f76af309e3b.html",
+        "Published": "Tue, 08 Dec 2026 03:10:00 GMT",
+        "Summary": "Jersey Mike’s Subs continuing regional expansion with new location set to open Wednesday WFMZ.com"
+      },
+      {
+        "company_name": "Jersey Mike's Subs",
         "event_type": "Closing",
-        "Title": "Lane Closures Announced For Project On Route 15 In Stratford - Patch",
-        "Link": "https://patch.com/connecticut/stratford/amp/35332843/lane-closures-announced-for-project-on-route-15-in-stratford",
-        "Published": "Sat, 05 Dec 2026 05:12:56 GMT",
-        "Summary": "Lane Closures Announced For Project On Route 15 In Stratford Patch"
+        "Title": "Jersey Mike’s Subs Inc (W0O.MU) stock historical prices and data - Yahoo Finance Australia",
+        "Link": "https://au.finance.yahoo.com/quote/W0O.MU/history/",
+        "Published": "Mon, 07 Dec 2026 15:36:38 GMT",
+        "Summary": "Jersey Mike’s Subs Inc (W0O.MU) stock historical prices and data Yahoo Finance Australia"
       }
     ],
-    "Levi Strauss & Co.": [
+    "Jersey Mike's": [
       {
-        "company_name": "Levi Strauss & Co.",
+        "company_name": "Jersey Mike's",
+        "event_type": "Opening",
+        "Title": "Jersey Mike’s Subs continuing regional expansion with new location set to open Wednesday - WFMZ.com",
+        "Link": "https://www.wfmz.com/features/eat-sip-shop/jersey-mike-s-subs-continues-regional-expansion-with-new-location-opening-wednesday/article_4e2c4095-5c90-4f9c-a150-4f76af309e3b.html",
+        "Published": "Tue, 08 Dec 2026 03:10:00 GMT",
+        "Summary": "Jersey Mike’s Subs continuing regional expansion with new location set to open Wednesday WFMZ.com"
+      }
+    ],
+    "Gap": [
+      {
+        "company_name": "Gap",
         "event_type": "Closing",
-        "Title": "Levi’s Epping closure adds to South Africa’s manufacturing jobs crisis - IOL",
-        "Link": "https://iol.co.za/capetimes/news/2026-12-06-levis-epping-closure-adds-to-south-africas-manufacturing-jobs-crisis/",
-        "Published": "Sun, 06 Dec 2026 13:00:00 GMT",
-        "Summary": "Levi’s Epping closure adds to South Africa’s manufacturing jobs crisis IOL"
+        "Title": "John Anastasiadis - ‘The fact the gap is closing will only enhance the game in this country' (Part 1) - Soccerscene",
+        "Link": "https://www.soccerscene.com.au/john-anastasiadis-the-fact-the-gap-is-closing-will-only-enhance-the-game-in-this-country-part-1/",
+        "Published": "Tue, 08 Dec 2026 00:13:53 GMT",
+        "Summary": "John Anastasiadis - ‘The fact the gap is closing will only enhance the game in this country' (Part 1) Soccerscene"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "From diesel power to solar and battery storage: Closing LATAM’s electricity gap - Power Technology",
+        "Link": "https://www.power-technology.com/sponsored/from-diesel-power-to-solar-and-battery-storage-closing-latams-electricity-gap/",
+        "Published": "Mon, 07 Dec 2026 16:08:40 GMT",
+        "Summary": "From diesel power to solar and battery storage: Closing LATAM’s electricity gap Power Technology"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Closing the gap in hypertension management - Mass General Brigham",
+        "Link": "https://news.massgeneralbrigham.org/en/closing-the-gap-in-hypertension-management",
+        "Published": "Mon, 07 Dec 2026 13:28:56 GMT",
+        "Summary": "Closing the gap in hypertension management Mass General Brigham"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Closing the e-invoicing readiness gap before the Dec. 31 deadline - BusinessWorld",
+        "Link": "https://bworldonline.com/opinion/2026/12/07/799368/closing-the-e-invoicing-readiness-gap-before-the-dec-31-deadline/",
+        "Published": "Mon, 07 Dec 2026 13:07:43 GMT",
+        "Summary": "Closing the e-invoicing readiness gap before the Dec. 31 deadline BusinessWorld"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Closing the Gap to 5 Stars: How Plans and Pharmacies Can Move Faster Together - HLTH",
+        "Link": "https://hlth.com/insights/reports/closing-the-gap-to-5-stars-how-plans-and-pharmacies-can-move-faster-together",
+        "Published": "Mon, 07 Dec 2026 11:30:43 GMT",
+        "Summary": "Closing the Gap to 5 Stars: How Plans and Pharmacies Can Move Faster Together HLTH"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Closing the resident expectation gap fuels business success - Multifamily Dive",
+        "Link": "https://www.multifamilydive.com/spons/closing-the-resident-expectation-gap-fuels-business-success/875833/",
+        "Published": "Mon, 07 Dec 2026 10:26:12 GMT",
+        "Summary": "Closing the resident expectation gap fuels business success Multifamily Dive"
       }
     ],
     "Murphy Oil": [
@@ -51,86 +115,104 @@
         "Summary": "Murphy Oil secures offshore terminal approval for Vietnam's Lac Da Vang field Theinvestor"
       }
     ],
-    "Gap": [
+    "Shoe Carnival": [
       {
-        "company_name": "Gap",
+        "company_name": "Shoe Carnival",
         "event_type": "Closing",
-        "Title": "Heisman Odds Update: Devon Dampier Closing the Gap on Jeremiah Smith - FanDuel",
-        "Link": "https://www.fanduel.com/research/heisman-odds-update-devon-dampier-jeremiah-smith-dec-6",
-        "Published": "Sat, 05 Dec 2026 15:36:18 GMT",
-        "Summary": "Heisman Odds Update: Devon Dampier Closing the Gap on Jeremiah Smith FanDuel"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Americans closing gap with Team Europe after Skechers World Champions Cup Day 2 - New York Post",
-        "Link": "https://nypost.com/2026/12/04/sports/usa-closing-gap-with-europe-in-skechers-world-champions-cup/",
-        "Published": "Sat, 05 Dec 2026 04:24:00 GMT",
-        "Summary": "Americans closing gap with Team Europe after Skechers World Champions Cup Day 2 New York Post"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "ShadowDragon's Sean Underwood on Closing the Gap Between Security and HR on Insider Threats (OODAcon 2026) - OODA Loop",
-        "Link": "https://oodaloop.com/briefs/technology/shadowdragons-sean-underwood-on-closing-the-gap-between-security-and-hr-on-insider-threats-oodacon-2026/",
-        "Published": "Sat, 05 Dec 2026 02:15:48 GMT",
-        "Summary": "ShadowDragon's Sean Underwood on Closing the Gap Between Security and HR on Insider Threats (OODAcon 2026) OODA Loop"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Immigration NZ closing 'narrow gap' in golden visa rules - 1News",
-        "Link": "https://www.1news.co.nz/2026/12/06/immigration-nz-closing-narrow-gap-in-golden-visa-rules/",
-        "Published": "Mon, 07 Dec 2026 02:43:34 GMT",
-        "Summary": "Immigration NZ closing 'narrow gap' in golden visa rules 1News"
+        "Title": "Popular shoe store chain closing 50 stores - TheStreet",
+        "Link": "https://www.thestreet.com/retail/66-year-old-famous-footwear-brand-closing-50-stores",
+        "Published": "Sun, 06 Dec 2026 20:14:33 GMT",
+        "Summary": "Popular shoe store chain closing 50 stores TheStreet"
       }
     ],
     "Sam Edelman": [
       {
         "company_name": "Sam Edelman",
+        "event_type": "Opening",
+        "Title": "Sam Edelman opens largest Malaysian store at Pavilion KL, eyes men's collection next year - Sinar Daily",
+        "Link": "https://www.sinardaily.my/article/744569/culture/fashion-amp-beauty/sam-edelman-opens-largest-malaysian-store-at-pavilion-kl-eyes-mens-collection-next-yearnbsp",
+        "Published": "Mon, 07 Dec 2026 07:48:00 GMT",
+        "Summary": "Sam Edelman opens largest Malaysian store at Pavilion KL, eyes men's collection next year Sinar Daily"
+      },
+      {
+        "company_name": "Sam Edelman",
         "event_type": "Closing",
-        "Title": "66-year-old famous footwear brand closing 50 stores - Yahoo Finance Singapore",
-        "Link": "https://sg.finance.yahoo.com/news/66-old-famous-footwear-brand-170300872.html",
-        "Published": "Sun, 06 Dec 2026 17:03:00 GMT",
-        "Summary": "66-year-old famous footwear brand closing 50 stores Yahoo Finance Singapore"
+        "Title": "Popular shoe store chain closing 50 stores - TheStreet",
+        "Link": "https://www.thestreet.com/retail/66-year-old-famous-footwear-brand-closing-50-stores",
+        "Published": "Sun, 06 Dec 2026 20:14:33 GMT",
+        "Summary": "Popular shoe store chain closing 50 stores TheStreet"
+      },
+      {
+        "company_name": "Sam Edelman",
+        "event_type": "Closing",
+        "Title": "Caleres Plans 50 Famous Footwear Store Closures by Year End - Peradaban.id",
+        "Link": "https://peradaban.id/en/caleres-famous-footwear-store-closures",
+        "Published": "Mon, 07 Dec 2026 19:17:00 GMT",
+        "Summary": "Caleres Plans 50 Famous Footwear Store Closures by Year End Peradaban.id"
+      },
+      {
+        "company_name": "Sam Edelman",
+        "event_type": "Closing",
+        "Title": "Caleres Plans 50 Famous Footwear Store Closures by Year End - SuaraGarut.ID",
+        "Link": "https://suaragarut.id/en/caleres-famous-footwear-store-closures",
+        "Published": "Mon, 07 Dec 2026 19:08:00 GMT",
+        "Summary": "Caleres Plans 50 Famous Footwear Store Closures by Year End SuaraGarut.ID"
       }
     ],
-    "Shoe Carnival": [
+    "SNIPES": [
       {
-        "company_name": "Shoe Carnival",
+        "company_name": "SNIPES",
         "event_type": "Closing",
-        "Title": "66-year-old famous footwear brand closing 50 stores - Yahoo Finance Singapore",
-        "Link": "https://sg.finance.yahoo.com/news/66-old-famous-footwear-brand-170300872.html",
-        "Published": "Sun, 06 Dec 2026 17:03:00 GMT",
-        "Summary": "66-year-old famous footwear brand closing 50 stores Yahoo Finance Singapore"
-      }
-    ],
-    "SKECHERS": [
-      {
-        "company_name": "SKECHERS",
-        "event_type": "Closing",
-        "Title": "Americans closing gap with Team Europe after Skechers World Champions Cup Day 2 - New York Post",
-        "Link": "https://nypost.com/2026/12/04/sports/usa-closing-gap-with-europe-in-skechers-world-champions-cup/",
-        "Published": "Sat, 05 Dec 2026 04:24:00 GMT",
-        "Summary": "Americans closing gap with Team Europe after Skechers World Champions Cup Day 2 New York Post"
+        "Title": "Officials: Road in Chimney Rock reopens after washout caused by heavy rain - FOX Carolina News",
+        "Link": "https://www.foxcarolina.com/2026/12/07/officials-road-washes-away-chimney-rock-closing-highway-both-directions/",
+        "Published": "Mon, 07 Dec 2026 11:47:00 GMT",
+        "Summary": "Officials: Road in Chimney Rock reopens after washout caused by heavy rain FOX Carolina News"
       }
     ],
     "Stuart Weitzman": [
       {
         "company_name": "Stuart Weitzman",
         "event_type": "Closing",
-        "Title": "66-year-old famous footwear brand closing 50 stores - Yahoo Finance Singapore",
-        "Link": "https://sg.finance.yahoo.com/news/66-old-famous-footwear-brand-170300872.html",
-        "Published": "Sun, 06 Dec 2026 17:03:00 GMT",
-        "Summary": "66-year-old famous footwear brand closing 50 stores Yahoo Finance Singapore"
+        "Title": "66-year-old famous footwear brand closing 50 stores - AOL.com",
+        "Link": "https://www.aol.com/articles/66-old-famous-footwear-brand-140300000.html",
+        "Published": "Sun, 06 Dec 2026 14:03:00 GMT",
+        "Summary": "66-year-old famous footwear brand closing 50 stores AOL.com"
       },
       {
         "company_name": "Stuart Weitzman",
         "event_type": "Closing",
-        "Title": "Caleres Managed The Stuart Weitzman Transition, But Now It's Famous Footwear's Turn - Seeking Alpha",
-        "Link": "https://seekingalpha.com/article/4975057-caleres-managed-the-stuart-weitzman-transition-but-now-its-famous-footwears-turn",
-        "Published": "Sat, 05 Dec 2026 06:16:30 GMT",
-        "Summary": "Caleres Managed The Stuart Weitzman Transition, But Now It's Famous Footwear's Turn Seeking Alpha"
+        "Title": "Caleres Plans 50 Famous Footwear Store Closures by Year End - Demokratis.co.id",
+        "Link": "https://demokratis.co.id/en/caleres-famous-footwear-store-closures",
+        "Published": "Mon, 07 Dec 2026 19:20:00 GMT",
+        "Summary": "Caleres Plans 50 Famous Footwear Store Closures by Year End Demokratis.co.id"
+      }
+    ],
+    "The UPS Store": [
+      {
+        "company_name": "The UPS Store",
+        "event_type": "Opening",
+        "Title": "Local UPS Store finds a new home just a few doors down - The Winchester Star",
+        "Link": "https://www.winchesterstar.com/winchester_star/local-ups-store-finds-a-new-home-just-a-few-doors-down/article_e535b988-efe2-5184-acc0-8f264308808d.html",
+        "Published": "Mon, 07 Dec 2026 17:31:00 GMT",
+        "Summary": "Local UPS Store finds a new home just a few doors down The Winchester Star"
+      },
+      {
+        "company_name": "The UPS Store",
+        "event_type": "Closing",
+        "Title": "Isabel Bloom closing, distillery closing, New UPS store, West Pizza opens, and more Quad-Cities business news - The Quad-City Times",
+        "Link": "https://qctimes.com/exclusive/insight/article_caf5751e-1e6f-48d2-b71d-68e2c612cdd3.html",
+        "Published": "Mon, 07 Dec 2026 12:30:00 GMT",
+        "Summary": "Isabel Bloom closing, distillery closing, New UPS store, West Pizza opens, and more Quad-Cities business news The Quad-City Times"
+      }
+    ],
+    "Tumbles": [
+      {
+        "company_name": "Tumbles",
+        "event_type": "Closing",
+        "Title": "THE CLOSING BELL: Nvidia and other tech stocks drag Wall Street lower as Tesla tumbles 10% - WPTF",
+        "Link": "https://www.wptf.com/2026/12/07/19770/",
+        "Published": "Mon, 07 Dec 2026 21:19:19 GMT",
+        "Summary": "THE CLOSING BELL: Nvidia and other tech stocks drag Wall Street lower as Tesla tumbles 10% WPTF"
       }
     ],
     "Vans": [
@@ -143,6 +225,40 @@
         "Summary": "New van rules for council recycling centres closing in Mansfield and Ashfield Chad"
       }
     ],
+    "Verizon Wireless": [
+      {
+        "company_name": "Verizon Wireless",
+        "event_type": "Closing",
+        "Title": "Verizon buys Fidium for $6.5B and mid-band spectrum from Array Digital for $1.5B - Fierce Network",
+        "Link": "https://www.fierce-network.com/broadband/verizon-buys-fidium-65b-and-mid-band-spectrum-array-digital-15b",
+        "Published": "Mon, 07 Dec 2026 17:34:39 GMT",
+        "Summary": "Verizon buys Fidium for $6.5B and mid-band spectrum from Array Digital for $1.5B Fierce Network"
+      },
+      {
+        "company_name": "Verizon Wireless",
+        "event_type": "Closing",
+        "Title": "Verizon Acquires Fidium and Array Spectrum for 8 Billion Dollars - Demokratis.co.id",
+        "Link": "https://demokratis.co.id/en/verizon-fidium-array-acquisitions",
+        "Published": "Mon, 07 Dec 2026 16:09:49 GMT",
+        "Summary": "Verizon Acquires Fidium and Array Spectrum for 8 Billion Dollars Demokratis.co.id"
+      },
+      {
+        "company_name": "Verizon Wireless",
+        "event_type": "Closing",
+        "Title": "Verizon to acquire Fidium for $6.5B, spectrum licenses from Array for $1.5B - TipRanks",
+        "Link": "https://www.tipranks.com/news/the-fly/verizon-to-acquire-fidium-for-6-5b-spectrum-licenses-from-array-for-1-5b-thefly-news",
+        "Published": "Mon, 07 Dec 2026 14:11:05 GMT",
+        "Summary": "Verizon to acquire Fidium for $6.5B, spectrum licenses from Array for $1.5B TipRanks"
+      },
+      {
+        "company_name": "Verizon Wireless",
+        "event_type": "Closing",
+        "Title": "Verizon Meets Customer Demand for Converged Connectivity with Acquisition of Fidium and Array Digital Infrastructure Spectrum - The Manila Times",
+        "Link": "https://www.manilatimes.net/2026/12/07/tmt-newswire/globenewswire/verizon-meets-customer-demand-for-converged-connectivity-with-acquisition-of-fidium-and-array-digital-infrastructure-spectrum/2485052",
+        "Published": "Mon, 07 Dec 2026 14:05:33 GMT",
+        "Summary": "Verizon Meets Customer Demand for Converged Connectivity with Acquisition of Fidium and Array Digital Infrastructure Spectrum The Manila Times"
+      }
+    ],
     "Whole Earth Provision Co": [
       {
         "company_name": "Whole Earth Provision Co",
@@ -151,6 +267,14 @@
         "Link": "https://www.chron.com/texas/article/whole-earth-provision-closing-dallas-22567465.php",
         "Published": "Sun, 06 Dec 2026 18:35:20 GMT",
         "Summary": "Popular retailer to close only Dallas outpost after 35 years Chron"
+      },
+      {
+        "company_name": "Whole Earth Provision Co",
+        "event_type": "Closing",
+        "Title": "After 35 Years, This Popular Dallas Outdoor Store Is Saying Goodbye - WhatNow",
+        "Link": "https://whatnow.com/dallas/retail/after-35-years-this-popular-dallas-outdoor-store-is-saying-goodbye/",
+        "Published": "Mon, 07 Dec 2026 11:38:34 GMT",
+        "Summary": "After 35 Years, This Popular Dallas Outdoor Store Is Saying Goodbye WhatNow"
       }
     ],
     "World Market": [
@@ -161,24 +285,6 @@
         "Link": "https://www.indexbox.io/blog/butterfly-closures-market-forecast-to-2035-demand-accelerates-as-at-home-hair-styling-and-cleaner-adhesive-formats-gain-traction/",
         "Published": "Sun, 06 Dec 2026 12:06:04 GMT",
         "Summary": "Butterfly Closures Market To 2035: at-Home Styling and Cleaner Adhesives Drive Forward Growth - News and Statistics IndexBox"
-      }
-    ],
-    "Wilder": [
-      {
-        "company_name": "Wilder",
-        "event_type": "Closing",
-        "Title": "Sheffield United Boss Gives Brutally Honest Verdict on Referee Performances - LiveScore",
-        "Link": "https://www.livescore.com/en/news/football/england-championship/sheffield-united-boss-gives-brutally-honest-verdict-on-referee-performances-sheff-united-way/",
-        "Published": "Sat, 05 Dec 2026 14:21:47 GMT",
-        "Summary": "Sheffield United Boss Gives Brutally Honest Verdict on Referee Performances LiveScore"
-      },
-      {
-        "company_name": "Wilder",
-        "event_type": "Closing",
-        "Title": "Chris Wilder makes feelings clear over controversial Taty Castellanos incident at Bramall Lane - West Ham World",
-        "Link": "https://westhamworld.co.uk/news/chris-wilder-makes-feelings-clear-over-controversial-taty-castellanos-incident-at-bramall-lane",
-        "Published": "Sat, 05 Dec 2026 11:21:00 GMT",
-        "Summary": "Chris Wilder makes feelings clear over controversial Taty Castellanos incident at Bramall Lane West Ham World"
       }
     ]
   }
