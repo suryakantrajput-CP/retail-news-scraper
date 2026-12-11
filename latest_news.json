@@ -1,24 +1,14 @@
 {
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "data": {
-    "Birch Lane": [
+    "Acadia Healthcare": [
       {
-        "company_name": "Birch Lane",
-        "event_type": "Opening",
-        "Title": "Wayfair to Open Washington D.C. Store - Retail & Leisure International",
-        "Link": "https://www.rli.uk.com/wayfair-to-open-washington-d-c-store/",
-        "Published": "Tue, 08 Dec 2026 11:00:26 GMT",
-        "Summary": "Wayfair to Open Washington D.C. Store Retail & Leisure International"
-      }
-    ],
-    "Carhartt": [
-      {
-        "company_name": "Carhartt",
+        "company_name": "Acadia Healthcare",
         "event_type": "Closing",
-        "Title": "Palace & Carhartt WIP Release 26-Piece Collection on Dec. 11 - House of Heat°",
-        "Link": "https://houseofheat.co/palace-carhartt-wip-holiday-2026-collection",
-        "Published": "Tue, 08 Dec 2026 15:01:06 GMT",
-        "Summary": "Palace & Carhartt WIP Release 26-Piece Collection on Dec. 11 House of Heat°"
+        "Title": "Layoffs, closures tracker: Judi Health cuts workforce by 6% - Modern Healthcare",
+        "Link": "https://www.modernhealthcare.com/providers/staffing/mh-layoffs-closures-healthcare-live-updates/",
+        "Published": "Fri, 11 Dec 2026 06:01:09 GMT",
+        "Summary": "Layoffs, closures tracker: Judi Health cuts workforce by 6% Modern Healthcare"
       }
     ],
     "Calvin Klein": [
@@ -31,22 +21,34 @@
         "Summary": "\"Calvin Klein: Inside Out\" Coming Soon To Hulu & Disney+ What's On Disney Plus"
       }
     ],
-    "Eyemart Express": [
+    "Cricket Wireless": [
       {
-        "company_name": "Eyemart Express",
+        "company_name": "Cricket Wireless",
         "event_type": "Opening",
-        "Title": "Eyemart Express to open first Longview store Dec. 14 - Longview Daily News",
-        "Link": "https://tdn.com/news/local/business/article_6ec7af1a-e990-47fe-bc05-ade99d6318f7.html",
-        "Published": "Tue, 08 Dec 2026 11:30:00 GMT",
-        "Summary": "Eyemart Express to open first Longview store Dec. 14 Longview Daily News"
-      },
+        "Title": "Announcing the launch of PandaCam presented by Cricket Wireless - Zoo Atlanta",
+        "Link": "https://zooatlanta.org/announcing-the-launch-of-pandacam-presented-by-cricket-wireless/",
+        "Published": "Thu, 10 Dec 2026 15:23:12 GMT",
+        "Summary": "Announcing the launch of PandaCam presented by Cricket Wireless Zoo Atlanta"
+      }
+    ],
+    "Havaianas": [
       {
-        "company_name": "Eyemart Express",
+        "company_name": "Havaianas",
         "event_type": "Closing",
-        "Title": "Eyemart Express to open first Longview store Dec. 14 - Longview Daily News",
-        "Link": "https://tdn.com/news/local/business/article_6ec7af1a-e990-47fe-bc05-ade99d6318f7.html",
-        "Published": "Tue, 08 Dec 2026 11:30:00 GMT",
-        "Summary": "Eyemart Express to open first Longview store Dec. 14 Longview Daily News"
+        "Title": "Havaianas celebrates iconic, regional, and unexpected combinations - Howl.Link",
+        "Link": "https://t.co/aspiKY1YHQ",
+        "Published": "Thu, 10 Dec 2026 19:45:58 GMT",
+        "Summary": "Havaianas celebrates iconic, regional, and unexpected combinations Howl.Link"
+      }
+    ],
+    "HCA Healthcare": [
+      {
+        "company_name": "HCA Healthcare",
+        "event_type": "Closing",
+        "Title": "Layoffs, closures tracker: Judi Health cuts workforce by 6% - Modern Healthcare",
+        "Link": "https://www.modernhealthcare.com/providers/staffing/mh-layoffs-closures-healthcare-live-updates/",
+        "Published": "Fri, 11 Dec 2026 06:01:09 GMT",
+        "Summary": "Layoffs, closures tracker: Judi Health cuts workforce by 6% Modern Healthcare"
       }
     ],
     "J.Crew": [
@@ -59,47 +61,71 @@
         "Summary": "The Gardens Mall Adds Four New Stores and Two Holiday Pop-Ups in Palm Beach Gardens Wisevoter"
       }
     ],
-    "Joss & Main": [
+    "Jersey Mike's Subs": [
       {
-        "company_name": "Joss & Main",
+        "company_name": "Jersey Mike's Subs",
         "event_type": "Opening",
-        "Title": "Wayfair to Open Washington D.C. Store - Retail & Leisure International",
-        "Link": "https://www.rli.uk.com/wayfair-to-open-washington-d-c-store/",
-        "Published": "Tue, 08 Dec 2026 11:00:26 GMT",
-        "Summary": "Wayfair to Open Washington D.C. Store Retail & Leisure International"
+        "Title": "Jersey Mike's is now open in Rush Township — and Pennsylvania has more than 100 locations - PennLive.com",
+        "Link": "https://www.pennlive.com/business/2026/12/a-beloved-sub-chain-just-opened-a-brand-new-location-in-pa-heres-what-to-know.html",
+        "Published": "Thu, 10 Dec 2026 17:22:00 GMT",
+        "Summary": "Jersey Mike's is now open in Rush Township — and Pennsylvania has more than 100 locations PennLive.com"
       }
     ],
     "Jersey Mike's": [
       {
         "company_name": "Jersey Mike's",
         "event_type": "Opening",
-        "Title": "Jersey Mike’s Subs continuing regional expansion with new location set to open Wednesday - WFMZ.com",
-        "Link": "https://www.wfmz.com/features/eat-sip-shop/jersey-mike-s-subs-continues-regional-expansion-with-new-location-opening-wednesday/article_4e2c4095-5c90-4f9c-a150-4f76af309e3b.html",
-        "Published": "Tue, 08 Dec 2026 03:10:00 GMT",
-        "Summary": "Jersey Mike’s Subs continuing regional expansion with new location set to open Wednesday WFMZ.com"
+        "Title": "Jersey Mike's is now open in Rush Township — and Pennsylvania has more than 100 locations - PennLive.com",
+        "Link": "https://www.pennlive.com/business/2026/12/a-beloved-sub-chain-just-opened-a-brand-new-location-in-pa-heres-what-to-know.html",
+        "Published": "Thu, 10 Dec 2026 17:22:00 GMT",
+        "Summary": "Jersey Mike's is now open in Rush Township — and Pennsylvania has more than 100 locations PennLive.com"
+      },
+      {
+        "company_name": "Jersey Mike's",
+        "event_type": "Opening",
+        "Title": "Jersey Mike’s Opens Their First European Locations in London - Jersey Digs",
+        "Link": "https://jerseydigs.com/jersey-mikes-opens-london/",
+        "Published": "Thu, 10 Dec 2026 16:19:59 GMT",
+        "Summary": "Jersey Mike’s Opens Their First European Locations in London Jersey Digs"
       }
     ],
-    "Jersey Mike's Subs": [
+    "Sam Edelman": [
       {
-        "company_name": "Jersey Mike's Subs",
-        "event_type": "Opening",
-        "Title": "Jersey Mike’s Subs continuing regional expansion with new location set to open Wednesday - WFMZ.com",
-        "Link": "https://www.wfmz.com/features/eat-sip-shop/jersey-mike-s-subs-continues-regional-expansion-with-new-location-opening-wednesday/article_4e2c4095-5c90-4f9c-a150-4f76af309e3b.html",
-        "Published": "Tue, 08 Dec 2026 03:10:00 GMT",
-        "Summary": "Jersey Mike’s Subs continuing regional expansion with new location set to open Wednesday WFMZ.com"
+        "company_name": "Sam Edelman",
+        "event_type": "Closing",
+        "Title": "Famous retailer planning to close 50 stores by the end of 2026 - AL.com",
+        "Link": "https://www.al.com/business/2026/12/famous-retailer-planning-to-close-50-stores-by-the-end-of-2026.html",
+        "Published": "Wed, 09 Dec 2026 15:34:00 GMT",
+        "Summary": "Famous retailer planning to close 50 stores by the end of 2026 AL.com"
+      },
+      {
+        "company_name": "Sam Edelman",
+        "event_type": "Closing",
+        "Title": "Famous Footwear Closing Roughly 50 Locations Nationwide By Year's End - Hot 107.9",
+        "Link": "https://1079ishot.com/ixp/33/p/famous-footwear-store-closures/",
+        "Published": "Thu, 10 Dec 2026 08:40:42 GMT",
+        "Summary": "Famous Footwear Closing Roughly 50 Locations Nationwide By Year's End Hot 107.9"
       }
     ],
-    "Murphy Oil": [
+    "SKECHERS": [
       {
-        "company_name": "Murphy Oil",
-        "event_type": "Opening",
-        "Title": "Investors, businesses both exhausted as Vietnam stocks slump - Theinvestor",
-        "Link": "https://theinvestor.vn/investors-businesses-both-exhausted-as-vietnam-stocks-slump-d20610.html",
-        "Published": "Tue, 08 Dec 2026 01:32:00 GMT",
-        "Summary": "Investors, businesses both exhausted as Vietnam stocks slump Theinvestor"
+        "company_name": "SKECHERS",
+        "event_type": "Closing",
+        "Title": "New Skechers store at Broughton Shopping Park moves a step closer to opening - Chester Standard",
+        "Link": "https://www.chesterstandard.co.uk/news/26802993.skechers-store-broughton-shopping-park-moves-closer/",
+        "Published": "Wed, 09 Dec 2026 13:13:36 GMT",
+        "Summary": "New Skechers store at Broughton Shopping Park moves a step closer to opening Chester Standard"
       }
     ],
     "Gap": [
+      {
+        "company_name": "Gap",
+        "event_type": "Opening",
+        "Title": "AeroVironment (AVAV) Rips 34% to $140.05 on Record $2.0B Backlog; Hold $123.72 Gap to Target $160 - TradingNEWS",
+        "Link": "https://www.tradingnews.com/news/aerovironment-avav-rips-34-percent-to-140-05-on-record-2-0b-backlog-hold-123-72-gap-to-target-160-usd",
+        "Published": "Thu, 10 Dec 2026 18:10:54 GMT",
+        "Summary": "AeroVironment (AVAV) Rips 34% to $140.05 on Record $2.0B Backlog; Hold $123.72 Gap to Target $160 TradingNEWS"
+      },
       {
         "company_name": "Gap",
         "event_type": "Closing",
@@ -107,14 +133,6 @@
         "Link": "https://au.news.yahoo.com/shooting-range-gap-closing-key-221749557.html",
         "Published": "Wed, 09 Dec 2026 22:17:49 GMT",
         "Summary": "‘Shooting range’: Gap closing in key state Yahoo News Australia"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Closing the Gap in Big Tech Disclosure on Children’s Rights - Tech Policy Press",
-        "Link": "https://www.techpolicy.press/closing-the-gap-in-big-tech-disclosure-on-childrens-rights/",
-        "Published": "Wed, 09 Dec 2026 22:07:30 GMT",
-        "Summary": "Closing the Gap in Big Tech Disclosure on Children’s Rights Tech Policy Press"
       },
       {
         "company_name": "Gap",
@@ -131,14 +149,6 @@
         "Link": "https://www.wbcsd.org/resources/closing-the-nature-measurement-gap-to-unlock-business-value/",
         "Published": "Wed, 09 Dec 2026 14:36:37 GMT",
         "Summary": "Closing the nature measurement gap to unlock business value The World Business Council for Sustainable Development (WBCSD)"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Can Device Financing Bridge Africa’s Digital Divide? - CIO Africa",
-        "Link": "https://cioafrica.co/africas-smartphone-gap-is-now-about-price-credit-and-trust/",
-        "Published": "Wed, 09 Dec 2026 13:52:35 GMT",
-        "Summary": "Can Device Financing Bridge Africa’s Digital Divide? CIO Africa"
       },
       {
         "company_name": "Gap",
@@ -171,6 +181,86 @@
         "Link": "https://sequoiacap.com/article/partnering-with-valkai-closing-the-gap-between-discovery-and-patients",
         "Published": "Wed, 09 Dec 2026 00:00:00 GMT",
         "Summary": "Partnering with Valkai: Closing the Gap Between Discovery and Patients Sequoia Capital"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Closing the Accountability Gap: Why Malaysia Needs a Hong Kong-Style Illicit Enrichment Law - Newswav",
+        "Link": "https://newswav.com/article/closing-the-accountability-gap-why-malaysia-needs-a-hong-kong-style-illicit-A2612_LjgYEE",
+        "Published": "Thu, 10 Dec 2026 23:30:15 GMT",
+        "Summary": "Closing the Accountability Gap: Why Malaysia Needs a Hong Kong-Style Illicit Enrichment Law Newswav"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Melbourne Lions Ryan Scott says \"the gap is closing\" - CODE Sports",
+        "Link": "https://www.codesports.com.au/football/melbourne-lions-ryan-scott-says-the-gap-is-closing/video/deb69487a628784e068c4239f8cadff5",
+        "Published": "Thu, 10 Dec 2026 20:41:00 GMT",
+        "Summary": "Melbourne Lions Ryan Scott says \"the gap is closing\" CODE Sports"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Melbourne Lions Ryan Scott says \"the gap is closing\" - Fox Sports",
+        "Link": "https://www.foxsports.com.au/en-AU/news/football/melbourne-lions-ryan-scott-says-the-gap-is-closing/dj2xm1q6f2rr8mfc4l1o67ra2",
+        "Published": "Thu, 10 Dec 2026 20:41:00 GMT",
+        "Summary": "Melbourne Lions Ryan Scott says \"the gap is closing\" Fox Sports"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Major road to close due to snow in Great Smoky Mountains National Park - Knoxville News Sentinel",
+        "Link": "https://www.knoxnews.com/story/entertainment/smoky-mountains/2026/12/10/road-closures-begin-in-great-smoky-mountains-ahead-of-winter-weather/93173438007/",
+        "Published": "Thu, 10 Dec 2026 19:27:00 GMT",
+        "Summary": "Major road to close due to snow in Great Smoky Mountains National Park Knoxville News Sentinel"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Closing the landslide insurance gap: App State research aims to protect homeowners - Appalachian State University",
+        "Link": "https://today.appstate.edu/2026/12/10/insurance",
+        "Published": "Thu, 10 Dec 2026 19:00:34 GMT",
+        "Summary": "Closing the landslide insurance gap: App State research aims to protect homeowners Appalachian State University"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Canada will set up its first foreign spy agency, closing Five Eyes gap - SMH.com.au",
+        "Link": "https://www.smh.com.au/world/north-america/canada-will-set-up-its-first-foreign-spy-agency-closing-five-eyes-gap-20261211-p61lk2.html",
+        "Published": "Thu, 10 Dec 2026 18:31:53 GMT",
+        "Summary": "Canada will set up its first foreign spy agency, closing Five Eyes gap SMH.com.au"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Widewail: Closing the customer experience execution gap in automotive retail - Automotive News",
+        "Link": "https://www.autonews.com/sponsored/in-the-drivers-seat/an-widewail-closing-customer-experience-execution-gap-automotive-retail/",
+        "Published": "Thu, 10 Dec 2026 16:33:00 GMT",
+        "Summary": "Widewail: Closing the customer experience execution gap in automotive retail Automotive News"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Carney says Canada closing ‘gap’ in security infrastructure with new foreign intelligence service - CTV News",
+        "Link": "https://www.ctvnews.ca/video/2026/12/10/carney-says-canada-closing-gap-in-security-infrastructure-with-new-foreign-intelligence-service/",
+        "Published": "Thu, 10 Dec 2026 15:35:59 GMT",
+        "Summary": "Carney says Canada closing ‘gap’ in security infrastructure with new foreign intelligence service CTV News"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Establishment Labs: Closing The Catalog Gap Turns Share Gains Into Account Ownership - Seeking Alpha",
+        "Link": "https://seekingalpha.com/article/4976697-establishment-labs-closing-the-catalog-gap-turns-share-gains-into-account-ownership",
+        "Published": "Thu, 10 Dec 2026 13:27:00 GMT",
+        "Summary": "Establishment Labs: Closing The Catalog Gap Turns Share Gains Into Account Ownership Seeking Alpha"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Closing the Cash Flow Gap for Mexican SMEs Before 2027 - Mexico Business News",
+        "Link": "https://mexicobusiness.news/tech/news/closing-cash-flow-gap-mexican-smes-2027",
+        "Published": "Thu, 10 Dec 2026 13:00:00 GMT",
+        "Summary": "Closing the Cash Flow Gap for Mexican SMEs Before 2027 Mexico Business News"
       },
       {
         "company_name": "Gap",
@@ -211,52 +301,30 @@
         "Link": "https://www.newstalkzb.co.nz/news/national/windy-gap-truck-and-trailer-blown-off-state-highway-5-road-closing/",
         "Published": "Thu, 10 Dec 2026 01:38:00 GMT",
         "Summary": "Truck and trailer blown off notorious stretch of Hawke's Bay highway Newstalk ZB"
-      }
-    ],
-    "Sam Edelman": [
-      {
-        "company_name": "Sam Edelman",
-        "event_type": "Closing",
-        "Title": "Famous retailer planning to close 50 stores by the end of 2026 - AL.com",
-        "Link": "https://www.al.com/business/2026/12/famous-retailer-planning-to-close-50-stores-by-the-end-of-2026.html",
-        "Published": "Wed, 09 Dec 2026 15:34:00 GMT",
-        "Summary": "Famous retailer planning to close 50 stores by the end of 2026 AL.com"
       },
       {
-        "company_name": "Sam Edelman",
+        "company_name": "Gap",
         "event_type": "Closing",
-        "Title": "Famous Footwear accelerates store closures amid declining sales - Chain Store Age",
-        "Link": "https://chainstoreage.com/famous-footwear-accelerates-store-closures-amid-declining-sales",
-        "Published": "Tue, 08 Dec 2026 18:47:41 GMT",
-        "Summary": "Famous Footwear accelerates store closures amid declining sales Chain Store Age"
+        "Title": "Closing the care gap: Providers tell Senate committee how AI must ease workforce strain without losing human touch - McKnight's Senior Living",
+        "Link": "https://www.mcknightsseniorliving.com/news/closing-the-care-gap-providers-tell-senate-committee-how-ai-must-ease-workforce-strain-without-losing-human-touch/",
+        "Published": "Fri, 11 Dec 2026 09:22:30 GMT",
+        "Summary": "Closing the care gap: Providers tell Senate committee how AI must ease workforce strain without losing human touch McKnight's Senior Living"
       },
       {
-        "company_name": "Sam Edelman",
+        "company_name": "Gap",
         "event_type": "Closing",
-        "Title": "Famous Footwear Closing Roughly 50 Locations Nationwide By Year's End - 97.3 The Dawg",
-        "Link": "https://973thedawg.com/famous-footwear-store-closures/",
-        "Published": "Thu, 10 Dec 2026 08:39:54 GMT",
-        "Summary": "Famous Footwear Closing Roughly 50 Locations Nationwide By Year's End 97.3 The Dawg"
-      }
-    ],
-    "SKECHERS": [
+        "Title": "Closing the Allocation Gap - www.cvc.com",
+        "Link": "https://www.cvc.com/media/insights/2026/closing-the-allocation-gap/",
+        "Published": "Fri, 11 Dec 2026 09:13:43 GMT",
+        "Summary": "Closing the Allocation Gap www.cvc.com"
+      },
       {
-        "company_name": "SKECHERS",
+        "company_name": "Gap",
         "event_type": "Closing",
-        "Title": "New Skechers store at Broughton Shopping Park moves a step closer to opening - Chester Standard",
-        "Link": "https://www.chesterstandard.co.uk/news/26802993.skechers-store-broughton-shopping-park-moves-closer/",
-        "Published": "Wed, 09 Dec 2026 13:13:36 GMT",
-        "Summary": "New Skechers store at Broughton Shopping Park moves a step closer to opening Chester Standard"
-      }
-    ],
-    "Steve Madden": [
-      {
-        "company_name": "Steve Madden",
-        "event_type": "Closing",
-        "Title": "Beloved footwear retailer confirms 50 locations are shutting down in the next few weeks - New York Post",
-        "Link": "https://nypost.com/2026/12/08/lifestyle/famous-footwear-to-close-50-locations-by-the-end-of-december/",
-        "Published": "Tue, 08 Dec 2026 15:10:00 GMT",
-        "Summary": "Beloved footwear retailer confirms 50 locations are shutting down in the next few weeks New York Post"
+        "Title": "Rivals closing the gap keeps Wolff cautious for next season - NST Online",
+        "Link": "https://www.nst.com.my/sports/motor-sports/2026/12/1596922/rivals-closing-gap-keeps-wolff-cautious-next-season",
+        "Published": "Fri, 11 Dec 2026 05:30:00 GMT",
+        "Summary": "Rivals closing the gap keeps Wolff cautious for next season NST Online"
       }
     ],
     "Stuart Weitzman": [
@@ -271,36 +339,10 @@
       {
         "company_name": "Stuart Weitzman",
         "event_type": "Closing",
-        "Title": "Famous Footwear accelerates store closures amid declining sales - Chain Store Age",
-        "Link": "https://chainstoreage.com/famous-footwear-accelerates-store-closures-amid-declining-sales",
-        "Published": "Tue, 08 Dec 2026 18:47:41 GMT",
-        "Summary": "Famous Footwear accelerates store closures amid declining sales Chain Store Age"
-      },
-      {
-        "company_name": "Stuart Weitzman",
-        "event_type": "Closing",
-        "Title": "Famous Footwear to close 50 stores by the end of the year - Retail Dive",
-        "Link": "https://www.retaildive.com/news/famous-footwear-to-close-50-stores-caleres-q3/876680/",
-        "Published": "Tue, 08 Dec 2026 17:22:43 GMT",
-        "Summary": "Famous Footwear to close 50 stores by the end of the year Retail Dive"
-      },
-      {
-        "company_name": "Stuart Weitzman",
-        "event_type": "Closing",
         "Title": "Famous Footwear Closing Roughly 50 Locations Nationwide By Year's End - Hot 107.9",
         "Link": "https://1079ishot.com/ixp/33/p/famous-footwear-store-closures/",
         "Published": "Thu, 10 Dec 2026 08:40:42 GMT",
         "Summary": "Famous Footwear Closing Roughly 50 Locations Nationwide By Year's End Hot 107.9"
-      }
-    ],
-    "The UPS Store": [
-      {
-        "company_name": "The UPS Store",
-        "event_type": "Opening",
-        "Title": "UPS Store Coming to McMinnville - Upper Cumberland Business Journal",
-        "Link": "https://www.ucbjournal.com/ups-store-coming-soon-to-mcminnville/",
-        "Published": "Tue, 08 Dec 2026 15:30:00 GMT",
-        "Summary": "UPS Store Coming to McMinnville Upper Cumberland Business Journal"
       }
     ],
     "TradeMark Properties": [
@@ -323,14 +365,14 @@
         "Summary": "Deckers Outdoors Trades at Discounted Valuation: Should Investors Buy? TradingView"
       }
     ],
-    "Valvoline Instant Oil Change": [
+    "True Value Hardware": [
       {
-        "company_name": "Valvoline Instant Oil Change",
-        "event_type": "Opening",
-        "Title": "Floresville Is Getting a Valvoline Oil Change Shop - Whatnow",
-        "Link": "https://whatnow.com/san-antonio/retail/floresville-is-getting-a-valvoline-oil-change-shop/",
-        "Published": "Wed, 09 Dec 2026 19:10:55 GMT",
-        "Summary": "Floresville Is Getting a Valvoline Oil Change Shop Whatnow"
+        "company_name": "True Value Hardware",
+        "event_type": "Closing",
+        "Title": "The True Value Hardware on 17th Street is Still Slated to Close by “December 31, 2026.” - PoPville",
+        "Link": "https://www.popville.com/2026/12/the-true-value-hardware-dc-17th-street-closing/",
+        "Published": "Thu, 10 Dec 2026 14:30:49 GMT",
+        "Summary": "The True Value Hardware on 17th Street is Still Slated to Close by “December 31, 2026.” PoPville"
       }
     ],
     "Vanderbilt's": [
@@ -341,32 +383,34 @@
         "Link": "https://wisevoter.com/world/us/tn/nashville/2026/12/09/vanderbilt-jared-curtis-sec-freshman-of-the-year",
         "Published": "Wed, 09 Dec 2026 19:50:00 GMT",
         "Summary": "Vanderbilt's Jared Curtis Named 2026 SEC Freshman of the Year After Strong Season Wisevoter"
+      }
+    ],
+    "Valvoline Instant Oil Change": [
+      {
+        "company_name": "Valvoline Instant Oil Change",
+        "event_type": "Opening",
+        "Title": "Floresville Is Getting a Valvoline Oil Change Shop - Whatnow",
+        "Link": "https://whatnow.com/san-antonio/retail/floresville-is-getting-a-valvoline-oil-change-shop/",
+        "Published": "Wed, 09 Dec 2026 19:10:55 GMT",
+        "Summary": "Floresville Is Getting a Valvoline Oil Change Shop Whatnow"
       },
       {
-        "company_name": "Vanderbilt's",
+        "company_name": "Valvoline Instant Oil Change",
         "event_type": "Closing",
-        "Title": "Vanderbilt’s Chandler Bing and Tyler Tanner Form a Dangerous 1-2 Punch - Last Word On Sports",
-        "Link": "https://lastwordonsports.com/basketball/2026/12/08/chandler-bing-sec/",
-        "Published": "Tue, 08 Dec 2026 16:55:32 GMT",
-        "Summary": "Vanderbilt’s Chandler Bing and Tyler Tanner Form a Dangerous 1-2 Punch Last Word On Sports"
+        "Title": "Virginia Man Beats Nearly Half a Million Entries to Win Valpak Clipp's First-Ever Car Giveaway - PR Newswire",
+        "Link": "https://www.prnewswire.com/news-releases/virginia-man-beats-nearly-half-a-million-entries-to-win-valpak-clipps-first-ever-car-giveaway-302962375.html",
+        "Published": "Thu, 10 Dec 2026 14:00:00 GMT",
+        "Summary": "Virginia Man Beats Nearly Half a Million Entries to Win Valpak Clipp's First-Ever Car Giveaway PR Newswire"
       }
     ],
     "Whole Earth Provision Co": [
       {
         "company_name": "Whole Earth Provision Co",
-        "event_type": "Opening",
-        "Title": "Gorjana Plans New Store At NorthPark Center In Dallas - NewsBreak: Local News & Alerts",
-        "Link": "https://www.newsbreak.com/news/5056424672145-gorjana-plans-new-store-at-northpark-center-in-dallas",
-        "Published": "Tue, 08 Dec 2026 21:18:58 GMT",
-        "Summary": "Gorjana Plans New Store At NorthPark Center In Dallas NewsBreak: Local News & Alerts"
-      },
-      {
-        "company_name": "Whole Earth Provision Co",
         "event_type": "Closing",
-        "Title": "Outdoor mall store announces it’s closing its doors for good after 35 years - The Sun",
-        "Link": "https://www.the-sun.com/money/17413479/whole-earth-provision-co-mockingbird-central-plaza-dallas-texas/",
-        "Published": "Tue, 08 Dec 2026 15:25:30 GMT",
-        "Summary": "Outdoor mall store announces it’s closing its doors for good after 35 years The Sun"
+        "Title": "Whole Earth Provision Co. to Close Dallas Store After 35 Years - SGB Media",
+        "Link": "https://sgbonline.com/whole-earth-provision-co-to-close-dallas-store-after-35-years/",
+        "Published": "Thu, 10 Dec 2026 22:46:56 GMT",
+        "Summary": "Whole Earth Provision Co. to Close Dallas Store After 35 Years SGB Media"
       }
     ],
     "Wilder": [
@@ -377,24 +421,6 @@
         "Link": "https://sheffunitedway.co.uk/2026/12/09/we-got-our-rewards-wilder-encouraged-by-resiliency-in-late-comeback/",
         "Published": "Wed, 09 Dec 2026 15:00:00 GMT",
         "Summary": "“We got our rewards” – Wilder Encouraged By Resiliency in Late Comeback Sheff United Way"
-      },
-      {
-        "company_name": "Wilder",
-        "event_type": "Closing",
-        "Title": "Chris Wilder hails Sheffield United ‘character’ after dramatic draw at Millwall - Stowmarket Mercury",
-        "Link": "https://www.stowmarketmercury.co.uk/sport/national/26800881.chris-wilder-hails-sheffield-united-character-dramatic-draw-millwall/",
-        "Published": "Tue, 08 Dec 2026 23:01:56 GMT",
-        "Summary": "Chris Wilder hails Sheffield United ‘character’ after dramatic draw at Millwall Stowmarket Mercury"
-      }
-    ],
-    "WSS": [
-      {
-        "company_name": "WSS",
-        "event_type": "Closing",
-        "Title": "Riata closes $750m sale of WSS to Foot Locker - PEI Private Equity",
-        "Link": "https://www.privateequityinternational.com/riata-closes-750m-sale-of-wss-to-foot-locker/",
-        "Published": "Tue, 08 Dec 2026 03:33:02 GMT",
-        "Summary": "Riata closes $750m sale of WSS to Foot Locker PEI Private Equity"
       }
     ]
   }
