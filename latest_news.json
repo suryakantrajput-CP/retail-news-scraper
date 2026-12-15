@@ -1,44 +1,230 @@
 {
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-15",
   "data": {
-    "Disney Store": [
+    "Eyemart Express": [
       {
-        "company_name": "Disney Store",
+        "company_name": "Eyemart Express",
         "event_type": "Opening",
-        "Title": "Figment Shoulder Plush Coming Soon to Disney Store - NewsBreak: Local News & Alerts",
-        "Link": "https://www.newsbreak.com/wdw-news-today-411289059/5064603187063-figment-shoulder-plush-coming-soon-to-disney-store",
-        "Published": "Sat, 12 Dec 2026 01:33:18 GMT",
-        "Summary": "Figment Shoulder Plush Coming Soon to Disney Store NewsBreak: Local News & Alerts"
+        "Title": "Eyemart Express to open first Greenville store Friday - Herald-Banner",
+        "Link": "https://www.heraldbanner.com/news/local_news/eyemart-express-to-open-first-greenville-store-friday/article_a5e6a941-9d33-4abd-b0cf-a70b7bee96bd.html",
+        "Published": "Mon, 14 Dec 2026 15:41:00 GMT",
+        "Summary": "Eyemart Express to open first Greenville store Friday Herald-Banner"
       }
     ],
-    "Jersey Mike's": [
+    "BFGoodrich": [
       {
-        "company_name": "Jersey Mike's",
+        "company_name": "BFGoodrich",
         "event_type": "Opening",
-        "Title": "Jersey Mike’s Subs Opens New Glassboro Location on Delsea Drive - 42 Freeway",
-        "Link": "https://42freeway.com/news/jersey-mikes-subs-opens-new-glassboro-location-on-delsea-drive/",
-        "Published": "Sat, 12 Dec 2026 21:55:38 GMT",
-        "Summary": "Jersey Mike’s Subs Opens New Glassboro Location on Delsea Drive 42 Freeway"
+        "Title": "Discount Tire’s new Oregon store marks 1,300 locations - Tire Business",
+        "Link": "https://www.tirebusiness.com/company-moves/expansion/tb-discount-tire-opens-1300-store/",
+        "Published": "Tue, 15 Dec 2026 16:39:00 GMT",
+        "Summary": "Discount Tire’s new Oregon store marks 1,300 locations Tire Business"
       }
     ],
-    "Jersey Mike's Subs": [
+    "HCA Healthcare": [
       {
-        "company_name": "Jersey Mike's Subs",
+        "company_name": "HCA Healthcare",
+        "event_type": "Closing",
+        "Title": "Deals tracker: DataSpring acquires Baton Health - Modern Healthcare",
+        "Link": "https://www.modernhealthcare.com/mergers-acquisitions/mh-healthcare-deals-live-updates/",
+        "Published": "Tue, 15 Dec 2026 11:02:43 GMT",
+        "Summary": "Deals tracker: DataSpring acquires Baton Health Modern Healthcare"
+      }
+    ],
+    "Guardian Pharmacy": [
+      {
+        "company_name": "Guardian Pharmacy",
         "event_type": "Opening",
-        "Title": "Jersey Mike’s Subs Opens New Glassboro Location on Delsea Drive - 42 Freeway",
-        "Link": "https://42freeway.com/news/jersey-mikes-subs-opens-new-glassboro-location-on-delsea-drive/",
-        "Published": "Sat, 12 Dec 2026 21:55:38 GMT",
-        "Summary": "Jersey Mike’s Subs Opens New Glassboro Location on Delsea Drive 42 Freeway"
+        "Title": "Dutch Bros + 6 more new Huntsville openings + 2 businesses closing soon [Dec 14, 2026] - Hville Blast",
+        "Link": "https://hvilleblast.com/7-new-huntsville-openings-2-businesses-now-closed/",
+        "Published": "Mon, 14 Dec 2026 20:53:01 GMT",
+        "Summary": "Dutch Bros + 6 more new Huntsville openings + 2 businesses closing soon [Dec 14, 2026] Hville Blast"
+      },
+      {
+        "company_name": "Guardian Pharmacy",
+        "event_type": "Closing",
+        "Title": "Dutch Bros + 6 more new Huntsville openings + 2 businesses closing soon [Dec 14, 2026] - Hville Blast",
+        "Link": "https://hvilleblast.com/7-new-huntsville-openings-2-businesses-now-closed/",
+        "Published": "Mon, 14 Dec 2026 20:53:01 GMT",
+        "Summary": "Dutch Bros + 6 more new Huntsville openings + 2 businesses closing soon [Dec 14, 2026] Hville Blast"
+      }
+    ],
+    "Levi Strauss & Co.": [
+      {
+        "company_name": "Levi Strauss & Co.",
+        "event_type": "Closing",
+        "Title": "Levi’s Epping closure adds to South Africa’s manufacturing jobs crisis - IOL",
+        "Link": "https://iol.co.za/capetimes/news/2026-12-06-levis-epping-closure-adds-to-south-africas-manufacturing-jobs-crisis/",
+        "Published": "Sun, 13 Dec 2026 08:00:00 GMT",
+        "Summary": "Levi’s Epping closure adds to South Africa’s manufacturing jobs crisis IOL"
+      }
+    ],
+    "One Medical": [
+      {
+        "company_name": "One Medical",
+        "event_type": "Closing",
+        "Title": "Deals tracker: DataSpring acquires Baton Health - Modern Healthcare",
+        "Link": "https://www.modernhealthcare.com/mergers-acquisitions/mh-healthcare-deals-live-updates/",
+        "Published": "Tue, 15 Dec 2026 11:02:43 GMT",
+        "Summary": "Deals tracker: DataSpring acquires Baton Health Modern Healthcare"
+      }
+    ],
+    "Sam Edelman": [
+      {
+        "company_name": "Sam Edelman",
+        "event_type": "Closing",
+        "Title": "Popular shoe store chain to close 50 stores - KTLA",
+        "Link": "https://ktla.com/news/nationworld/famous-footwear-store-closures-2026/",
+        "Published": "Tue, 15 Dec 2026 00:12:55 GMT",
+        "Summary": "Popular shoe store chain to close 50 stores KTLA"
+      },
+      {
+        "company_name": "Sam Edelman",
+        "event_type": "Closing",
+        "Title": "Footwear giant behind Stuart Weitzman to close stores of sister label - Daily Mail",
+        "Link": "https://www.dailymail.com/yourmoney/article-16367625/caleres-famous-footwear-store-closures.html",
+        "Published": "Mon, 14 Dec 2026 16:24:34 GMT",
+        "Summary": "Footwear giant behind Stuart Weitzman to close stores of sister label Daily Mail"
+      }
+    ],
+    "Spectrum": [
+      {
+        "company_name": "Spectrum",
+        "event_type": "Closing",
+        "Title": "Lakers May Need to Find New TV Home as Spectrum Tells Team It Will Shutter SportsNet - The Hollywood Reporter",
+        "Link": "https://www.hollywoodreporter.com/business/business-news/spectrum-sportsnet-shutting-down-lakers-rights-limbo-1236776605/",
+        "Published": "Tue, 15 Dec 2026 01:18:12 GMT",
+        "Summary": "Lakers May Need to Find New TV Home as Spectrum Tells Team It Will Shutter SportsNet The Hollywood Reporter"
+      },
+      {
+        "company_name": "Spectrum",
+        "event_type": "Closing",
+        "Title": "Lakers' local TV partner says it will stop paying $200M annual rights fee with it 'closing up shop:' report - Fox News",
+        "Link": "https://www.foxnews.com/outkick-sports/lakers-local-tv-partner-stop-paying-200m-annual-rights-fee-closing-shop-report",
+        "Published": "Tue, 15 Dec 2026 01:07:42 GMT",
+        "Summary": "Lakers' local TV partner says it will stop paying $200M annual rights fee with it 'closing up shop:' report Fox News"
+      },
+      {
+        "company_name": "Spectrum",
+        "event_type": "Closing",
+        "Title": "Spectrum SportsNet shutting down, won’t broadcast Lakers games after this season - Yahoo Sports",
+        "Link": "https://sports.yahoo.com/sports-business/articles/spectrum-sportsnet-shutting-down-won-004710569.html",
+        "Published": "Tue, 15 Dec 2026 00:47:00 GMT",
+        "Summary": "Spectrum SportsNet shutting down, won’t broadcast Lakers games after this season Yahoo Sports"
+      }
+    ],
+    "The Manitowoc Company": [
+      {
+        "company_name": "The Manitowoc Company",
+        "event_type": "Closing",
+        "Title": "CNH Industrial N.V. (CNH) stock price, news, quote and history - Yahoo Finance UK",
+        "Link": "https://uk.finance.yahoo.com/quote/CNH/",
+        "Published": "Mon, 14 Dec 2026 16:36:28 GMT",
+        "Summary": "CNH Industrial N.V. (CNH) stock price, news, quote and history Yahoo Finance UK"
+      }
+    ],
+    "Stuart Weitzman": [
+      {
+        "company_name": "Stuart Weitzman",
+        "event_type": "Closing",
+        "Title": "Popular shoe store chain to close 50 stores - KTLA",
+        "Link": "https://ktla.com/news/nationworld/famous-footwear-store-closures-2026/",
+        "Published": "Tue, 15 Dec 2026 00:12:55 GMT",
+        "Summary": "Popular shoe store chain to close 50 stores KTLA"
+      },
+      {
+        "company_name": "Stuart Weitzman",
+        "event_type": "Closing",
+        "Title": "Footwear giant behind Stuart Weitzman to close stores of sister label - Daily Mail",
+        "Link": "https://www.dailymail.com/yourmoney/article-16367625/caleres-famous-footwear-store-closures.html",
+        "Published": "Mon, 14 Dec 2026 16:24:34 GMT",
+        "Summary": "Footwear giant behind Stuart Weitzman to close stores of sister label Daily Mail"
+      }
+    ],
+    "Vanderbilt's": [
+      {
+        "company_name": "Vanderbilt's",
+        "event_type": "Closing",
+        "Title": "Avery Oder’s goal in OT helps Duke women beat Vanderbilt 2-1 for 1st College Cup title - Orlando Sentinel",
+        "Link": "https://www.orlandosentinel.com/2026/12/13/avery-oders-goal-in-ot-helps-duke-women-beat-vanderbilt-2-1-for-1st-college-cup-title/",
+        "Published": "Mon, 14 Dec 2026 04:28:27 GMT",
+        "Summary": "Avery Oder’s goal in OT helps Duke women beat Vanderbilt 2-1 for 1st College Cup title Orlando Sentinel"
+      }
+    ],
+    "Vans": [
+      {
+        "company_name": "Vans",
+        "event_type": "Opening",
+        "Title": "Vans x Lil Uzi Vert Authentic 44 LX and Old Skool 36 LX: Coming Soon to Complex - NewsBreak: Local News & Alerts",
+        "Link": "https://www.newsbreak.com/complex-312611388/5069602530012-vans-x-lil-uzi-vert-authentic-44-lx-and-old-skool-36-lx-coming-soon-to-complex",
+        "Published": "Mon, 14 Dec 2026 18:18:26 GMT",
+        "Summary": "Vans x Lil Uzi Vert Authentic 44 LX and Old Skool 36 LX: Coming Soon to Complex NewsBreak: Local News & Alerts"
       }
     ],
     "Gap": [
       {
         "company_name": "Gap",
-        "event_type": "Opening",
-        "Title": "Zaccagni’s penalty gives Lazio 2-1 derby win as Roma coach sent off - ABC News - Breaking News, Latest News and Videos",
-        "Link": "https://abcnews.com/Sports/wireStory/zaccagnis-penalty-lazio-2-1-derby-win-roma-138884787",
-        "Published": "Sun, 13 Dec 2026 15:35:06 GMT",
-        "Summary": "Zaccagni’s penalty gives Lazio 2-1 derby win as Roma coach sent off ABC News - Breaking News, Latest News and Videos"
+        "event_type": "Closing",
+        "Title": "Closing the C-Suite Compliance Gap - HRO Today",
+        "Link": "https://www.hrotoday.com/news/current-features/closing-the-c-suite-compliance-gap/",
+        "Published": "Tue, 15 Dec 2026 15:47:52 GMT",
+        "Summary": "Closing the C-Suite Compliance Gap HRO Today"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Closing deprivation gap in cancer screening could find 2,000 more cancers a year - Healthcare Leader News",
+        "Link": "https://healthcareleadernews.com/news/closing-deprivation-gap-in-cancer-screening-could-find-2000-more-cancers-a-year/",
+        "Published": "Tue, 15 Dec 2026 14:10:25 GMT",
+        "Summary": "Closing deprivation gap in cancer screening could find 2,000 more cancers a year Healthcare Leader News"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Claire Ainsley: Closing the gap in public trust - Local Government Chronicle",
+        "Link": "https://www.lgcplus.com/politics/governance-and-structure/claire-ainsley-closing-the-gap-in-public-trust-15-12-2026/",
+        "Published": "Tue, 15 Dec 2026 11:48:45 GMT",
+        "Summary": "Claire Ainsley: Closing the gap in public trust Local Government Chronicle"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Closing the AI Agent Security Gap: Why Red-Teaming Models Fails Without Cloud and Identity Hardening + Video - Howl.Link",
+        "Link": "https://t.co/kUd8i8rx0W",
+        "Published": "Tue, 15 Dec 2026 10:06:51 GMT",
+        "Summary": "Closing the AI Agent Security Gap: Why Red-Teaming Models Fails Without Cloud and Identity Hardening + Video Howl.Link"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Closing the Gap One Nurse at a Time: Building a Global Children's Palliative Care Nursing Community - eHospice",
+        "Link": "https://ehospice.com/inter_childrens_posts/closing-the-gap-one-nurse-at-a-time-building-a-global-childrens-palliative-care-nursing-community/",
+        "Published": "Tue, 15 Dec 2026 09:34:15 GMT",
+        "Summary": "Closing the Gap One Nurse at a Time: Building a Global Children's Palliative Care Nursing Community eHospice"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "DeepSeek's New Model Priced at Just 1/33 of Claude, Closing Gap on Nvidia With AI-Written Operators - BigGo Finance",
+        "Link": "https://finance.biggo.com/news/4ab0d414-7a82-4807-916a-c09888c67198",
+        "Published": "Tue, 15 Dec 2026 09:25:00 GMT",
+        "Summary": "DeepSeek's New Model Priced at Just 1/33 of Claude, Closing Gap on Nvidia With AI-Written Operators BigGo Finance"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "She Hacks AI 2027: Closing the Gender Gap in Artificial Intelligence Through Secure Vibe Coding and Hackathon Engineering + Video - Howl.Link",
+        "Link": "https://t.co/UCcSYaWuxq",
+        "Published": "Tue, 15 Dec 2026 08:33:39 GMT",
+        "Summary": "She Hacks AI 2027: Closing the Gender Gap in Artificial Intelligence Through Secure Vibe Coding and Hackathon Engineering + Video Howl.Link"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Closing the Agentic Visibility Gap: Uncovering Hidden MCP Servers, Over-Permissioned Skills, and Plaintext Tokens on Endpoints + Video - Howl.Link",
+        "Link": "https://t.co/Riv7uh83ok",
+        "Published": "Tue, 15 Dec 2026 04:24:03 GMT",
+        "Summary": "Closing the Agentic Visibility Gap: Uncovering Hidden MCP Servers, Over-Permissioned Skills, and Plaintext Tokens on Endpoints + Video Howl.Link"
       },
       {
         "company_name": "Gap",
@@ -51,22 +237,6 @@
       {
         "company_name": "Gap",
         "event_type": "Closing",
-        "Title": "Closing the kidney care gap - NST Online",
-        "Link": "https://www.nst.com.my/lifestyle/heal/2026/12/1598759/closing-kidney-care-gap",
-        "Published": "Sun, 13 Dec 2026 22:10:10 GMT",
-        "Summary": "Closing the kidney care gap NST Online"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Beyond Awareness: How Enable is Closing the Behaviour Gap in Lassa Fever Response - THISDAYLIVE",
-        "Link": "https://www.thisdaylive.com/2026/12/13/beyond-awareness-how-enable-is-closing-the-behaviour-gap-in-lassa-fever-response/",
-        "Published": "Sun, 13 Dec 2026 16:23:50 GMT",
-        "Summary": "Beyond Awareness: How Enable is Closing the Behaviour Gap in Lassa Fever Response THISDAYLIVE"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
         "Title": "Alphabet Seen Closing $1.9 Trillion Gap to Apple by 2028 as AI Bets Pay Off - BigGo Finance",
         "Link": "https://finance.biggo.com/news/7f46358d-7e0c-48f8-8bca-84f1c86e069e",
         "Published": "Sun, 13 Dec 2026 15:05:00 GMT",
@@ -75,50 +245,26 @@
       {
         "company_name": "Gap",
         "event_type": "Closing",
-        "Title": "Closing The Gap - Guyana Chronicle",
-        "Link": "https://guyanachronicle.com/2026/12/13/closing-the-gap-2/",
-        "Published": "Sun, 13 Dec 2026 07:35:48 GMT",
-        "Summary": "Closing The Gap Guyana Chronicle"
+        "Title": "Closing the AI Visibility Gap: Securing Machine-Readable Professional Identity Against LLM Hallucination and Entity Spoofing + Video - Howl.Link",
+        "Link": "https://t.co/KlP2XDhTL0",
+        "Published": "Mon, 14 Dec 2026 21:31:01 GMT",
+        "Summary": "Closing the AI Visibility Gap: Securing Machine-Readable Professional Identity Against LLM Hallucination and Entity Spoofing + Video Howl.Link"
       },
       {
         "company_name": "Gap",
         "event_type": "Closing",
-        "Title": "Stallion Showcase 2027 | Closing the equine nutrition gap: Amino Boost - Tri-State Livestock News",
-        "Link": "https://www.tsln.com/news/special-interest/stallion-showcase/stallion-showcase-2027-closing-the-equine-nutrition-gap-amino-boost/",
-        "Published": "Sat, 12 Dec 2026 23:55:38 GMT",
-        "Summary": "Stallion Showcase 2027 | Closing the equine nutrition gap: Amino Boost Tri-State Livestock News"
+        "Title": "Closing the manufacturing execution gap: Moving from visibility to AI-driven action - Manufacturing Dive",
+        "Link": "https://www.manufacturingdive.com/spons/closing-the-manufacturing-execution-gap-moving-from-visibility-to-ai-drive/876239/",
+        "Published": "Mon, 14 Dec 2026 11:35:24 GMT",
+        "Summary": "Closing the manufacturing execution gap: Moving from visibility to AI-driven action Manufacturing Dive"
       },
       {
         "company_name": "Gap",
         "event_type": "Closing",
-        "Title": "Iowa's billion dollar budget gap, closing the hemp loophole and other news you need to know - Iowa Public Radio",
-        "Link": "https://www.iowapublicradio.org/podcast/river-to-river/2026-12-12/iowas-billion-dollar-budget-gap-closing-the-hemp-loophole-and-other-news-you-need-to-know",
-        "Published": "Sat, 12 Dec 2026 13:02:45 GMT",
-        "Summary": "Iowa's billion dollar budget gap, closing the hemp loophole and other news you need to know Iowa Public Radio"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "'Aboriginal communities know what matters most to their mob': Funding available for NSW Closing the Gap projects - National Indigenous Times",
-        "Link": "https://nit.com.au/14-12-2026/28029/aboriginal-communities-know-what-matters-most-to-their-mob-funding-available-for-nsw-closing-the-gap-projects",
-        "Published": "Mon, 14 Dec 2026 07:15:00 GMT",
-        "Summary": "'Aboriginal communities know what matters most to their mob': Funding available for NSW Closing the Gap projects National Indigenous Times"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "From First Cheque To Lasting Company: Closing India's Scale-up Gap - BWDisrupt",
-        "Link": "https://www.bwdisrupt.com/article/from-first-cheque-to-lasting-company-closing-india-s-scale-up-gap-638081",
-        "Published": "Mon, 14 Dec 2026 04:46:31 GMT",
-        "Summary": "From First Cheque To Lasting Company: Closing India's Scale-up Gap BWDisrupt"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "ECRL: Closing the gap between Malaysia’s east and west coasts — Vasanthi Ramachandran - Malay Mail",
-        "Link": "https://www.malaymail.com/news/what-you-think/2026/12/14/ecrl-closing-the-gap-between-malaysias-east-and-west-coasts-vasanthi-ramachandran/247125",
-        "Published": "Mon, 14 Dec 2026 02:26:29 GMT",
-        "Summary": "ECRL: Closing the gap between Malaysia’s east and west coasts — Vasanthi Ramachandran Malay Mail"
+        "Title": "Closing the skills gap - Comms Business",
+        "Link": "https://www.commsbusiness.co.uk/content/market-report/closing-the-skills-gap",
+        "Published": "Mon, 14 Dec 2026 10:31:11 GMT",
+        "Summary": "Closing the skills gap Comms Business"
       },
       {
         "company_name": "Gap",
@@ -127,62 +273,6 @@
         "Link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283610",
         "Published": "Mon, 14 Dec 2026 01:06:04 GMT",
         "Summary": "Samsung Raises HBM Market Share To 35%, Closing Gap With SK hynix To 9 Percentage Points Businesskorea"
-      }
-    ],
-    "Sam Edelman": [
-      {
-        "company_name": "Sam Edelman",
-        "event_type": "Closing",
-        "Title": "Glenn Close, 79, Wore the Sleek Winter Boots That Make Even Casual Jeans Look Polished — from $32 on Amazon - شبكة تواصل الإخبارية",
-        "Link": "https://twaslnews1.twaslnews.com/9450409/",
-        "Published": "Sun, 13 Dec 2026 11:38:48 GMT",
-        "Summary": "Glenn Close, 79, Wore the Sleek Winter Boots That Make Even Casual Jeans Look Polished — from $32 on Amazon شبكة تواصل الإخبارية"
-      },
-      {
-        "company_name": "Sam Edelman",
-        "event_type": "Closing",
-        "Title": "Famous retailer planning to close 50 stores by the end of 2026 - AL.com",
-        "Link": "https://www.al.com/business/2026/12/famous-retailer-planning-to-close-50-stores-by-the-end-of-2026.html",
-        "Published": "Sat, 12 Dec 2026 11:00:00 GMT",
-        "Summary": "Famous retailer planning to close 50 stores by the end of 2026 AL.com"
-      }
-    ],
-    "Stuart Weitzman": [
-      {
-        "company_name": "Stuart Weitzman",
-        "event_type": "Closing",
-        "Title": "Famous retailer planning to close 50 stores by the end of 2026 - AL.com",
-        "Link": "https://www.al.com/business/2026/12/famous-retailer-planning-to-close-50-stores-by-the-end-of-2026.html",
-        "Published": "Sat, 12 Dec 2026 11:00:00 GMT",
-        "Summary": "Famous retailer planning to close 50 stores by the end of 2026 AL.com"
-      }
-    ],
-    "Verizon Wireless": [
-      {
-        "company_name": "Verizon Wireless",
-        "event_type": "Closing",
-        "Title": "Verizon CEO Dan Schulman Puts $8 Billion Toward Bringing Together Home Internet and Wireless - Observer",
-        "Link": "https://observer.com/2026/12/verizon-ceo-dan-schulman-puts-8-billion-toward-bringing-together-home-internet-and-wireless/",
-        "Published": "Sat, 12 Dec 2026 18:21:44 GMT",
-        "Summary": "Verizon CEO Dan Schulman Puts $8 Billion Toward Bringing Together Home Internet and Wireless Observer"
-      }
-    ],
-    "Wilder": [
-      {
-        "company_name": "Wilder",
-        "event_type": "Closing",
-        "Title": "Deontay Wilder KO’d By Martin Bakole - Fightful",
-        "Link": "https://www.fightful.com/boxing/deontay-wilder-kod-by-martin-bakole/",
-        "Published": "Sat, 12 Dec 2026 03:01:37 GMT",
-        "Summary": "Deontay Wilder KO’d By Martin Bakole Fightful"
-      },
-      {
-        "company_name": "Wilder",
-        "event_type": "Closing",
-        "Title": "Deontay Wilder vs. Martin Bakole result: 304lb heavyweight scores faceplant knockout - Bloody Elbow",
-        "Link": "https://bloodyelbow.com/2026/12/11/deontay-wilder-vs-martin-bakole-result-304lb-heavyweight-scores-faceplant-knockout/",
-        "Published": "Sat, 12 Dec 2026 01:14:43 GMT",
-        "Summary": "Deontay Wilder vs. Martin Bakole result: 304lb heavyweight scores faceplant knockout Bloody Elbow"
       }
     ],
     "Wren Kitchens": [
