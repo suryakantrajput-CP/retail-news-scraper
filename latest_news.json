@@ -1,16 +1,6 @@
 {
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-16",
   "data": {
-    "Eyemart Express": [
-      {
-        "company_name": "Eyemart Express",
-        "event_type": "Opening",
-        "Title": "Eyemart Express to open first Greenville store Friday - Herald-Banner",
-        "Link": "https://www.heraldbanner.com/news/local_news/eyemart-express-to-open-first-greenville-store-friday/article_a5e6a941-9d33-4abd-b0cf-a70b7bee96bd.html",
-        "Published": "Mon, 14 Dec 2026 15:41:00 GMT",
-        "Summary": "Eyemart Express to open first Greenville store Friday Herald-Banner"
-      }
-    ],
     "BFGoodrich": [
       {
         "company_name": "BFGoodrich",
@@ -21,13 +11,23 @@
         "Summary": "Discount Tire’s new Oregon store marks 1,300 locations Tire Business"
       }
     ],
+    "Eyemart Express": [
+      {
+        "company_name": "Eyemart Express",
+        "event_type": "Opening",
+        "Title": "Eyemart Express to open first Greenville store Friday - Herald-Banner",
+        "Link": "https://www.heraldbanner.com/news/local_news/eyemart-express-to-open-first-greenville-store-friday/article_a5e6a941-9d33-4abd-b0cf-a70b7bee96bd.html",
+        "Published": "Mon, 14 Dec 2026 15:41:00 GMT",
+        "Summary": "Eyemart Express to open first Greenville store Friday Herald-Banner"
+      }
+    ],
     "HCA Healthcare": [
       {
         "company_name": "HCA Healthcare",
         "event_type": "Closing",
         "Title": "Deals tracker: DataSpring acquires Baton Health - Modern Healthcare",
         "Link": "https://www.modernhealthcare.com/mergers-acquisitions/mh-healthcare-deals-live-updates/",
-        "Published": "Tue, 15 Dec 2026 11:02:43 GMT",
+        "Published": "Mon, 14 Dec 2026 08:00:00 GMT",
         "Summary": "Deals tracker: DataSpring acquires Baton Health Modern Healthcare"
       }
     ],
@@ -49,14 +49,24 @@
         "Summary": "Dutch Bros + 6 more new Huntsville openings + 2 businesses closing soon [Dec 14, 2026] Hville Blast"
       }
     ],
-    "Levi Strauss & Co.": [
+    "Krispy Kreme Doughnuts": [
       {
-        "company_name": "Levi Strauss & Co.",
+        "company_name": "Krispy Kreme Doughnuts",
         "event_type": "Closing",
-        "Title": "Levi’s Epping closure adds to South Africa’s manufacturing jobs crisis - IOL",
-        "Link": "https://iol.co.za/capetimes/news/2026-12-06-levis-epping-closure-adds-to-south-africas-manufacturing-jobs-crisis/",
-        "Published": "Sun, 13 Dec 2026 08:00:00 GMT",
-        "Summary": "Levi’s Epping closure adds to South Africa’s manufacturing jobs crisis IOL"
+        "Title": "Krispy Kreme Expands Japan Network To 93 Stores - Retail News Asia",
+        "Link": "https://retailnews.asia/krispy-kreme-expands-japan-network-to-93-stores",
+        "Published": "Wed, 16 Dec 2026 06:14:49 GMT",
+        "Summary": "Krispy Kreme Expands Japan Network To 93 Stores Retail News Asia"
+      }
+    ],
+    "LabCorp": [
+      {
+        "company_name": "LabCorp",
+        "event_type": "Closing",
+        "Title": "OPKO Health to Sell Select BioReference Assets to Labcorp for $722M - TradingView",
+        "Link": "https://de.tradingview.com/news/zacks:558a64ff1094b:0-opko-health-to-sell-select-bioreference-assets-to-labcorp-for-722m/",
+        "Published": "Mon, 14 Dec 2026 21:02:17 GMT",
+        "Summary": "OPKO Health to Sell Select BioReference Assets to Labcorp for $722M TradingView"
       }
     ],
     "One Medical": [
@@ -65,8 +75,222 @@
         "event_type": "Closing",
         "Title": "Deals tracker: DataSpring acquires Baton Health - Modern Healthcare",
         "Link": "https://www.modernhealthcare.com/mergers-acquisitions/mh-healthcare-deals-live-updates/",
-        "Published": "Tue, 15 Dec 2026 11:02:43 GMT",
+        "Published": "Mon, 14 Dec 2026 08:00:00 GMT",
         "Summary": "Deals tracker: DataSpring acquires Baton Health Modern Healthcare"
+      }
+    ],
+    "Rockland Trust": [
+      {
+        "company_name": "Rockland Trust",
+        "event_type": "Opening",
+        "Title": "Plumbers’ Supply to open Lynn warehouse - Itemlive",
+        "Link": "https://itemlive.com/2026/12/15/plumbers-supply-to-open-lynn-warehouse/",
+        "Published": "Wed, 16 Dec 2026 01:48:06 GMT",
+        "Summary": "Plumbers’ Supply to open Lynn warehouse Itemlive"
+      }
+    ],
+    "Gap": [
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "CEE: Closing the innovation gap - FXStreet",
+        "Link": "https://www.fxstreet.com/analysis/cee-closing-the-innovation-gap-202612160700",
+        "Published": "Wed, 16 Dec 2026 07:00:00 GMT",
+        "Summary": "CEE: Closing the innovation gap FXStreet"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Closing the skills gap: Building future skills for the world’s workforce - World Bank Blogs",
+        "Link": "https://blogs.worldbank.org/en/voices/closing-the-skills-gap--building-future-skills-for-the-world-s-w",
+        "Published": "Wed, 16 Dec 2026 06:21:15 GMT",
+        "Summary": "Closing the skills gap: Building future skills for the world’s workforce World Bank Blogs"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Inquiry into racism recommends accelerating Closing the Gap measures - Medical Republic",
+        "Link": "https://www.medicalrepublic.com.au/inquiry-into-racism-recommends-accelerating-closing-the-gap-measures/132008",
+        "Published": "Wed, 16 Dec 2026 04:21:13 GMT",
+        "Summary": "Inquiry into racism recommends accelerating Closing the Gap measures Medical Republic"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Scientific Seminar on Health Economics Closing the gap: Can health economics reduce health inequity? - Novo Nordisk Fonden",
+        "Link": "https://novonordiskfonden.dk/en/events/scientific-seminar-on-health-economics-closing-the-gap-can-health-economics-reduce-health-inequity",
+        "Published": "Wed, 16 Dec 2026 03:43:09 GMT",
+        "Summary": "Scientific Seminar on Health Economics Closing the gap: Can health economics reduce health inequity? Novo Nordisk Fonden"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Mosquito nets: Closing the gap between distribution and use - Vanguard News",
+        "Link": "https://www.vanguardngr.com/2026/12/mosquito-nets-closing-the-gap-between-distribution-and-use/",
+        "Published": "Tue, 15 Dec 2026 23:09:40 GMT",
+        "Summary": "Mosquito nets: Closing the gap between distribution and use Vanguard News"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "AI-Enabled Cyberattacks: Can Your Defenses Keep Up? - Sophos",
+        "Link": "https://www.sophos.com/en-us/blog/outrunning-ai-enabled-attacks-closing-the-speed-gap-in-patching-and-incident-response",
+        "Published": "Tue, 15 Dec 2026 22:20:21 GMT",
+        "Summary": "AI-Enabled Cyberattacks: Can Your Defenses Keep Up? Sophos"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Old Navy and Gap stores in Philly to close in early 2027 - PhillyVoice",
+        "Link": "https://www.phillyvoice.com/gap-close-old-navy-stores-philly/",
+        "Published": "Tue, 15 Dec 2026 21:31:10 GMT",
+        "Summary": "Old Navy and Gap stores in Philly to close in early 2027 PhillyVoice"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "AI adoption: closing the gap in recruitment - Raconteur",
+        "Link": "https://www.raconteur.net/ai/ai-adoption-closing-the-gap-in-recruitment",
+        "Published": "Tue, 15 Dec 2026 21:02:11 GMT",
+        "Summary": "AI adoption: closing the gap in recruitment Raconteur"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "NEW: Old Navy & Gap to Close Several Philly Stores - 94.5 PST",
+        "Link": "https://wpst.com/old-navy-gap-philly-closures/",
+        "Published": "Tue, 15 Dec 2026 19:37:31 GMT",
+        "Summary": "NEW: Old Navy & Gap to Close Several Philly Stores 94.5 PST"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Connect to the Capitol: Gap closing in Graham-Andrews race, attacking cost of living - WCIV",
+        "Link": "https://abcnews4.com/news/lowcountry-and-state-politics/gallery/connect-to-the-capitol-gap-closing-in-graham-andrews-race-attacking-cost-of-living",
+        "Published": "Tue, 15 Dec 2026 19:20:56 GMT",
+        "Summary": "Connect to the Capitol: Gap closing in Graham-Andrews race, attacking cost of living WCIV"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Old Navy and Gap are closing stores in Center City and Franklin Mall - Inquirer.com",
+        "Link": "https://www.inquirer.com/business/old-navy-gap-closing-philadelphia-franklin-20261215.html",
+        "Published": "Tue, 15 Dec 2026 18:26:33 GMT",
+        "Summary": "Old Navy and Gap are closing stores in Center City and Franklin Mall Inquirer.com"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Gap and Old Navy closing 3 stores in Center City and Northeast Philadelphia - The Business Journals",
+        "Link": "https://www.bizjournals.com/philadelphia/news/2026/12/15/gap-old-navy-stores-closing-philadelphia.html",
+        "Published": "Tue, 15 Dec 2026 18:19:00 GMT",
+        "Summary": "Gap and Old Navy closing 3 stores in Center City and Northeast Philadelphia The Business Journals"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "SA’s beef export ambitions hinge on closing biosecurity gap - Daily Maverick",
+        "Link": "https://www.dailymaverick.co.za/article/2026-12-15-sas-beef-export-ambitions-hinge-on-closing-biosecurity-gap/",
+        "Published": "Tue, 15 Dec 2026 17:49:24 GMT",
+        "Summary": "SA’s beef export ambitions hinge on closing biosecurity gap Daily Maverick"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Watch Report warns China is closing the AI gap with the United States - Varney & Company - FOX One",
+        "Link": "https://www.fox.com/watch/clip/fmc-xpr7grw5z317yyp7/report-warns-china-is-closing-the-ai-gap-with-the-united-states",
+        "Published": "Tue, 15 Dec 2026 16:34:43 GMT",
+        "Summary": "Watch Report warns China is closing the AI gap with the United States - Varney & Company FOX One"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Closing the C-Suite Compliance Gap - HRO Today",
+        "Link": "https://www.hrotoday.com/news/current-features/closing-the-c-suite-compliance-gap/",
+        "Published": "Tue, 15 Dec 2026 15:47:52 GMT",
+        "Summary": "Closing the C-Suite Compliance Gap HRO Today"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Closing deprivation gap in cancer screening could find 2,000 more cancers a year - Healthcare Leader News",
+        "Link": "https://healthcareleadernews.com/news/closing-deprivation-gap-in-cancer-screening-could-find-2000-more-cancers-a-year/",
+        "Published": "Tue, 15 Dec 2026 14:10:25 GMT",
+        "Summary": "Closing deprivation gap in cancer screening could find 2,000 more cancers a year Healthcare Leader News"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Claire Ainsley: Closing the gap in public trust - Local Government Chronicle",
+        "Link": "https://www.lgcplus.com/politics/governance-and-structure/claire-ainsley-closing-the-gap-in-public-trust-15-12-2026/",
+        "Published": "Tue, 15 Dec 2026 11:49:46 GMT",
+        "Summary": "Claire Ainsley: Closing the gap in public trust Local Government Chronicle"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Closing the Gap One Nurse at a Time: Building a Global Children's Palliative Care Nursing Community - ehospice",
+        "Link": "https://ehospice.com/inter_childrens_posts/closing-the-gap-one-nurse-at-a-time-building-a-global-childrens-palliative-care-nursing-community/",
+        "Published": "Tue, 15 Dec 2026 09:34:15 GMT",
+        "Summary": "Closing the Gap One Nurse at a Time: Building a Global Children's Palliative Care Nursing Community ehospice"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "DeepSeek's New Model Priced at Just 1/33 of Claude, Closing Gap on Nvidia With AI-Written Operators - BigGo Finance",
+        "Link": "https://finance.biggo.com/news/4ab0d414-7a82-4807-916a-c09888c67198",
+        "Published": "Tue, 15 Dec 2026 09:25:00 GMT",
+        "Summary": "DeepSeek's New Model Priced at Just 1/33 of Claude, Closing Gap on Nvidia With AI-Written Operators BigGo Finance"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "19 Days Of Giving: Closing The Health Gap - FOX19 | Cincinnati",
+        "Link": "https://www.fox19.com/video/2026/12/15/19-days-giving-closing-health-gap/",
+        "Published": "Tue, 15 Dec 2026 01:44:47 GMT",
+        "Summary": "19 Days Of Giving: Closing The Health Gap FOX19 | Cincinnati"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Closing the Last-Mile Retail Gap: How Predictive AI and GenAI Unlocked 3% Topline Growth in CPG - Nasscom",
+        "Link": "https://community.nasscom.in/communities/retail-fmcg-cpg/closing-last-mile-retail-gap-how-predictive-ai-and-genai-unlocked-3",
+        "Published": "Mon, 14 Dec 2026 15:01:45 GMT",
+        "Summary": "Closing the Last-Mile Retail Gap: How Predictive AI and GenAI Unlocked 3% Topline Growth in CPG Nasscom"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Closing the manufacturing execution gap: Moving from visibility to AI-driven action - Manufacturing Dive",
+        "Link": "https://www.manufacturingdive.com/spons/closing-the-manufacturing-execution-gap-moving-from-visibility-to-ai-drive/876239/",
+        "Published": "Mon, 14 Dec 2026 11:35:24 GMT",
+        "Summary": "Closing the manufacturing execution gap: Moving from visibility to AI-driven action Manufacturing Dive"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Closing the skills gap - Comms Business",
+        "Link": "https://www.commsbusiness.co.uk/content/market-report/closing-the-skills-gap",
+        "Published": "Mon, 14 Dec 2026 10:31:11 GMT",
+        "Summary": "Closing the skills gap Comms Business"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Samsung Raises HBM Market Share To 35%, Closing Gap With SK hynix To 9 Percentage Points - Businesskorea",
+        "Link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283610",
+        "Published": "Mon, 14 Dec 2026 01:06:04 GMT",
+        "Summary": "Samsung Raises HBM Market Share To 35%, Closing Gap With SK hynix To 9 Percentage Points Businesskorea"
+      }
+    ],
+    "Quest Diagnostics": [
+      {
+        "company_name": "Quest Diagnostics",
+        "event_type": "Closing",
+        "Title": "Quest Diagnostics Incorporated Stock 12‑Month Price Target Raised to $268, Implies 2% Upside - TradingView",
+        "Link": "https://www.tradingview.com/news/tradingview:592b7b6636d54:0-quest-diagnostics-incorporated-stock-12-month-price-target-raised-to-268-implies-2-upside/",
+        "Published": "Tue, 15 Dec 2026 22:20:00 GMT",
+        "Summary": "Quest Diagnostics Incorporated Stock 12‑Month Price Target Raised to $268, Implies 2% Upside TradingView"
       }
     ],
     "Sam Edelman": [
@@ -85,6 +309,16 @@
         "Link": "https://www.dailymail.com/yourmoney/article-16367625/caleres-famous-footwear-store-closures.html",
         "Published": "Mon, 14 Dec 2026 16:24:34 GMT",
         "Summary": "Footwear giant behind Stuart Weitzman to close stores of sister label Daily Mail"
+      }
+    ],
+    "Stanton Optical": [
+      {
+        "company_name": "Stanton Optical",
+        "event_type": "Opening",
+        "Title": "Looking good, Hialeah, FL: Stanton Optical is now open. - The National Law Review",
+        "Link": "https://natlawreview.com/press-releases/looking-good-hialeah-fl-stanton-optical-now-open",
+        "Published": "Tue, 15 Dec 2026 08:36:49 GMT",
+        "Summary": "Looking good, Hialeah, FL: Stanton Optical is now open. The National Law Review"
       }
     ],
     "Spectrum": [
@@ -113,14 +347,24 @@
         "Summary": "Spectrum SportsNet shutting down, won’t broadcast Lakers games after this season Yahoo Sports"
       }
     ],
-    "The Manitowoc Company": [
+    "Standard Optical": [
       {
-        "company_name": "The Manitowoc Company",
+        "company_name": "Standard Optical",
         "event_type": "Closing",
-        "Title": "CNH Industrial N.V. (CNH) stock price, news, quote and history - Yahoo Finance UK",
-        "Link": "https://uk.finance.yahoo.com/quote/CNH/",
-        "Published": "Mon, 14 Dec 2026 16:36:28 GMT",
-        "Summary": "CNH Industrial N.V. (CNH) stock price, news, quote and history Yahoo Finance UK"
+        "Title": "As Beam Expanders Evolve, the Transition from Passive Optics to Engineered Subsystems Unfolds - Photonics Spectra",
+        "Link": "https://www.photonics.com/Articles/As-Beam-Expanders-Evolve-the-Transition-from/a72555",
+        "Published": "Mon, 14 Dec 2026 17:58:13 GMT",
+        "Summary": "As Beam Expanders Evolve, the Transition from Passive Optics to Engineered Subsystems Unfolds Photonics Spectra"
+      }
+    ],
+    "Tumbles": [
+      {
+        "company_name": "Tumbles",
+        "event_type": "Closing",
+        "Title": "BREAKING: Naira tumbles to N1,405/$, lowest level in nine months - Nairametrics",
+        "Link": "https://nairametrics.com/?p=560130",
+        "Published": "Wed, 16 Dec 2026 06:12:24 GMT",
+        "Summary": "BREAKING: Naira tumbles to N1,405/$, lowest level in nine months Nairametrics"
       }
     ],
     "Stuart Weitzman": [
@@ -141,14 +385,14 @@
         "Summary": "Footwear giant behind Stuart Weitzman to close stores of sister label Daily Mail"
       }
     ],
-    "Vanderbilt's": [
+    "Tempur-Pedic": [
       {
-        "company_name": "Vanderbilt's",
-        "event_type": "Closing",
-        "Title": "Avery Oder’s goal in OT helps Duke women beat Vanderbilt 2-1 for 1st College Cup title - Orlando Sentinel",
-        "Link": "https://www.orlandosentinel.com/2026/12/13/avery-oders-goal-in-ot-helps-duke-women-beat-vanderbilt-2-1-for-1st-college-cup-title/",
-        "Published": "Mon, 14 Dec 2026 04:28:27 GMT",
-        "Summary": "Avery Oder’s goal in OT helps Duke women beat Vanderbilt 2-1 for 1st College Cup title Orlando Sentinel"
+        "company_name": "Tempur-Pedic",
+        "event_type": "Opening",
+        "Title": "Ashley Marks Grand Opening of Relocated Palmdale Store - Furniture World Magazine",
+        "Link": "https://www.furninfo.com/furniture-industry-news/26630",
+        "Published": "Tue, 15 Dec 2026 18:20:15 GMT",
+        "Summary": "Ashley Marks Grand Opening of Relocated Palmdale Store Furniture World Magazine"
       }
     ],
     "Vans": [
@@ -161,128 +405,132 @@
         "Summary": "Vans x Lil Uzi Vert Authentic 44 LX and Old Skool 36 LX: Coming Soon to Complex NewsBreak: Local News & Alerts"
       }
     ],
-    "Gap": [
+    "Vanderbilt's": [
       {
-        "company_name": "Gap",
+        "company_name": "Vanderbilt's",
         "event_type": "Closing",
-        "Title": "Closing the C-Suite Compliance Gap - HRO Today",
-        "Link": "https://www.hrotoday.com/news/current-features/closing-the-c-suite-compliance-gap/",
-        "Published": "Tue, 15 Dec 2026 15:47:52 GMT",
-        "Summary": "Closing the C-Suite Compliance Gap HRO Today"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Closing deprivation gap in cancer screening could find 2,000 more cancers a year - Healthcare Leader News",
-        "Link": "https://healthcareleadernews.com/news/closing-deprivation-gap-in-cancer-screening-could-find-2000-more-cancers-a-year/",
-        "Published": "Tue, 15 Dec 2026 14:10:25 GMT",
-        "Summary": "Closing deprivation gap in cancer screening could find 2,000 more cancers a year Healthcare Leader News"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Claire Ainsley: Closing the gap in public trust - Local Government Chronicle",
-        "Link": "https://www.lgcplus.com/politics/governance-and-structure/claire-ainsley-closing-the-gap-in-public-trust-15-12-2026/",
-        "Published": "Tue, 15 Dec 2026 11:48:45 GMT",
-        "Summary": "Claire Ainsley: Closing the gap in public trust Local Government Chronicle"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Closing the AI Agent Security Gap: Why Red-Teaming Models Fails Without Cloud and Identity Hardening + Video - Howl.Link",
-        "Link": "https://t.co/kUd8i8rx0W",
-        "Published": "Tue, 15 Dec 2026 10:06:51 GMT",
-        "Summary": "Closing the AI Agent Security Gap: Why Red-Teaming Models Fails Without Cloud and Identity Hardening + Video Howl.Link"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Closing the Gap One Nurse at a Time: Building a Global Children's Palliative Care Nursing Community - eHospice",
-        "Link": "https://ehospice.com/inter_childrens_posts/closing-the-gap-one-nurse-at-a-time-building-a-global-childrens-palliative-care-nursing-community/",
-        "Published": "Tue, 15 Dec 2026 09:34:15 GMT",
-        "Summary": "Closing the Gap One Nurse at a Time: Building a Global Children's Palliative Care Nursing Community eHospice"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "DeepSeek's New Model Priced at Just 1/33 of Claude, Closing Gap on Nvidia With AI-Written Operators - BigGo Finance",
-        "Link": "https://finance.biggo.com/news/4ab0d414-7a82-4807-916a-c09888c67198",
-        "Published": "Tue, 15 Dec 2026 09:25:00 GMT",
-        "Summary": "DeepSeek's New Model Priced at Just 1/33 of Claude, Closing Gap on Nvidia With AI-Written Operators BigGo Finance"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "She Hacks AI 2027: Closing the Gender Gap in Artificial Intelligence Through Secure Vibe Coding and Hackathon Engineering + Video - Howl.Link",
-        "Link": "https://t.co/UCcSYaWuxq",
-        "Published": "Tue, 15 Dec 2026 08:33:39 GMT",
-        "Summary": "She Hacks AI 2027: Closing the Gender Gap in Artificial Intelligence Through Secure Vibe Coding and Hackathon Engineering + Video Howl.Link"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Closing the Agentic Visibility Gap: Uncovering Hidden MCP Servers, Over-Permissioned Skills, and Plaintext Tokens on Endpoints + Video - Howl.Link",
-        "Link": "https://t.co/Riv7uh83ok",
-        "Published": "Tue, 15 Dec 2026 04:24:03 GMT",
-        "Summary": "Closing the Agentic Visibility Gap: Uncovering Hidden MCP Servers, Over-Permissioned Skills, and Plaintext Tokens on Endpoints + Video Howl.Link"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "As AI accelerates, closing the vulnerability gap becomes essential - AFR",
-        "Link": "https://www.afr.com/technology/as-ai-accelerates-closing-the-vulnerability-gap-becomes-essential-20261214-p61kzl",
-        "Published": "Sun, 13 Dec 2026 22:23:00 GMT",
-        "Summary": "As AI accelerates, closing the vulnerability gap becomes essential AFR"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Alphabet Seen Closing $1.9 Trillion Gap to Apple by 2028 as AI Bets Pay Off - BigGo Finance",
-        "Link": "https://finance.biggo.com/news/7f46358d-7e0c-48f8-8bca-84f1c86e069e",
-        "Published": "Sun, 13 Dec 2026 15:05:00 GMT",
-        "Summary": "Alphabet Seen Closing $1.9 Trillion Gap to Apple by 2028 as AI Bets Pay Off BigGo Finance"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Closing the AI Visibility Gap: Securing Machine-Readable Professional Identity Against LLM Hallucination and Entity Spoofing + Video - Howl.Link",
-        "Link": "https://t.co/KlP2XDhTL0",
-        "Published": "Mon, 14 Dec 2026 21:31:01 GMT",
-        "Summary": "Closing the AI Visibility Gap: Securing Machine-Readable Professional Identity Against LLM Hallucination and Entity Spoofing + Video Howl.Link"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Closing the manufacturing execution gap: Moving from visibility to AI-driven action - Manufacturing Dive",
-        "Link": "https://www.manufacturingdive.com/spons/closing-the-manufacturing-execution-gap-moving-from-visibility-to-ai-drive/876239/",
-        "Published": "Mon, 14 Dec 2026 11:35:24 GMT",
-        "Summary": "Closing the manufacturing execution gap: Moving from visibility to AI-driven action Manufacturing Dive"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Closing the skills gap - Comms Business",
-        "Link": "https://www.commsbusiness.co.uk/content/market-report/closing-the-skills-gap",
-        "Published": "Mon, 14 Dec 2026 10:31:11 GMT",
-        "Summary": "Closing the skills gap Comms Business"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Samsung Raises HBM Market Share To 35%, Closing Gap With SK hynix To 9 Percentage Points - Businesskorea",
-        "Link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283610",
-        "Published": "Mon, 14 Dec 2026 01:06:04 GMT",
-        "Summary": "Samsung Raises HBM Market Share To 35%, Closing Gap With SK hynix To 9 Percentage Points Businesskorea"
+        "Title": "Avery Oder’s goal in OT helps Duke women beat Vanderbilt 2-1 for 1st College Cup title - Orlando Sentinel",
+        "Link": "https://www.orlandosentinel.com/2026/12/13/avery-oders-goal-in-ot-helps-duke-women-beat-vanderbilt-2-1-for-1st-college-cup-title/",
+        "Published": "Mon, 14 Dec 2026 04:28:27 GMT",
+        "Summary": "Avery Oder’s goal in OT helps Duke women beat Vanderbilt 2-1 for 1st College Cup title Orlando Sentinel"
       }
     ],
-    "Wren Kitchens": [
+    "Wheeler Real Estate Investment Trust (WHLR)": [
       {
-        "company_name": "Wren Kitchens",
-        "event_type": "Opening",
-        "Title": "MILFORD SCOOP: Best Buy coming to former Wren Kitchens site in Milford - The Connecticut Scoop",
-        "Link": "https://www.theconnecticutscoop.com/all-new-haven-county-posts/milford-scoop-best-buy-coming-to-former-wren-kitchens-site-in-milford",
-        "Published": "Sun, 13 Dec 2026 21:27:41 GMT",
-        "Summary": "MILFORD SCOOP: Best Buy coming to former Wren Kitchens site in Milford The Connecticut Scoop"
+        "company_name": "Wheeler Real Estate Investment Trust (WHLR)",
+        "event_type": "Closing",
+        "Title": "WHLR: Wheeler agrees to issue $18.8M in new notes to unaffiliated investors - Quantisnow",
+        "Link": "https://www.quantisnow.com/insight/sec-form-424b3-filed-by-wheeler-real-estate-investment-trust-6829658",
+        "Published": "Tue, 15 Dec 2026 21:23:36 GMT",
+        "Summary": "WHLR: Wheeler agrees to issue $18.8M in new notes to unaffiliated investors Quantisnow"
+      },
+      {
+        "company_name": "Wheeler Real Estate Investment Trust (WHLR)",
+        "event_type": "Closing",
+        "Title": "WHLR: Wheeler sells $18.8M of notes to new investors with stock repayment - Quantisnow",
+        "Link": "https://www.quantisnow.com/insight/sec-form-424b3-filed-by-wheeler-real-estate-investment-trust-6829542",
+        "Published": "Tue, 15 Dec 2026 21:18:34 GMT",
+        "Summary": "WHLR: Wheeler sells $18.8M of notes to new investors with stock repayment Quantisnow"
+      }
+    ],
+    "Westin Hotels & Resorts": [
+      {
+        "company_name": "Westin Hotels & Resorts",
+        "event_type": "Closing",
+        "Title": "Infosys Tightens Office Attendance Rules - Udaipur Kiran",
+        "Link": "https://udaipurkiran.com/infosys-tightens-office-attendance-rules/",
+        "Published": "Wed, 16 Dec 2026 07:24:45 GMT",
+        "Summary": "Infosys Tightens Office Attendance Rules Udaipur Kiran"
+      },
+      {
+        "company_name": "Westin Hotels & Resorts",
+        "event_type": "Closing",
+        "Title": "Power Grid Corporation of India moves up on acquiring Pune West Power Transmission - Udaipur Kiran",
+        "Link": "https://udaipurkiran.com/power-grid-corporation-of-india-moves-up-on-acquiring-pune-west-power-transmission/",
+        "Published": "Wed, 16 Dec 2026 06:48:10 GMT",
+        "Summary": "Power Grid Corporation of India moves up on acquiring Pune West Power Transmission Udaipur Kiran"
+      },
+      {
+        "company_name": "Westin Hotels & Resorts",
+        "event_type": "Closing",
+        "Title": "Juniper Hotels shines on opening phase I Westin Hotels and Resorts in Bengaluru - Udaipur Kiran",
+        "Link": "https://udaipurkiran.com/juniper-hotels-shines-on-opening-phase-i-westin-hotels-and-resorts-in-bengaluru/",
+        "Published": "Wed, 16 Dec 2026 06:43:31 GMT",
+        "Summary": "Juniper Hotels shines on opening phase I Westin Hotels and Resorts in Bengaluru Udaipur Kiran"
+      }
+    ],
+    "Trimble": [
+      {
+        "company_name": "Trimble",
+        "event_type": "Closing",
+        "Title": "Trimble (TRMB) to Sell Transportation and Logistics Segment for $2.18 Billion in Two Separate Deals - GuruFocus",
+        "Link": "https://www.gurufocus.com/news/9258332/trimble-trmb-to-sell-transportation-and-logistics-segment-for-218-billion-in-two-separate-deals",
+        "Published": "Wed, 16 Dec 2026 00:49:04 GMT",
+        "Summary": "Trimble (TRMB) to Sell Transportation and Logistics Segment for $2.18 Billion in Two Separate Deals GuruFocus"
+      },
+      {
+        "company_name": "Trimble",
+        "event_type": "Closing",
+        "Title": "Freight tech shake-up: Trimble sells logistics unit for $2.2B - FreightWaves",
+        "Link": "https://www.freightwaves.com/news/freight-tech-shake-up-trimble-sells-logistics-unit-for-2-2b",
+        "Published": "Tue, 15 Dec 2026 23:34:35 GMT",
+        "Summary": "Freight tech shake-up: Trimble sells logistics unit for $2.2B FreightWaves"
+      },
+      {
+        "company_name": "Trimble",
+        "event_type": "Closing",
+        "Title": "AFTERMARKET MOVES | Worthington Enterprises Jumps More Than 12% After Earnings; Trimble Rises, Allstate Slides - TradingView",
+        "Link": "https://www.tradingview.com/news/binance_news:987e089d1094b:0-aftermarket-moves-worthington-enterprises-jumps-more-than-12-after-earnings-trimble-rises-allstate-slides/",
+        "Published": "Tue, 15 Dec 2026 23:03:08 GMT",
+        "Summary": "AFTERMARKET MOVES | Worthington Enterprises Jumps More Than 12% After Earnings; Trimble Rises, Allstate Slides TradingView"
+      },
+      {
+        "company_name": "Trimble",
+        "event_type": "Closing",
+        "Title": "Trimble to sell transport tech units for more than $2B - Transport Topics",
+        "Link": "https://www.ttnews.com/articles/trimble-transportation-sale",
+        "Published": "Tue, 15 Dec 2026 21:52:39 GMT",
+        "Summary": "Trimble to sell transport tech units for more than $2B Transport Topics"
+      },
+      {
+        "company_name": "Trimble",
+        "event_type": "Closing",
+        "Title": "Trimble to Sell Transportation and Logistics Businesses in Separate Deals Worth Up to $2.2 Billion - TradingView",
+        "Link": "https://www.tradingview.com/news/tradingview:927d128ed60ca:0-trimble-to-sell-transportation-and-logistics-businesses-in-separate-deals-worth-up-to-2-2-billion/",
+        "Published": "Tue, 15 Dec 2026 21:13:00 GMT",
+        "Summary": "Trimble to Sell Transportation and Logistics Businesses in Separate Deals Worth Up to $2.2 Billion TradingView"
+      },
+      {
+        "company_name": "Trimble",
+        "event_type": "Closing",
+        "Title": "Form 8K Trimble Inc For: 15 December By Investing.com - Investing.com UK",
+        "Link": "https://uk.investing.com/news/stock-market-news/form-8k-trimble-inc-for-15-december-93CH-5038007",
+        "Published": "Tue, 15 Dec 2026 21:12:00 GMT",
+        "Summary": "Form 8K Trimble Inc For: 15 December By Investing.com Investing.com UK"
+      },
+      {
+        "company_name": "Trimble",
+        "event_type": "Closing",
+        "Title": "Trimble Agrees to $2.2B Sale of Transportation and Logistics - StockTitan",
+        "Link": "https://www.stocktitan.net/sec-filings/TRMB/8-k-trimble-inc-reports-material-event-5e637a10c6ad.html",
+        "Published": "Tue, 15 Dec 2026 21:08:23 GMT",
+        "Summary": "Trimble Agrees to $2.2B Sale of Transportation and Logistics StockTitan"
+      },
+      {
+        "company_name": "Trimble",
+        "event_type": "Closing",
+        "Title": "Trimble Accelerates Growth as a Global Construction Technology Leader with $2.2 Billion Sale of Transportation & Logistics Segment - PR Newswire",
+        "Link": "https://www.prnewswire.com/news-releases/trimble-accelerates-growth-as-a-global-construction-technology-leader-with-2-2-billion-sale-of-transportation--logistics-segment-302968375.html",
+        "Published": "Tue, 15 Dec 2026 21:05:00 GMT",
+        "Summary": "Trimble Accelerates Growth as a Global Construction Technology Leader with $2.2 Billion Sale of Transportation & Logistics Segment PR Newswire"
+      },
+      {
+        "company_name": "Trimble",
+        "event_type": "Closing",
+        "Title": "Trimble (TRMB) Agrees to Sell T&L for $2.2B, Authorizes $1.7B Buyback - TradingView",
+        "Link": "https://www.tradingview.com/news/tradingview:a959c45c1f058:0-trimble-trmb-agrees-to-sell-t-l-for-2-2b-authorizes-1-7b-buyback/",
+        "Published": "Tue, 15 Dec 2026 21:05:00 GMT",
+        "Summary": "Trimble (TRMB) Agrees to Sell T&L for $2.2B, Authorizes $1.7B Buyback TradingView"
       }
     ]
   }
