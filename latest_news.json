@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-17",
   "data": {
     "BFGoodrich": [
       {
@@ -11,42 +11,42 @@
         "Summary": "Discount Tire’s new Oregon store marks 1,300 locations Tire Business"
       }
     ],
-    "Eyemart Express": [
+    "Disney Store": [
       {
-        "company_name": "Eyemart Express",
+        "company_name": "Disney Store",
         "event_type": "Opening",
-        "Title": "Eyemart Express to open first Greenville store Friday - Herald-Banner",
-        "Link": "https://www.heraldbanner.com/news/local_news/eyemart-express-to-open-first-greenville-store-friday/article_a5e6a941-9d33-4abd-b0cf-a70b7bee96bd.html",
-        "Published": "Mon, 14 Dec 2026 15:41:00 GMT",
-        "Summary": "Eyemart Express to open first Greenville store Friday Herald-Banner"
+        "Title": "Valentine's Day Buzz Lightyear Action Figure Coming Soon - WDW News Today",
+        "Link": "https://wdwnt.com/2026/12/valentines-day-buzz-lightyear-action-figure-coming-soon/",
+        "Published": "Wed, 16 Dec 2026 19:05:34 GMT",
+        "Summary": "Valentine's Day Buzz Lightyear Action Figure Coming Soon WDW News Today"
       }
     ],
-    "HCA Healthcare": [
+    "Goldfish Swim School": [
       {
-        "company_name": "HCA Healthcare",
+        "company_name": "Goldfish Swim School",
         "event_type": "Closing",
-        "Title": "Deals tracker: DataSpring acquires Baton Health - Modern Healthcare",
-        "Link": "https://www.modernhealthcare.com/mergers-acquisitions/mh-healthcare-deals-live-updates/",
-        "Published": "Mon, 14 Dec 2026 08:00:00 GMT",
-        "Summary": "Deals tracker: DataSpring acquires Baton Health Modern Healthcare"
+        "Title": "I-295 South Exit To Route 206 In Lawrence Closing For Roadwork - Patch",
+        "Link": "https://patch.com/new-jersey/lawrenceville/i-295-south-exit-route-206-lawrence-closing-roadwork",
+        "Published": "Wed, 16 Dec 2026 19:41:27 GMT",
+        "Summary": "I-295 South Exit To Route 206 In Lawrence Closing For Roadwork Patch"
       }
     ],
-    "Guardian Pharmacy": [
+    "Jersey Mike's Subs": [
       {
-        "company_name": "Guardian Pharmacy",
+        "company_name": "Jersey Mike's Subs",
         "event_type": "Opening",
-        "Title": "Dutch Bros + 6 more new Huntsville openings + 2 businesses closing soon [Dec 14, 2026] - Hville Blast",
-        "Link": "https://hvilleblast.com/7-new-huntsville-openings-2-businesses-now-closed/",
-        "Published": "Mon, 14 Dec 2026 20:53:01 GMT",
-        "Summary": "Dutch Bros + 6 more new Huntsville openings + 2 businesses closing soon [Dec 14, 2026] Hville Blast"
+        "Title": "Jersey Mike's Subs now open on Riley Fuzzel Road in Spring - Community Impact Newspaper",
+        "Link": "https://communityimpact.com/the-woodlands/dining/jersey-mike-s-subs-now-open-on-riley-fuzzel-road-in-spring/",
+        "Published": "Wed, 16 Dec 2026 22:32:41 GMT",
+        "Summary": "Jersey Mike's Subs now open on Riley Fuzzel Road in Spring Community Impact Newspaper"
       },
       {
-        "company_name": "Guardian Pharmacy",
-        "event_type": "Closing",
-        "Title": "Dutch Bros + 6 more new Huntsville openings + 2 businesses closing soon [Dec 14, 2026] - Hville Blast",
-        "Link": "https://hvilleblast.com/7-new-huntsville-openings-2-businesses-now-closed/",
-        "Published": "Mon, 14 Dec 2026 20:53:01 GMT",
-        "Summary": "Dutch Bros + 6 more new Huntsville openings + 2 businesses closing soon [Dec 14, 2026] Hville Blast"
+        "company_name": "Jersey Mike's Subs",
+        "event_type": "Opening",
+        "Title": "Subs for a cause. Jersey Mike's celebrates opening with a fundraiser - Mahoning Matters",
+        "Link": "https://www.mahoningmatters.com/news/state/ohio/article318590540.html",
+        "Published": "Wed, 16 Dec 2026 19:16:25 GMT",
+        "Summary": "Subs for a cause. Jersey Mike's celebrates opening with a fundraiser Mahoning Matters"
       }
     ],
     "Krispy Kreme Doughnuts": [
@@ -59,24 +59,50 @@
         "Summary": "Krispy Kreme Expands Japan Network To 93 Stores Retail News Asia"
       }
     ],
-    "LabCorp": [
+    "Jersey Mike's": [
       {
-        "company_name": "LabCorp",
-        "event_type": "Closing",
-        "Title": "OPKO Health to Sell Select BioReference Assets to Labcorp for $722M - TradingView",
-        "Link": "https://de.tradingview.com/news/zacks:558a64ff1094b:0-opko-health-to-sell-select-bioreference-assets-to-labcorp-for-722m/",
-        "Published": "Mon, 14 Dec 2026 21:02:17 GMT",
-        "Summary": "OPKO Health to Sell Select BioReference Assets to Labcorp for $722M TradingView"
+        "company_name": "Jersey Mike's",
+        "event_type": "Opening",
+        "Title": "Jersey Mike's Subs now open on Riley Fuzzel Road in Spring - Community Impact Newspaper",
+        "Link": "https://communityimpact.com/the-woodlands/dining/jersey-mike-s-subs-now-open-on-riley-fuzzel-road-in-spring/",
+        "Published": "Wed, 16 Dec 2026 22:32:41 GMT",
+        "Summary": "Jersey Mike's Subs now open on Riley Fuzzel Road in Spring Community Impact Newspaper"
+      },
+      {
+        "company_name": "Jersey Mike's",
+        "event_type": "Opening",
+        "Title": "Subs for a cause. Jersey Mike's celebrates opening with a fundraiser - Mahoning Matters",
+        "Link": "https://www.mahoningmatters.com/news/state/ohio/article318590540.html",
+        "Published": "Wed, 16 Dec 2026 19:16:25 GMT",
+        "Summary": "Subs for a cause. Jersey Mike's celebrates opening with a fundraiser Mahoning Matters"
+      },
+      {
+        "company_name": "Jersey Mike's",
+        "event_type": "Opening",
+        "Title": "Jersey Mike's in Cortlandville opens for business - Cortland Standard",
+        "Link": "https://www.cortlandstandard.com/news/jersey-mikes-in-cortlandville-opens-for-business/article_8d0a460e-d91f-4cab-af06-1f1019beb418.html",
+        "Published": "Wed, 16 Dec 2026 17:00:00 GMT",
+        "Summary": "Jersey Mike's in Cortlandville opens for business Cortland Standard"
       }
     ],
-    "One Medical": [
+    "Popeyes": [
       {
-        "company_name": "One Medical",
+        "company_name": "Popeyes",
+        "event_type": "Opening",
+        "Title": "Popeyes to Open Downtown State College Location - NewsBreak: Local News & Alerts",
+        "Link": "https://www.newsbreak.com/statecollege-com-1763456/5073952172210-popeyes-to-open-downtown-state-college-location",
+        "Published": "Wed, 16 Dec 2026 16:26:26 GMT",
+        "Summary": "Popeyes to Open Downtown State College Location NewsBreak: Local News & Alerts"
+      }
+    ],
+    "Quest Diagnostics": [
+      {
+        "company_name": "Quest Diagnostics",
         "event_type": "Closing",
-        "Title": "Deals tracker: DataSpring acquires Baton Health - Modern Healthcare",
-        "Link": "https://www.modernhealthcare.com/mergers-acquisitions/mh-healthcare-deals-live-updates/",
-        "Published": "Mon, 14 Dec 2026 08:00:00 GMT",
-        "Summary": "Deals tracker: DataSpring acquires Baton Health Modern Healthcare"
+        "Title": "Quest Diagnostics Incorporated Stock 12‑Month Price Target Raised to $268, Implies 2% Upside - TradingView",
+        "Link": "https://www.tradingview.com/news/tradingview:592b7b6636d54:0-quest-diagnostics-incorporated-stock-12-month-price-target-raised-to-268-implies-2-upside/",
+        "Published": "Tue, 15 Dec 2026 22:20:00 GMT",
+        "Summary": "Quest Diagnostics Incorporated Stock 12‑Month Price Target Raised to $268, Implies 2% Upside TradingView"
       }
     ],
     "Rockland Trust": [
@@ -89,7 +115,163 @@
         "Summary": "Plumbers’ Supply to open Lynn warehouse Itemlive"
       }
     ],
+    "Sam Edelman": [
+      {
+        "company_name": "Sam Edelman",
+        "event_type": "Closing",
+        "Title": "Popular shoe store chain to close 50 stores - KTLA",
+        "Link": "https://ktla.com/news/nationworld/famous-footwear-store-closures-2026/",
+        "Published": "Tue, 15 Dec 2026 00:12:55 GMT",
+        "Summary": "Popular shoe store chain to close 50 stores KTLA"
+      }
+    ],
+    "SNIPES": [
+      {
+        "company_name": "SNIPES",
+        "event_type": "Closing",
+        "Title": "Western North Carolina schools announce closures, delays - FOX Carolina News",
+        "Link": "https://www.foxcarolina.com/2026/12/16/western-north-carolina-schools-announce-closures-delays/",
+        "Published": "Wed, 16 Dec 2026 13:03:00 GMT",
+        "Summary": "Western North Carolina schools announce closures, delays FOX Carolina News"
+      }
+    ],
+    "Stanton Optical": [
+      {
+        "company_name": "Stanton Optical",
+        "event_type": "Opening",
+        "Title": "Looking good, Hialeah, FL: Stanton Optical is now open. - The National Law Review",
+        "Link": "https://natlawreview.com/press-releases/looking-good-hialeah-fl-stanton-optical-now-open",
+        "Published": "Tue, 15 Dec 2026 08:36:49 GMT",
+        "Summary": "Looking good, Hialeah, FL: Stanton Optical is now open. The National Law Review"
+      }
+    ],
+    "Spectrum": [
+      {
+        "company_name": "Spectrum",
+        "event_type": "Closing",
+        "Title": "Lakers May Need to Find New TV Home as Spectrum Tells Team It Will Shutter SportsNet - The Hollywood Reporter",
+        "Link": "https://www.hollywoodreporter.com/business/business-news/spectrum-sportsnet-shutting-down-lakers-rights-limbo-1236776605/",
+        "Published": "Tue, 15 Dec 2026 01:18:12 GMT",
+        "Summary": "Lakers May Need to Find New TV Home as Spectrum Tells Team It Will Shutter SportsNet The Hollywood Reporter"
+      },
+      {
+        "company_name": "Spectrum",
+        "event_type": "Closing",
+        "Title": "Lakers' local TV partner says it will stop paying $200M annual rights fee with it 'closing up shop:' report - Fox News",
+        "Link": "https://www.foxnews.com/outkick-sports/lakers-local-tv-partner-stop-paying-200m-annual-rights-fee-closing-shop-report",
+        "Published": "Tue, 15 Dec 2026 01:07:42 GMT",
+        "Summary": "Lakers' local TV partner says it will stop paying $200M annual rights fee with it 'closing up shop:' report Fox News"
+      },
+      {
+        "company_name": "Spectrum",
+        "event_type": "Closing",
+        "Title": "Spectrum SportsNet shutting down, won’t broadcast Lakers games after this season - Yahoo Sports",
+        "Link": "https://sports.yahoo.com/sports-business/articles/spectrum-sportsnet-shutting-down-won-004710569.html",
+        "Published": "Tue, 15 Dec 2026 00:47:00 GMT",
+        "Summary": "Spectrum SportsNet shutting down, won’t broadcast Lakers games after this season Yahoo Sports"
+      }
+    ],
+    "Stuart Weitzman": [
+      {
+        "company_name": "Stuart Weitzman",
+        "event_type": "Closing",
+        "Title": "Popular shoe store chain to close 50 stores - KTLA",
+        "Link": "https://ktla.com/news/nationworld/famous-footwear-store-closures-2026/",
+        "Published": "Tue, 15 Dec 2026 00:12:55 GMT",
+        "Summary": "Popular shoe store chain to close 50 stores KTLA"
+      }
+    ],
+    "Tempur-Pedic": [
+      {
+        "company_name": "Tempur-Pedic",
+        "event_type": "Opening",
+        "Title": "ASH Homestore SRL Opens Ashley Store in the Dominican Republic - Home Furnishings Business",
+        "Link": "http://hfbusiness.com/hfbnow/ArticleId/29613/ash-homestore-srl-opens-ashley-store-in-the-dominican-republic",
+        "Published": "Thu, 17 Dec 2026 01:28:28 GMT",
+        "Summary": "ASH Homestore SRL Opens Ashley Store in the Dominican Republic Home Furnishings Business"
+      }
+    ],
     "Gap": [
+      {
+        "company_name": "Gap",
+        "event_type": "Opening",
+        "Title": "Rotortrade to Build 1,700 sqm Hangar at Gap-Tallard Aerodrome, Due to Open March 2027 - Avi-Go",
+        "Link": "https://avi-go.com/news/articles/31a2dc19dd1e424c17d8053f41b3be58",
+        "Published": "Wed, 16 Dec 2026 10:40:02 GMT",
+        "Summary": "Rotortrade to Build 1,700 sqm Hangar at Gap-Tallard Aerodrome, Due to Open March 2027 Avi-Go"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Closing England’s Screening Gap Could Detect 2,000 More Cancers Annually – Cancer Research UK - Oncodaily",
+        "Link": "https://oncodaily.com/voices/cancer-research-uk-cancer-screening-654902",
+        "Published": "Wed, 16 Dec 2026 21:29:48 GMT",
+        "Summary": "Closing England’s Screening Gap Could Detect 2,000 More Cancers Annually – Cancer Research UK Oncodaily"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Ipsos Data Drops: Closing the financial intention-action gap - Ipsos",
+        "Link": "https://www.ipsos.com/en-us/ipsos-data-drops-closing-financial-intention-action-gap",
+        "Published": "Wed, 16 Dec 2026 20:49:56 GMT",
+        "Summary": "Ipsos Data Drops: Closing the financial intention-action gap Ipsos"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Closing the landslide insurance gap: App State research aims to protect homeowners - Watauga Democrat",
+        "Link": "https://www.wataugademocrat.com/news/asu_news/app-state-study-aims-to-close-landslide-insurance-gaps/article_532e27f7-d470-447a-a697-c1dcacddc6a9.html",
+        "Published": "Wed, 16 Dec 2026 20:35:00 GMT",
+        "Summary": "Closing the landslide insurance gap: App State research aims to protect homeowners Watauga Democrat"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Gap, Old Navy at Franklin Mills Circle, Chestnut Street in Center City Philadelphia to close - 6abc Philadelphia",
+        "Link": "https://6abc.com/post/gap-old-navy-franklin-mills-circle-chestnut-street-center-city-philadelphia-close/20169166/",
+        "Published": "Wed, 16 Dec 2026 18:35:57 GMT",
+        "Summary": "Gap, Old Navy at Franklin Mills Circle, Chestnut Street in Center City Philadelphia to close 6abc Philadelphia"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "How South Africa’s pork industry is closing the pig welfare gap - Farmer's Weekly SA",
+        "Link": "https://www.farmersweekly.co.za/animals/pigs/how-south-africas-pork-industry-is-closing-the-pig-welfare-gap/",
+        "Published": "Wed, 16 Dec 2026 17:50:57 GMT",
+        "Summary": "How South Africa’s pork industry is closing the pig welfare gap Farmer's Weekly SA"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Mars-1: Closing the Data Gap – Private Space Company Plan of Action - Inside Outer Space.",
+        "Link": "https://www.leonarddavid.com/mars-1-closing-the-data-gap-private-space-company-plan-of-action/",
+        "Published": "Wed, 16 Dec 2026 16:22:58 GMT",
+        "Summary": "Mars-1: Closing the Data Gap – Private Space Company Plan of Action Inside Outer Space."
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Policy group: Closing CT’s tax gap could finance relief for many - CT Mirror",
+        "Link": "https://ctmirror.org/2026/12/16/policy-group-closing-cts-tax-gap-could-finance-relief-for-many/",
+        "Published": "Wed, 16 Dec 2026 13:00:00 GMT",
+        "Summary": "Policy group: Closing CT’s tax gap could finance relief for many CT Mirror"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Brevard schools eyes layoffs, furloughs and closures to close $60M budget gap - WKMG",
+        "Link": "https://www.clickorlando.com/video/news/2026/12/16/brevard-schools-eyes-layoffs-furloughs-and-closures-to-close-60m-budget-gap/",
+        "Published": "Wed, 16 Dec 2026 12:39:40 GMT",
+        "Summary": "Brevard schools eyes layoffs, furloughs and closures to close $60M budget gap WKMG"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "“A very stretching target”: closing the productivity gap - Senedd Research",
+        "Link": "https://research.senedd.wales/research-articles/a-very-stretching-target-closing-the-productivity-gap/",
+        "Published": "Wed, 16 Dec 2026 10:31:14 GMT",
+        "Summary": "“A very stretching target”: closing the productivity gap Senedd Research"
+      },
       {
         "company_name": "Gap",
         "event_type": "Closing",
@@ -109,14 +291,6 @@
       {
         "company_name": "Gap",
         "event_type": "Closing",
-        "Title": "Inquiry into racism recommends accelerating Closing the Gap measures - Medical Republic",
-        "Link": "https://www.medicalrepublic.com.au/inquiry-into-racism-recommends-accelerating-closing-the-gap-measures/132008",
-        "Published": "Wed, 16 Dec 2026 04:21:13 GMT",
-        "Summary": "Inquiry into racism recommends accelerating Closing the Gap measures Medical Republic"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
         "Title": "Scientific Seminar on Health Economics Closing the gap: Can health economics reduce health inequity? - Novo Nordisk Fonden",
         "Link": "https://novonordiskfonden.dk/en/events/scientific-seminar-on-health-economics-closing-the-gap-can-health-economics-reduce-health-inequity",
         "Published": "Wed, 16 Dec 2026 03:43:09 GMT",
@@ -125,10 +299,10 @@
       {
         "company_name": "Gap",
         "event_type": "Closing",
-        "Title": "Mosquito nets: Closing the gap between distribution and use - Vanguard News",
-        "Link": "https://www.vanguardngr.com/2026/12/mosquito-nets-closing-the-gap-between-distribution-and-use/",
-        "Published": "Tue, 15 Dec 2026 23:09:40 GMT",
-        "Summary": "Mosquito nets: Closing the gap between distribution and use Vanguard News"
+        "Title": "19 Days Of Giving: Closing The Health Gap - FOX19 | Cincinnati",
+        "Link": "https://www.fox19.com/video/2026/12/15/19-days-giving-closing-health-gap/",
+        "Published": "Wed, 16 Dec 2026 01:27:31 GMT",
+        "Summary": "19 Days Of Giving: Closing The Health Gap FOX19 | Cincinnati"
       },
       {
         "company_name": "Gap",
@@ -153,6 +327,14 @@
         "Link": "https://www.raconteur.net/ai/ai-adoption-closing-the-gap-in-recruitment",
         "Published": "Tue, 15 Dec 2026 21:02:11 GMT",
         "Summary": "AI adoption: closing the gap in recruitment Raconteur"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "The Data Maven: Closing the Gap Part 1 – Barrier Protection for People With HIV - AIDS Healthcare Foundation",
+        "Link": "https://www.aidshealth.org/2026/12/the-data-maven-closing-the-gap-part-1-barrier-protection-for-people-with-hiv/",
+        "Published": "Tue, 15 Dec 2026 21:00:34 GMT",
+        "Summary": "The Data Maven: Closing the Gap Part 1 – Barrier Protection for People With HIV AIDS Healthcare Foundation"
       },
       {
         "company_name": "Gap",
@@ -205,34 +387,10 @@
       {
         "company_name": "Gap",
         "event_type": "Closing",
-        "Title": "Closing the C-Suite Compliance Gap - HRO Today",
-        "Link": "https://www.hrotoday.com/news/current-features/closing-the-c-suite-compliance-gap/",
-        "Published": "Tue, 15 Dec 2026 15:47:52 GMT",
-        "Summary": "Closing the C-Suite Compliance Gap HRO Today"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
         "Title": "Closing deprivation gap in cancer screening could find 2,000 more cancers a year - Healthcare Leader News",
         "Link": "https://healthcareleadernews.com/news/closing-deprivation-gap-in-cancer-screening-could-find-2000-more-cancers-a-year/",
         "Published": "Tue, 15 Dec 2026 14:10:25 GMT",
         "Summary": "Closing deprivation gap in cancer screening could find 2,000 more cancers a year Healthcare Leader News"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Claire Ainsley: Closing the gap in public trust - Local Government Chronicle",
-        "Link": "https://www.lgcplus.com/politics/governance-and-structure/claire-ainsley-closing-the-gap-in-public-trust-15-12-2026/",
-        "Published": "Tue, 15 Dec 2026 11:49:46 GMT",
-        "Summary": "Claire Ainsley: Closing the gap in public trust Local Government Chronicle"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Closing the Gap One Nurse at a Time: Building a Global Children's Palliative Care Nursing Community - ehospice",
-        "Link": "https://ehospice.com/inter_childrens_posts/closing-the-gap-one-nurse-at-a-time-building-a-global-childrens-palliative-care-nursing-community/",
-        "Published": "Tue, 15 Dec 2026 09:34:15 GMT",
-        "Summary": "Closing the Gap One Nurse at a Time: Building a Global Children's Palliative Care Nursing Community ehospice"
       },
       {
         "company_name": "Gap",
@@ -245,192 +403,46 @@
       {
         "company_name": "Gap",
         "event_type": "Closing",
-        "Title": "19 Days Of Giving: Closing The Health Gap - FOX19 | Cincinnati",
-        "Link": "https://www.fox19.com/video/2026/12/15/19-days-giving-closing-health-gap/",
-        "Published": "Tue, 15 Dec 2026 01:44:47 GMT",
-        "Summary": "19 Days Of Giving: Closing The Health Gap FOX19 | Cincinnati"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Closing the Last-Mile Retail Gap: How Predictive AI and GenAI Unlocked 3% Topline Growth in CPG - Nasscom",
-        "Link": "https://community.nasscom.in/communities/retail-fmcg-cpg/closing-last-mile-retail-gap-how-predictive-ai-and-genai-unlocked-3",
-        "Published": "Mon, 14 Dec 2026 15:01:45 GMT",
-        "Summary": "Closing the Last-Mile Retail Gap: How Predictive AI and GenAI Unlocked 3% Topline Growth in CPG Nasscom"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Closing the manufacturing execution gap: Moving from visibility to AI-driven action - Manufacturing Dive",
-        "Link": "https://www.manufacturingdive.com/spons/closing-the-manufacturing-execution-gap-moving-from-visibility-to-ai-drive/876239/",
-        "Published": "Mon, 14 Dec 2026 11:35:24 GMT",
-        "Summary": "Closing the manufacturing execution gap: Moving from visibility to AI-driven action Manufacturing Dive"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Closing the skills gap - Comms Business",
-        "Link": "https://www.commsbusiness.co.uk/content/market-report/closing-the-skills-gap",
-        "Published": "Mon, 14 Dec 2026 10:31:11 GMT",
-        "Summary": "Closing the skills gap Comms Business"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Samsung Raises HBM Market Share To 35%, Closing Gap With SK hynix To 9 Percentage Points - Businesskorea",
-        "Link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283610",
-        "Published": "Mon, 14 Dec 2026 01:06:04 GMT",
-        "Summary": "Samsung Raises HBM Market Share To 35%, Closing Gap With SK hynix To 9 Percentage Points Businesskorea"
-      }
-    ],
-    "Quest Diagnostics": [
-      {
-        "company_name": "Quest Diagnostics",
-        "event_type": "Closing",
-        "Title": "Quest Diagnostics Incorporated Stock 12‑Month Price Target Raised to $268, Implies 2% Upside - TradingView",
-        "Link": "https://www.tradingview.com/news/tradingview:592b7b6636d54:0-quest-diagnostics-incorporated-stock-12-month-price-target-raised-to-268-implies-2-upside/",
-        "Published": "Tue, 15 Dec 2026 22:20:00 GMT",
-        "Summary": "Quest Diagnostics Incorporated Stock 12‑Month Price Target Raised to $268, Implies 2% Upside TradingView"
-      }
-    ],
-    "Sam Edelman": [
-      {
-        "company_name": "Sam Edelman",
-        "event_type": "Closing",
-        "Title": "Popular shoe store chain to close 50 stores - KTLA",
-        "Link": "https://ktla.com/news/nationworld/famous-footwear-store-closures-2026/",
-        "Published": "Tue, 15 Dec 2026 00:12:55 GMT",
-        "Summary": "Popular shoe store chain to close 50 stores KTLA"
-      },
-      {
-        "company_name": "Sam Edelman",
-        "event_type": "Closing",
-        "Title": "Footwear giant behind Stuart Weitzman to close stores of sister label - Daily Mail",
-        "Link": "https://www.dailymail.com/yourmoney/article-16367625/caleres-famous-footwear-store-closures.html",
-        "Published": "Mon, 14 Dec 2026 16:24:34 GMT",
-        "Summary": "Footwear giant behind Stuart Weitzman to close stores of sister label Daily Mail"
-      }
-    ],
-    "Stanton Optical": [
-      {
-        "company_name": "Stanton Optical",
-        "event_type": "Opening",
-        "Title": "Looking good, Hialeah, FL: Stanton Optical is now open. - The National Law Review",
-        "Link": "https://natlawreview.com/press-releases/looking-good-hialeah-fl-stanton-optical-now-open",
-        "Published": "Tue, 15 Dec 2026 08:36:49 GMT",
-        "Summary": "Looking good, Hialeah, FL: Stanton Optical is now open. The National Law Review"
-      }
-    ],
-    "Spectrum": [
-      {
-        "company_name": "Spectrum",
-        "event_type": "Closing",
-        "Title": "Lakers May Need to Find New TV Home as Spectrum Tells Team It Will Shutter SportsNet - The Hollywood Reporter",
-        "Link": "https://www.hollywoodreporter.com/business/business-news/spectrum-sportsnet-shutting-down-lakers-rights-limbo-1236776605/",
-        "Published": "Tue, 15 Dec 2026 01:18:12 GMT",
-        "Summary": "Lakers May Need to Find New TV Home as Spectrum Tells Team It Will Shutter SportsNet The Hollywood Reporter"
-      },
-      {
-        "company_name": "Spectrum",
-        "event_type": "Closing",
-        "Title": "Lakers' local TV partner says it will stop paying $200M annual rights fee with it 'closing up shop:' report - Fox News",
-        "Link": "https://www.foxnews.com/outkick-sports/lakers-local-tv-partner-stop-paying-200m-annual-rights-fee-closing-shop-report",
-        "Published": "Tue, 15 Dec 2026 01:07:42 GMT",
-        "Summary": "Lakers' local TV partner says it will stop paying $200M annual rights fee with it 'closing up shop:' report Fox News"
-      },
-      {
-        "company_name": "Spectrum",
-        "event_type": "Closing",
-        "Title": "Spectrum SportsNet shutting down, won’t broadcast Lakers games after this season - Yahoo Sports",
-        "Link": "https://sports.yahoo.com/sports-business/articles/spectrum-sportsnet-shutting-down-won-004710569.html",
-        "Published": "Tue, 15 Dec 2026 00:47:00 GMT",
-        "Summary": "Spectrum SportsNet shutting down, won’t broadcast Lakers games after this season Yahoo Sports"
-      }
-    ],
-    "Standard Optical": [
-      {
-        "company_name": "Standard Optical",
-        "event_type": "Closing",
-        "Title": "As Beam Expanders Evolve, the Transition from Passive Optics to Engineered Subsystems Unfolds - Photonics Spectra",
-        "Link": "https://www.photonics.com/Articles/As-Beam-Expanders-Evolve-the-Transition-from/a72555",
-        "Published": "Mon, 14 Dec 2026 17:58:13 GMT",
-        "Summary": "As Beam Expanders Evolve, the Transition from Passive Optics to Engineered Subsystems Unfolds Photonics Spectra"
+        "Title": "Closing the AI judgment gap in early-career marketing talent - MarTech",
+        "Link": "https://martech.org/closing-the-ai-judgment-gap-in-early-career-marketing-talent/",
+        "Published": "Tue, 15 Dec 2026 08:00:00 GMT",
+        "Summary": "Closing the AI judgment gap in early-career marketing talent MarTech"
       }
     ],
     "Tumbles": [
       {
         "company_name": "Tumbles",
+        "event_type": "Opening",
+        "Title": "Kospi breaks below 4,900 as Fed tightening fears mount; SK hynix tumbles over 4% - 헤럴드경제",
+        "Link": "https://mbiz.heraldcorp.com/article/10970832",
+        "Published": "Wed, 16 Dec 2026 00:29:09 GMT",
+        "Summary": "Kospi breaks below 4,900 as Fed tightening fears mount; SK hynix tumbles over 4% 헤럴드경제"
+      },
+      {
+        "company_name": "Tumbles",
         "event_type": "Closing",
-        "Title": "BREAKING: Naira tumbles to N1,405/$, lowest level in nine months - Nairametrics",
-        "Link": "https://nairametrics.com/?p=560130",
+        "Title": "Naira tumbles to N1,405/$, lowest level in nine months - Nairametrics",
+        "Link": "https://nairametrics.com/2026/12/16/naira-tumbles-to-n1405-lowest-level-in-nine-months/",
         "Published": "Wed, 16 Dec 2026 06:12:24 GMT",
-        "Summary": "BREAKING: Naira tumbles to N1,405/$, lowest level in nine months Nairametrics"
+        "Summary": "Naira tumbles to N1,405/$, lowest level in nine months Nairametrics"
       }
     ],
-    "Stuart Weitzman": [
+    "Urban Barn": [
       {
-        "company_name": "Stuart Weitzman",
-        "event_type": "Closing",
-        "Title": "Popular shoe store chain to close 50 stores - KTLA",
-        "Link": "https://ktla.com/news/nationworld/famous-footwear-store-closures-2026/",
-        "Published": "Tue, 15 Dec 2026 00:12:55 GMT",
-        "Summary": "Popular shoe store chain to close 50 stores KTLA"
+        "company_name": "Urban Barn",
+        "event_type": "Opening",
+        "Title": "Independent Gym Found Fitness Coming to Former Urban Barn at Queen and Bathurst - 6ix Retail",
+        "Link": "https://6ixretail.com/2026/12/found-fitness-queen-west/",
+        "Published": "Thu, 17 Dec 2026 03:13:03 GMT",
+        "Summary": "Independent Gym Found Fitness Coming to Former Urban Barn at Queen and Bathurst 6ix Retail"
       },
       {
-        "company_name": "Stuart Weitzman",
+        "company_name": "Urban Barn",
         "event_type": "Closing",
-        "Title": "Footwear giant behind Stuart Weitzman to close stores of sister label - Daily Mail",
-        "Link": "https://www.dailymail.com/yourmoney/article-16367625/caleres-famous-footwear-store-closures.html",
-        "Published": "Mon, 14 Dec 2026 16:24:34 GMT",
-        "Summary": "Footwear giant behind Stuart Weitzman to close stores of sister label Daily Mail"
-      }
-    ],
-    "Tempur-Pedic": [
-      {
-        "company_name": "Tempur-Pedic",
-        "event_type": "Opening",
-        "Title": "Ashley Marks Grand Opening of Relocated Palmdale Store - Furniture World Magazine",
-        "Link": "https://www.furninfo.com/furniture-industry-news/26630",
-        "Published": "Tue, 15 Dec 2026 18:20:15 GMT",
-        "Summary": "Ashley Marks Grand Opening of Relocated Palmdale Store Furniture World Magazine"
-      }
-    ],
-    "Vans": [
-      {
-        "company_name": "Vans",
-        "event_type": "Opening",
-        "Title": "Vans x Lil Uzi Vert Authentic 44 LX and Old Skool 36 LX: Coming Soon to Complex - NewsBreak: Local News & Alerts",
-        "Link": "https://www.newsbreak.com/complex-312611388/5069602530012-vans-x-lil-uzi-vert-authentic-44-lx-and-old-skool-36-lx-coming-soon-to-complex",
-        "Published": "Mon, 14 Dec 2026 18:18:26 GMT",
-        "Summary": "Vans x Lil Uzi Vert Authentic 44 LX and Old Skool 36 LX: Coming Soon to Complex NewsBreak: Local News & Alerts"
-      }
-    ],
-    "Vanderbilt's": [
-      {
-        "company_name": "Vanderbilt's",
-        "event_type": "Closing",
-        "Title": "Avery Oder’s goal in OT helps Duke women beat Vanderbilt 2-1 for 1st College Cup title - Orlando Sentinel",
-        "Link": "https://www.orlandosentinel.com/2026/12/13/avery-oders-goal-in-ot-helps-duke-women-beat-vanderbilt-2-1-for-1st-college-cup-title/",
-        "Published": "Mon, 14 Dec 2026 04:28:27 GMT",
-        "Summary": "Avery Oder’s goal in OT helps Duke women beat Vanderbilt 2-1 for 1st College Cup title Orlando Sentinel"
-      }
-    ],
-    "Wheeler Real Estate Investment Trust (WHLR)": [
-      {
-        "company_name": "Wheeler Real Estate Investment Trust (WHLR)",
-        "event_type": "Closing",
-        "Title": "WHLR: Wheeler agrees to issue $18.8M in new notes to unaffiliated investors - Quantisnow",
-        "Link": "https://www.quantisnow.com/insight/sec-form-424b3-filed-by-wheeler-real-estate-investment-trust-6829658",
-        "Published": "Tue, 15 Dec 2026 21:23:36 GMT",
-        "Summary": "WHLR: Wheeler agrees to issue $18.8M in new notes to unaffiliated investors Quantisnow"
-      },
-      {
-        "company_name": "Wheeler Real Estate Investment Trust (WHLR)",
-        "event_type": "Closing",
-        "Title": "WHLR: Wheeler sells $18.8M of notes to new investors with stock repayment - Quantisnow",
-        "Link": "https://www.quantisnow.com/insight/sec-form-424b3-filed-by-wheeler-real-estate-investment-trust-6829542",
-        "Published": "Tue, 15 Dec 2026 21:18:34 GMT",
-        "Summary": "WHLR: Wheeler sells $18.8M of notes to new investors with stock repayment Quantisnow"
+        "Title": "Independent Gym Found Fitness Coming to Former Urban Barn at Queen and Bathurst - 6ix Retail",
+        "Link": "https://6ixretail.com/2026/12/found-fitness-queen-west/",
+        "Published": "Thu, 17 Dec 2026 03:13:03 GMT",
+        "Summary": "Independent Gym Found Fitness Coming to Former Urban Barn at Queen and Bathurst 6ix Retail"
       }
     ],
     "Westin Hotels & Resorts": [
@@ -459,7 +471,49 @@
         "Summary": "Juniper Hotels shines on opening phase I Westin Hotels and Resorts in Bengaluru Udaipur Kiran"
       }
     ],
+    "Wheeler Real Estate Investment Trust (WHLR)": [
+      {
+        "company_name": "Wheeler Real Estate Investment Trust (WHLR)",
+        "event_type": "Closing",
+        "Title": "WHLR: Wheeler agrees to issue $18.8M in new notes to unaffiliated investors - Quantisnow",
+        "Link": "https://www.quantisnow.com/insight/sec-form-424b3-filed-by-wheeler-real-estate-investment-trust-6829658",
+        "Published": "Tue, 15 Dec 2026 21:23:36 GMT",
+        "Summary": "WHLR: Wheeler agrees to issue $18.8M in new notes to unaffiliated investors Quantisnow"
+      },
+      {
+        "company_name": "Wheeler Real Estate Investment Trust (WHLR)",
+        "event_type": "Closing",
+        "Title": "WHLR: Wheeler sells $18.8M of notes to new investors with stock repayment - Quantisnow",
+        "Link": "https://www.quantisnow.com/insight/sec-form-424b3-filed-by-wheeler-real-estate-investment-trust-6829542",
+        "Published": "Tue, 15 Dec 2026 21:18:34 GMT",
+        "Summary": "WHLR: Wheeler sells $18.8M of notes to new investors with stock repayment Quantisnow"
+      },
+      {
+        "company_name": "Wheeler Real Estate Investment Trust (WHLR)",
+        "event_type": "Closing",
+        "Title": "WHLR: Wheeler Real Estate Investment Trust Inc. filed SEC Form 8-K... - Quantisnow",
+        "Link": "https://www.quantisnow.com/insight/wheeler-real-estate-investment-trust-inc-filed-sec-form-8-k-6829485",
+        "Published": "Tue, 15 Dec 2026 08:00:00 GMT",
+        "Summary": "WHLR: Wheeler Real Estate Investment Trust Inc. filed SEC Form 8-K... Quantisnow"
+      }
+    ],
     "Trimble": [
+      {
+        "company_name": "Trimble",
+        "event_type": "Closing",
+        "Title": "Trimble Sells Transportation And Logistics Segment For $2.2 Billion - Pulse 2.0",
+        "Link": "https://pulse2.com/trimble-sells-transportation-and-logistics-segment-for-2-2-billion/",
+        "Published": "Wed, 16 Dec 2026 19:27:24 GMT",
+        "Summary": "Trimble Sells Transportation And Logistics Segment For $2.2 Billion Pulse 2.0"
+      },
+      {
+        "company_name": "Trimble",
+        "event_type": "Closing",
+        "Title": "Trimble Unveils $2.2 Billion Divestiture, $1.7 Billion Stock Buyback - NewsBreak: Local News & Alerts",
+        "Link": "https://www.newsbreak.com/benzinga-520061/5073813019199-trimble-unveils-2-2-billion-divestiture-1-7-billion-stock-buyback",
+        "Published": "Wed, 16 Dec 2026 15:40:31 GMT",
+        "Summary": "Trimble Unveils $2.2 Billion Divestiture, $1.7 Billion Stock Buyback NewsBreak: Local News & Alerts"
+      },
       {
         "company_name": "Trimble",
         "event_type": "Closing",
