@@ -1,0 +1,465 @@
+{
+  "last_updated": "2026-12-18",
+  "data": {
+    "Disney Store": [
+      {
+        "company_name": "Disney Store",
+        "event_type": "Opening",
+        "Title": "Valentine's Day Buzz Lightyear Action Figure Coming Soon - WDW News Today",
+        "Link": "https://wdwnt.com/2026/12/valentines-day-buzz-lightyear-action-figure-coming-soon/",
+        "Published": "Wed, 16 Dec 2026 19:05:34 GMT",
+        "Summary": "Valentine's Day Buzz Lightyear Action Figure Coming Soon WDW News Today"
+      }
+    ],
+    "Eyemart Express": [
+      {
+        "company_name": "Eyemart Express",
+        "event_type": "Opening",
+        "Title": "Eyemart Express celebrates grand opening in Conway - MyHorryNews.com",
+        "Link": "https://www.myhorrynews.com/news/eyemart-express-celebrates-grand-opening-in-conway/article_9d50a046-68f5-482c-bc6a-931b813d3427.html",
+        "Published": "Thu, 17 Dec 2026 16:45:00 GMT",
+        "Summary": "Eyemart Express celebrates grand opening in Conway MyHorryNews.com"
+      }
+    ],
+    "Consumer Cellular": [
+      {
+        "company_name": "Consumer Cellular",
+        "event_type": "Opening",
+        "Title": "Trader Joe’s tops 2026 customer satisfaction rankings - Mass Market Retailers",
+        "Link": "https://massmarketretailers.com/trader-joes-tops-2026-customer-satisfaction-rankings/",
+        "Published": "Thu, 17 Dec 2026 17:09:51 GMT",
+        "Summary": "Trader Joe’s tops 2026 customer satisfaction rankings Mass Market Retailers"
+      }
+    ],
+    "Goldfish Swim School": [
+      {
+        "company_name": "Goldfish Swim School",
+        "event_type": "Closing",
+        "Title": "I-295 South Exit To Route 206 In Lawrence Closing For Roadwork - Patch",
+        "Link": "https://patch.com/new-jersey/lawrenceville/i-295-south-exit-route-206-lawrence-closing-roadwork",
+        "Published": "Wed, 16 Dec 2026 19:41:27 GMT",
+        "Summary": "I-295 South Exit To Route 206 In Lawrence Closing For Roadwork Patch"
+      }
+    ],
+    "HCA Healthcare": [
+      {
+        "company_name": "HCA Healthcare",
+        "event_type": "Closing",
+        "Title": "Deals tracker: MultiCare to acquire Astria hospital - Modern Healthcare",
+        "Link": "https://www.modernhealthcare.com/mergers-acquisitions/mh-healthcare-deals-live-updates/",
+        "Published": "Wed, 16 Dec 2026 08:00:00 GMT",
+        "Summary": "Deals tracker: MultiCare to acquire Astria hospital Modern Healthcare"
+      }
+    ],
+    "Jersey Mike's Subs": [
+      {
+        "company_name": "Jersey Mike's Subs",
+        "event_type": "Opening",
+        "Title": "Subs for a cause. Jersey Mike's celebrates opening with a fundraiser - Mahoning Matters",
+        "Link": "https://www.mahoningmatters.com/news/state/ohio/article318590540.html",
+        "Published": "Wed, 16 Dec 2026 19:16:25 GMT",
+        "Summary": "Subs for a cause. Jersey Mike's celebrates opening with a fundraiser Mahoning Matters"
+      },
+      {
+        "company_name": "Jersey Mike's Subs",
+        "event_type": "Opening",
+        "Title": "Jersey Mike's Subs now open on Riley Fuzzel Road in Spring - Community Impact Newspaper",
+        "Link": "https://communityimpact.com/the-woodlands/dining/jersey-mike-s-subs-now-open-on-riley-fuzzel-road-in-spring/",
+        "Published": "Thu, 17 Dec 2026 04:30:00 GMT",
+        "Summary": "Jersey Mike's Subs now open on Riley Fuzzel Road in Spring Community Impact Newspaper"
+      },
+      {
+        "company_name": "Jersey Mike's Subs",
+        "event_type": "Opening",
+        "Title": "Jersey Mike's coming to New Richmond - Hudson Star Observer",
+        "Link": "https://www.hudsonstarobserver.com/news/jersey-mike-s-coming-to-new-richmond/article_1c7288f0-31ce-40b8-94af-6ba0fa44e170.html",
+        "Published": "Fri, 18 Dec 2026 00:11:00 GMT",
+        "Summary": "Jersey Mike's coming to New Richmond Hudson Star Observer"
+      }
+    ],
+    "Jersey Mike's": [
+      {
+        "company_name": "Jersey Mike's",
+        "event_type": "Opening",
+        "Title": "Subs for a cause. Jersey Mike's celebrates opening with a fundraiser - Mahoning Matters",
+        "Link": "https://www.mahoningmatters.com/news/state/ohio/article318590540.html",
+        "Published": "Wed, 16 Dec 2026 19:16:25 GMT",
+        "Summary": "Subs for a cause. Jersey Mike's celebrates opening with a fundraiser Mahoning Matters"
+      },
+      {
+        "company_name": "Jersey Mike's",
+        "event_type": "Opening",
+        "Title": "Jersey Mike's in Cortlandville opens for business - Cortland Standard",
+        "Link": "https://www.cortlandstandard.com/news/jersey-mikes-in-cortlandville-opens-for-business/article_8d0a460e-d91f-4cab-af06-1f1019beb418.html",
+        "Published": "Wed, 16 Dec 2026 17:00:00 GMT",
+        "Summary": "Jersey Mike's in Cortlandville opens for business Cortland Standard"
+      },
+      {
+        "company_name": "Jersey Mike's",
+        "event_type": "Opening",
+        "Title": "Jersey Mike's Subs now open on Riley Fuzzel Road in Spring - Community Impact Newspaper",
+        "Link": "https://communityimpact.com/the-woodlands/dining/jersey-mike-s-subs-now-open-on-riley-fuzzel-road-in-spring/",
+        "Published": "Thu, 17 Dec 2026 04:30:00 GMT",
+        "Summary": "Jersey Mike's Subs now open on Riley Fuzzel Road in Spring Community Impact Newspaper"
+      }
+    ],
+    "Krispy Kreme Doughnuts": [
+      {
+        "company_name": "Krispy Kreme Doughnuts",
+        "event_type": "Closing",
+        "Title": "Krispy Kreme Expands Japan Network To 93 Stores - Retail News Asia",
+        "Link": "https://retailnews.asia/krispy-kreme-expands-japan-network-to-93-stores",
+        "Published": "Wed, 16 Dec 2026 06:14:49 GMT",
+        "Summary": "Krispy Kreme Expands Japan Network To 93 Stores Retail News Asia"
+      }
+    ],
+    "Popeyes": [
+      {
+        "company_name": "Popeyes",
+        "event_type": "Opening",
+        "Title": "Popeyes To Open Downtown State College Location - NewsBreak: Local News & Alerts",
+        "Link": "https://www.newsbreak.com/onward-state-1763463/5074159223700-popeyes-to-open-downtown-state-college-location",
+        "Published": "Wed, 16 Dec 2026 18:55:09 GMT",
+        "Summary": "Popeyes To Open Downtown State College Location NewsBreak: Local News & Alerts"
+      },
+      {
+        "company_name": "Popeyes",
+        "event_type": "Opening",
+        "Title": "Popeyes to open first Gdańsk restaurant on 22 December - EurobuildCEE",
+        "Link": "https://eurobuildcee.com/en/news/37630-popeyes-to-open-first-gdansk-restaurant-on-22-december",
+        "Published": "Thu, 17 Dec 2026 15:04:07 GMT",
+        "Summary": "Popeyes to open first Gdańsk restaurant on 22 December EurobuildCEE"
+      }
+    ],
+    "Rockland Trust": [
+      {
+        "company_name": "Rockland Trust",
+        "event_type": "Opening",
+        "Title": "Plumbers’ Supply to open Lynn warehouse - Itemlive",
+        "Link": "https://itemlive.com/2026/12/15/plumbers-supply-to-open-lynn-warehouse/",
+        "Published": "Wed, 16 Dec 2026 01:48:06 GMT",
+        "Summary": "Plumbers’ Supply to open Lynn warehouse Itemlive"
+      }
+    ],
+    "Gap": [
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Closing England’s Screening Gap Could Detect 2,000 More Cancers Annually – Cancer Research UK - Oncodaily",
+        "Link": "https://oncodaily.com/voices/cancer-research-uk-cancer-screening-654902",
+        "Published": "Wed, 16 Dec 2026 21:29:48 GMT",
+        "Summary": "Closing England’s Screening Gap Could Detect 2,000 More Cancers Annually – Cancer Research UK Oncodaily"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Ipsos Data Drops: Closing the financial intention-action gap - Ipsos",
+        "Link": "https://www.ipsos.com/en-us/ipsos-data-drops-closing-financial-intention-action-gap",
+        "Published": "Wed, 16 Dec 2026 20:49:56 GMT",
+        "Summary": "Ipsos Data Drops: Closing the financial intention-action gap Ipsos"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Closing the landslide insurance gap: App State research aims to protect homeowners - Watauga Democrat",
+        "Link": "https://www.wataugademocrat.com/news/asu_news/app-state-study-aims-to-close-landslide-insurance-gaps/article_532e27f7-d470-447a-a697-c1dcacddc6a9.html",
+        "Published": "Wed, 16 Dec 2026 20:35:00 GMT",
+        "Summary": "Closing the landslide insurance gap: App State research aims to protect homeowners Watauga Democrat"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Gap, Old Navy at Franklin Mills Circle, Chestnut Street in Center City Philadelphia to close - 6abc Philadelphia",
+        "Link": "https://6abc.com/post/gap-old-navy-franklin-mills-circle-chestnut-street-center-city-philadelphia-close/20169166/",
+        "Published": "Wed, 16 Dec 2026 18:35:57 GMT",
+        "Summary": "Gap, Old Navy at Franklin Mills Circle, Chestnut Street in Center City Philadelphia to close 6abc Philadelphia"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Mars-1: Closing the Data Gap – Private Space Company Plan of Action - Inside Outer Space.",
+        "Link": "https://www.leonarddavid.com/mars-1-closing-the-data-gap-private-space-company-plan-of-action/",
+        "Published": "Wed, 16 Dec 2026 16:22:58 GMT",
+        "Summary": "Mars-1: Closing the Data Gap – Private Space Company Plan of Action Inside Outer Space."
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Policy group: Closing CT’s tax gap could finance relief for many - CT Mirror",
+        "Link": "https://ctmirror.org/2026/12/16/policy-group-closing-cts-tax-gap-could-finance-relief-for-many/",
+        "Published": "Wed, 16 Dec 2026 13:00:00 GMT",
+        "Summary": "Policy group: Closing CT’s tax gap could finance relief for many CT Mirror"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Brevard schools eyes layoffs, furloughs and closures to close $60M budget gap - WKMG",
+        "Link": "https://www.clickorlando.com/video/news/2026/12/16/brevard-schools-eyes-layoffs-furloughs-and-closures-to-close-60m-budget-gap/",
+        "Published": "Wed, 16 Dec 2026 12:39:40 GMT",
+        "Summary": "Brevard schools eyes layoffs, furloughs and closures to close $60M budget gap WKMG"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Closing the Dock Gap: How a Dry, Two-Step Biosecurity Protocol Stops Barn-to-Trailer Viral Spread - Pork Business",
+        "Link": "https://www.porkbusiness.com/news/closing-dock-gap-how-dry-two-step-biosecurity-protocol-stops-barn-trailer-viral-spread",
+        "Published": "Wed, 16 Dec 2026 08:00:00 GMT",
+        "Summary": "Closing the Dock Gap: How a Dry, Two-Step Biosecurity Protocol Stops Barn-to-Trailer Viral Spread Pork Business"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Closing the skills gap: Building future skills for the world’s workforce - World Bank Blogs",
+        "Link": "https://blogs.worldbank.org/en/voices/closing-the-skills-gap--building-future-skills-for-the-world-s-w",
+        "Published": "Wed, 16 Dec 2026 06:21:15 GMT",
+        "Summary": "Closing the skills gap: Building future skills for the world’s workforce World Bank Blogs"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Scientific Seminar on Health Economics Closing the gap: Can health economics reduce health inequity? - Novo Nordisk Fonden",
+        "Link": "https://novonordiskfonden.dk/en/events/scientific-seminar-on-health-economics-closing-the-gap-can-health-economics-reduce-health-inequity",
+        "Published": "Wed, 16 Dec 2026 03:43:09 GMT",
+        "Summary": "Scientific Seminar on Health Economics Closing the gap: Can health economics reduce health inequity? Novo Nordisk Fonden"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Closing the Welfare Delivery Gap - MillenniumPost",
+        "Link": "https://www.millenniumpost.in/opinion/closing-the-welfare-delivery-gap-687378",
+        "Published": "Thu, 17 Dec 2026 18:47:45 GMT",
+        "Summary": "Closing the Welfare Delivery Gap MillenniumPost"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Gap to close Pa. store next year, citing ‘economic conditions’ - PennLive.com",
+        "Link": "https://www.pennlive.com/business/2026/12/gap-closing-pa-store-due-to-economic-conditions.html",
+        "Published": "Thu, 17 Dec 2026 17:28:00 GMT",
+        "Summary": "Gap to close Pa. store next year, citing ‘economic conditions’ PennLive.com"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Closing the Village Care Gap: Rural Practitioners Seek Certification - IBG News",
+        "Link": "https://ibgnews.com/2026/12/17/closing-the-village-care-gap-rural-practitioners-seek-certification/",
+        "Published": "Thu, 17 Dec 2026 17:15:26 GMT",
+        "Summary": "Closing the Village Care Gap: Rural Practitioners Seek Certification IBG News"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Miguel Cardoso insists gap between Europe and the world is closing despite Mamelodi Sundowns defeat - ‘We could have won this match’ - Goal.com",
+        "Link": "https://www.goal.com/en-za/news/miguel-cardoso-insists-gap-between-europe-and-the-world-is-closing-despite-mamelodi-sundowns-defeat-we-could-have-won-this-match/bltb6d982876dc88f7e",
+        "Published": "Thu, 17 Dec 2026 13:53:26 GMT",
+        "Summary": "Miguel Cardoso insists gap between Europe and the world is closing despite Mamelodi Sundowns defeat - ‘We could have won this match’ Goal.com"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "MALBI -trans is presenting SDefender system - RAILMARKET.com",
+        "Link": "https://railmarket.com/news/technology-innovation/68192-beyond-the-interlocking-closing-railway-cybersecurity-s-detection-to-action-gap",
+        "Published": "Thu, 17 Dec 2026 12:30:00 GMT",
+        "Summary": "MALBI -trans is presenting SDefender system RAILMARKET.com"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Closing the gap between boardroom intent and bedside reality - Advisory Board",
+        "Link": "https://www.advisory.com/sponsored/closing-boardroom-to-bedside-gap",
+        "Published": "Thu, 17 Dec 2026 09:12:32 GMT",
+        "Summary": "Closing the gap between boardroom intent and bedside reality Advisory Board"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Closing Ireland’s clinical trials gap - The Irish Times",
+        "Link": "https://www.irishtimes.com/special-reports/2026/12/17/closing-irelands-clinical-trials-gap/",
+        "Published": "Thu, 17 Dec 2026 07:40:51 GMT",
+        "Summary": "Closing Ireland’s clinical trials gap The Irish Times"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Asia: Closing the gap between discovery and care – December 2026 - Healthcare Today",
+        "Link": "https://healthcaretoday.com/article/asia-closing-the-gap-between-discovery-and-care-december-2026",
+        "Published": "Thu, 17 Dec 2026 06:05:39 GMT",
+        "Summary": "Asia: Closing the gap between discovery and care – December 2026 Healthcare Today"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Closing the data visibility gap: How finance teams can move from reporting to decision-making - FStech",
+        "Link": "https://www.fstech.co.uk/fst/link.php?url=%20https://www.fstech.co.uk/fst/closing-the-data-visibility-gap-webinar/",
+        "Published": "Thu, 17 Dec 2026 06:00:05 GMT",
+        "Summary": "Closing the data visibility gap: How finance teams can move from reporting to decision-making FStech"
+      }
+    ],
+    "Shoe Sensation": [
+      {
+        "company_name": "Shoe Sensation",
+        "event_type": "Closing",
+        "Title": "Emotions run high as state school board approves closing 10 schools - My Buckhannon",
+        "Link": "https://www.mybuckhannon.com/emotions-run-high-as-state-school-board-approves-closing-10-schools/",
+        "Published": "Fri, 18 Dec 2026 01:13:00 GMT",
+        "Summary": "Emotions run high as state school board approves closing 10 schools My Buckhannon"
+      }
+    ],
+    "SNIPES": [
+      {
+        "company_name": "SNIPES",
+        "event_type": "Closing",
+        "Title": "Western North Carolina schools announce closures, delays - FOX Carolina News",
+        "Link": "https://www.foxcarolina.com/2026/12/16/western-north-carolina-schools-announce-closures-delays/",
+        "Published": "Wed, 16 Dec 2026 13:03:00 GMT",
+        "Summary": "Western North Carolina schools announce closures, delays FOX Carolina News"
+      }
+    ],
+    "Spectrum": [
+      {
+        "company_name": "Spectrum",
+        "event_type": "Closing",
+        "Title": "Columbus schools approve closures, budget cuts - Spectrum News",
+        "Link": "https://spectrumnews1.com/oh/toledo/news/2026/12/17/columbus-schools-cuts--50m",
+        "Published": "Thu, 17 Dec 2026 14:20:00 GMT",
+        "Summary": "Columbus schools approve closures, budget cuts Spectrum News"
+      }
+    ],
+    "Standard Optical": [
+      {
+        "company_name": "Standard Optical",
+        "event_type": "Closing",
+        "Title": "QphoX Raises €25 Million ($25M USD) Series A for Optical Quantum Interconnects - Quantum Computing Report",
+        "Link": "https://quantumcomputingreport.com/qphox-raises-e25-million-25m-usd-series-a-for-optical-quantum-interconnects/",
+        "Published": "Thu, 17 Dec 2026 04:30:09 GMT",
+        "Summary": "QphoX Raises €25 Million ($25M USD) Series A for Optical Quantum Interconnects Quantum Computing Report"
+      }
+    ],
+    "Trimble": [
+      {
+        "company_name": "Trimble",
+        "event_type": "Closing",
+        "Title": "Trimble Sells Transportation And Logistics Segment For $2.2 Billion - Pulse 2.0",
+        "Link": "https://pulse2.com/trimble-sells-transportation-and-logistics-segment-for-2-2-billion/",
+        "Published": "Wed, 16 Dec 2026 19:27:24 GMT",
+        "Summary": "Trimble Sells Transportation And Logistics Segment For $2.2 Billion Pulse 2.0"
+      },
+      {
+        "company_name": "Trimble",
+        "event_type": "Closing",
+        "Title": "Trimble (TRMB) to Sell Transportation and Logistics Segment for $2.18 Billion in Two Separate Deals - GuruFocus",
+        "Link": "https://www.gurufocus.com/news/9258332/trimble-trmb-to-sell-transportation-and-logistics-segment-for-218-billion-in-two-separate-deals",
+        "Published": "Wed, 16 Dec 2026 00:49:04 GMT",
+        "Summary": "Trimble (TRMB) to Sell Transportation and Logistics Segment for $2.18 Billion in Two Separate Deals GuruFocus"
+      },
+      {
+        "company_name": "Trimble",
+        "event_type": "Closing",
+        "Title": "Seth Trimble seeking emergency relief from Kentucky Supreme Court - WLKY",
+        "Link": "https://www.wlky.com/article/seth-trimble-emergency-relief-kentucky-supreme-court/74733351",
+        "Published": "Thu, 17 Dec 2026 22:10:00 GMT",
+        "Summary": "Seth Trimble seeking emergency relief from Kentucky Supreme Court WLKY"
+      }
+    ],
+    "Waldorf Astoria Hotels & Resorts": [
+      {
+        "company_name": "Waldorf Astoria Hotels & Resorts",
+        "event_type": "Opening",
+        "Title": "Waldorf Astoria Bengaluru Hotel Slated to Open in 2027 - Hotel News Resource",
+        "Link": "https://www.hotelnewsresource.com/article144177.html",
+        "Published": "Wed, 16 Dec 2026 17:24:51 GMT",
+        "Summary": "Waldorf Astoria Bengaluru Hotel Slated to Open in 2027 Hotel News Resource"
+      }
+    ],
+    "Tumbles": [
+      {
+        "company_name": "Tumbles",
+        "event_type": "Opening",
+        "Title": "Kospi breaks below 4,900 as Fed tightening fears mount; SK hynix tumbles over 4% - 헤럴드경제",
+        "Link": "https://mbiz.heraldcorp.com/article/10970832",
+        "Published": "Wed, 16 Dec 2026 00:29:09 GMT",
+        "Summary": "Kospi breaks below 4,900 as Fed tightening fears mount; SK hynix tumbles over 4% 헤럴드경제"
+      },
+      {
+        "company_name": "Tumbles",
+        "event_type": "Closing",
+        "Title": "Naira tumbles to N1,405/$, lowest level in nine months - Nairametrics",
+        "Link": "https://nairametrics.com/2026/12/16/naira-tumbles-to-n1405-lowest-level-in-nine-months/",
+        "Published": "Wed, 16 Dec 2026 06:12:24 GMT",
+        "Summary": "Naira tumbles to N1,405/$, lowest level in nine months Nairametrics"
+      }
+    ],
+    "Urban Barn": [
+      {
+        "company_name": "Urban Barn",
+        "event_type": "Opening",
+        "Title": "Independent Gym Found Fitness Coming to Former Urban Barn at Queen and Bathurst - 6ix Retail",
+        "Link": "https://6ixretail.com/2026/12/found-fitness-queen-west/",
+        "Published": "Thu, 17 Dec 2026 03:13:03 GMT",
+        "Summary": "Independent Gym Found Fitness Coming to Former Urban Barn at Queen and Bathurst 6ix Retail"
+      },
+      {
+        "company_name": "Urban Barn",
+        "event_type": "Closing",
+        "Title": "Independent Gym Found Fitness Coming to Former Urban Barn at Queen and Bathurst - 6ix Retail",
+        "Link": "https://6ixretail.com/2026/12/found-fitness-queen-west/",
+        "Published": "Thu, 17 Dec 2026 03:13:03 GMT",
+        "Summary": "Independent Gym Found Fitness Coming to Former Urban Barn at Queen and Bathurst 6ix Retail"
+      }
+    ],
+    "Westin Hotels & Resorts": [
+      {
+        "company_name": "Westin Hotels & Resorts",
+        "event_type": "Closing",
+        "Title": "Infosys Tightens Office Attendance Rules - Udaipur Kiran",
+        "Link": "https://udaipurkiran.com/infosys-tightens-office-attendance-rules/",
+        "Published": "Wed, 16 Dec 2026 07:24:45 GMT",
+        "Summary": "Infosys Tightens Office Attendance Rules Udaipur Kiran"
+      },
+      {
+        "company_name": "Westin Hotels & Resorts",
+        "event_type": "Closing",
+        "Title": "Power Grid Corporation of India moves up on acquiring Pune West Power Transmission - Udaipur Kiran",
+        "Link": "https://udaipurkiran.com/power-grid-corporation-of-india-moves-up-on-acquiring-pune-west-power-transmission/",
+        "Published": "Wed, 16 Dec 2026 06:48:10 GMT",
+        "Summary": "Power Grid Corporation of India moves up on acquiring Pune West Power Transmission Udaipur Kiran"
+      },
+      {
+        "company_name": "Westin Hotels & Resorts",
+        "event_type": "Closing",
+        "Title": "Juniper Hotels shines on opening phase I Westin Hotels and Resorts in Bengaluru - Udaipur Kiran",
+        "Link": "https://udaipurkiran.com/juniper-hotels-shines-on-opening-phase-i-westin-hotels-and-resorts-in-bengaluru/",
+        "Published": "Wed, 16 Dec 2026 06:43:31 GMT",
+        "Summary": "Juniper Hotels shines on opening phase I Westin Hotels and Resorts in Bengaluru Udaipur Kiran"
+      }
+    ],
+    "Tempur-Pedic": [
+      {
+        "company_name": "Tempur-Pedic",
+        "event_type": "Opening",
+        "Title": "Ashley Marks Grand Opening of Relocated Palmdale Store - Furniture World Magazine",
+        "Link": "https://www.furninfo.com/furniture-industry-news/26630",
+        "Published": "Thu, 17 Dec 2026 20:23:01 GMT",
+        "Summary": "Ashley Marks Grand Opening of Relocated Palmdale Store Furniture World Magazine"
+      },
+      {
+        "company_name": "Tempur-Pedic",
+        "event_type": "Opening",
+        "Title": "ASH Homestore S.R.L. Opens Ashley Store in the Dominican Republic - Home Furnishings Business",
+        "Link": "http://hfbusiness.com/hfbnow/ArticleId/29613/ash-homestore-srl-opens-ashley-store-in-the-dominican-republic",
+        "Published": "Thu, 17 Dec 2026 01:28:28 GMT",
+        "Summary": "ASH Homestore S.R.L. Opens Ashley Store in the Dominican Republic Home Furnishings Business"
+      }
+    ],
+    "Wilder": [
+      {
+        "company_name": "Wilder",
+        "event_type": "Closing",
+        "Title": "Billy Wilder's Classic Closing Lines - IMDb",
+        "Link": "https://www.imdb.com/hi/list/ls028035723/mediaviewer/rm776045568/",
+        "Published": "Wed, 16 Dec 2026 09:50:52 GMT",
+        "Summary": "Billy Wilder's Classic Closing Lines IMDb"
+      }
+    ]
+  }
+}
