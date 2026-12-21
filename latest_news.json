@@ -1,154 +1,14 @@
 {
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "data": {
-    "Bergdorf Goodman": [
-      {
-        "company_name": "Bergdorf Goodman",
-        "event_type": "Opening",
-        "Title": "Schiaparelli to open first US atelier boutique at South Coast Plaza - FashionNetwork - The World's Fashion Business News",
-        "Link": "https://ww.fashionnetwork.com/news/Schiaparelli-to-open-first-us-atelier-boutique-at-south-coast-plaza,1894433.html",
-        "Published": "Fri, 18 Dec 2026 03:25:37 GMT",
-        "Summary": "Schiaparelli to open first US atelier boutique at South Coast Plaza FashionNetwork - The World's Fashion Business News"
-      }
-    ],
-    "Acadia Healthcare": [
-      {
-        "company_name": "Acadia Healthcare",
-        "event_type": "Closing",
-        "Title": "Should You Buy Acadia Healthcare Stock as Earnings Estimates Rise? - TradingView",
-        "Link": "https://www.tradingview.com/news/zacks:29e283195094b:0-should-you-buy-acadia-healthcare-stock-as-earnings-estimates-rise/",
-        "Published": "Fri, 18 Dec 2026 11:53:00 GMT",
-        "Summary": "Should You Buy Acadia Healthcare Stock as Earnings Estimates Rise? TradingView"
-      }
-    ],
-    "Bulgari": [
-      {
-        "company_name": "Bulgari",
-        "event_type": "Closing",
-        "Title": "LIST: Schools closing, going virtual across north Georgia - WSB-TV",
-        "Link": "https://www.wsbtv.com/news/local/list-schools-closing-going-virtual-across-north-georgia/4QCASPRG65CVRKZBWJCHKNTUIU/",
-        "Published": "Fri, 18 Dec 2026 02:56:00 GMT",
-        "Summary": "LIST: Schools closing, going virtual across north Georgia WSB-TV"
-      }
-    ],
-    "Disney Store": [
-      {
-        "company_name": "Disney Store",
-        "event_type": "Opening",
-        "Title": "Figment Girls Crew Jewelry Coming Soon to Disney Store - WDW News Today",
-        "Link": "https://wdwnt.com/2026/12/figment-girls-crew-jewelry-coming-soon-to-disney-store/",
-        "Published": "Fri, 18 Dec 2026 23:30:00 GMT",
-        "Summary": "Figment Girls Crew Jewelry Coming Soon to Disney Store WDW News Today"
-      },
-      {
-        "company_name": "Disney Store",
-        "event_type": "Closing",
-        "Title": "Disney Is Closing 60 Stores Across North America This Year - StyleDemocracy",
-        "Link": "https://www.styledemocracy.com/articles/disney-is-closing-60-stores-across-north-america-this-year",
-        "Published": "Fri, 18 Dec 2026 10:45:12 GMT",
-        "Summary": "Disney Is Closing 60 Stores Across North America This Year StyleDemocracy"
-      }
-    ],
-    "Guardian Pharmacy": [
-      {
-        "company_name": "Guardian Pharmacy",
-        "event_type": "Closing",
-        "Title": "Why Guardian Pharmacy Services (NYSE:GRDN) Is in Focus in the S&P SmallCap 600 After Taking Paycom's Slot - kalkine.com",
-        "Link": "https://kalkine.com/news/healthcare/why-guardian-pharmacy-services-nysegrdn-is-in-focus-in-the-sp-smallcap-600-after-taking-paycoms-slot",
-        "Published": "Fri, 18 Dec 2026 15:16:00 GMT",
-        "Summary": "Why Guardian Pharmacy Services (NYSE:GRDN) Is in Focus in the S&P SmallCap 600 After Taking Paycom's Slot kalkine.com"
-      }
-    ],
-    "Gap": [
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Closing the Reading Gap with Bishop Edgar L. Vann II - FOX 2 Detroit",
-        "Link": "https://www.fox2detroit.com/video/fmc-v6ft4oysxc5ph4bi",
-        "Published": "Sat, 19 Dec 2026 19:35:28 GMT",
-        "Summary": "Closing the Reading Gap with Bishop Edgar L. Vann II FOX 2 Detroit"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Closing The Death Gap In America Pt.1: Confronting Dangerous Disparities - The Black Chronicle",
-        "Link": "https://blackchronicle.com/news/closing-the-death-gap-in-america-pt-1-confronting-dangerous-disparities/",
-        "Published": "Sat, 19 Dec 2026 12:46:15 GMT",
-        "Summary": "Closing The Death Gap In America Pt.1: Confronting Dangerous Disparities The Black Chronicle"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Closing Africa’s 9-million job gap: Why Nigeria’s future rests on Public-Private Partnerships - CNBC Africa",
-        "Link": "https://www.cnbcafrica.com/media/PKPZxBqHkfo/closing-africas-9-million-job-gap-why-nigerias-future-rests-on-public-private-partnerships",
-        "Published": "Sat, 19 Dec 2026 06:10:26 GMT",
-        "Summary": "Closing Africa’s 9-million job gap: Why Nigeria’s future rests on Public-Private Partnerships CNBC Africa"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Closing the AI judgment gap in early-career marketing talent - MarTech",
-        "Link": "https://martech.org/closing-the-ai-judgment-gap-in-early-career-marketing-talent/",
-        "Published": "Fri, 18 Dec 2026 13:43:42 GMT",
-        "Summary": "Closing the AI judgment gap in early-career marketing talent MarTech"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "2027 health care opportunity lies in closing the gap between Innovation and access - Hindustan Times",
-        "Link": "https://www.hindustantimes.com/ht-insight/public-health/2027-health-care-opportunity-lies-in-closing-the-gap-between-innovation-and-access-101797589658560.html",
-        "Published": "Fri, 18 Dec 2026 10:31:03 GMT",
-        "Summary": "2027 health care opportunity lies in closing the gap between Innovation and access Hindustan Times"
-      }
-    ],
-    "Jersey Mike's Subs": [
-      {
-        "company_name": "Jersey Mike's Subs",
-        "event_type": "Opening",
-        "Title": "Jersey Mike's coming to New Richmond - Hudson Star Observer",
-        "Link": "https://www.hudsonstarobserver.com/news/jersey-mike-s-coming-to-new-richmond/article_1c7288f0-31ce-40b8-94af-6ba0fa44e170.html",
-        "Published": "Fri, 18 Dec 2026 00:11:00 GMT",
-        "Summary": "Jersey Mike's coming to New Richmond Hudson Star Observer"
-      }
-    ],
-    "Jersey Mike's": [
-      {
-        "company_name": "Jersey Mike's",
-        "event_type": "Closing",
-        "Title": "Jersey Mike's Subs (JMKE) Stock Price, News & Analysis - StockTitan",
-        "Link": "https://www.stocktitan.net/overview/JMKE/",
-        "Published": "Fri, 18 Dec 2026 23:53:00 GMT",
-        "Summary": "Jersey Mike's Subs (JMKE) Stock Price, News & Analysis StockTitan"
-      }
-    ],
     "Levi Strauss & Co.": [
       {
         "company_name": "Levi Strauss & Co.",
         "event_type": "Closing",
         "Title": "Levi's closure adds to growing manufacturing jobs crisis in South Africa - IOL",
         "Link": "https://iol.co.za/business/jobs/2026-12-05-levis-closure-adds-to-growing-manufacturing-jobs-crisis-in-south-africa/",
-        "Published": "Sun, 20 Dec 2026 01:12:57 GMT",
+        "Published": "Sat, 19 Dec 2026 08:00:00 GMT",
         "Summary": "Levi's closure adds to growing manufacturing jobs crisis in South Africa IOL"
-      }
-    ],
-    "America's Best Contacts & Eyeglasses": [
-      {
-        "company_name": "America's Best Contacts & Eyeglasses",
-        "event_type": "Opening",
-        "Title": "America’s Best Contacts & Eyeglasses Coming to Milwaukie - Whatnow",
-        "Link": "https://whatnow.com/portland/retail/americas-best-contacts-eyeglasses-coming-to-milwaukie/",
-        "Published": "Fri, 18 Dec 2026 21:33:04 GMT",
-        "Summary": "America’s Best Contacts & Eyeglasses Coming to Milwaukie Whatnow"
-      }
-    ],
-    "Nationwide Vision": [
-      {
-        "company_name": "Nationwide Vision",
-        "event_type": "Opening",
-        "Title": "Scottish GPs Warn Vision IT Outages Endanger Patient Care - https://streamlinefeed.co.ke/",
-        "Link": "https://streamlinefeed.co.ke/news/scottish-gps-warn-vision-it-outages-endanger-patient-care",
-        "Published": "Sat, 19 Dec 2026 06:38:00 GMT",
-        "Summary": "Scottish GPs Warn Vision IT Outages Endanger Patient Care https://streamlinefeed.co.ke/"
       }
     ],
     "Murphy Oil": [
@@ -159,6 +19,16 @@
         "Link": "https://whatnow.com/houston/retail/murphy-usa-to-open-gas-station-with-eight-fuel-islands-in-alta-vista-acres/",
         "Published": "Sat, 19 Dec 2026 00:20:44 GMT",
         "Summary": "Murphy USA to Open Gas Station with Eight Fuel Islands in Alta Vista Acres Whatnow"
+      }
+    ],
+    "Nationwide Vision": [
+      {
+        "company_name": "Nationwide Vision",
+        "event_type": "Opening",
+        "Title": "Scottish GPs Warn Vision IT Outages Endanger Patient Care - https://streamlinefeed.co.ke/",
+        "Link": "https://streamlinefeed.co.ke/news/scottish-gps-warn-vision-it-outages-endanger-patient-care",
+        "Published": "Sat, 19 Dec 2026 06:38:00 GMT",
+        "Summary": "Scottish GPs Warn Vision IT Outages Endanger Patient Care https://streamlinefeed.co.ke/"
       }
     ],
     "Panera Bread": [
@@ -182,21 +52,63 @@
       },
       {
         "company_name": "Quest Diagnostics",
-        "event_type": "Closing",
-        "Title": "Quest Diagnostics Incorporated Discloses Security Incident Affecting Quanum Lab Services Manager System - Nasdaq",
-        "Link": "https://www.nasdaq.com/articles/quest-diagnostics-incorporated-discloses-security-incident-affecting-quanum-lab-services",
-        "Published": "Fri, 18 Dec 2026 21:48:00 GMT",
-        "Summary": "Quest Diagnostics Incorporated Discloses Security Incident Affecting Quanum Lab Services Manager System Nasdaq"
+        "event_type": "Opening",
+        "Title": "AI-Powered Health Advice Before Doctor Visits? ChatGPT Launches New Medical Features, Sparking Netizen Discussions That Clinicians Will Face New Pressure - 36Kr",
+        "Link": "https://eu.36kr.com/en/p/4120183780169601",
+        "Published": "Mon, 21 Dec 2026 00:12:59 GMT",
+        "Summary": "AI-Powered Health Advice Before Doctor Visits? ChatGPT Launches New Medical Features, Sparking Netizen Discussions That Clinicians Will Face New Pressure 36Kr"
       }
     ],
     "Sam Edelman": [
       {
         "company_name": "Sam Edelman",
         "event_type": "Closing",
-        "Title": "Popular Shoe Chain With 9 CT Stores To Close Dozens Of Locations - Patch",
-        "Link": "https://patch.com/connecticut/across-ct/popular-shoe-chain-9-ct-stores-close-dozens-locations",
-        "Published": "Fri, 18 Dec 2026 16:28:58 GMT",
-        "Summary": "Popular Shoe Chain With 9 CT Stores To Close Dozens Of Locations Patch"
+        "Title": "77-year-old family-owned shoe chain closing all stores - AOL.com",
+        "Link": "https://www.aol.com/articles/77-old-family-owned-shoe-011700000.html",
+        "Published": "Sun, 20 Dec 2026 01:17:00 GMT",
+        "Summary": "77-year-old family-owned shoe chain closing all stores AOL.com"
+      }
+    ],
+    "Gap": [
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "5 Interesting Learnings from Databricks at $8 Billion in Run-Rate: 70% Growth, a $236B Valuation, and Snowflake Closing the Gap - saastr.com",
+        "Link": "https://www.saastr.com/5-interesting-learnings-from-databricks-at-8-billion-in-run-rate-70-growth-a-236b-valuation-and-snowflake-closing-the-gap/",
+        "Published": "Sun, 20 Dec 2026 20:19:45 GMT",
+        "Summary": "5 Interesting Learnings from Databricks at $8 Billion in Run-Rate: 70% Growth, a $236B Valuation, and Snowflake Closing the Gap saastr.com"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "LETTERS: “Thanks for the memories”; closing the gap - Colorado Springs Gazette",
+        "Link": "https://gazette.com/2026/12/20/letters-thanks-for-the-memories-closing-the-gap/",
+        "Published": "Sun, 20 Dec 2026 12:00:00 GMT",
+        "Summary": "LETTERS: “Thanks for the memories”; closing the gap Colorado Springs Gazette"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Kentucky New Vehicle Insurance Verification System Goes Live Jan. 1, Closing the Gap on Uninsured Drivers - USA Herald",
+        "Link": "https://usaherald.com/kentucky-new-vehicle-insurance-verification-system-goes-live-jan-1-closing-the-gap-on-uninsured-drivers/",
+        "Published": "Sat, 19 Dec 2026 22:35:29 GMT",
+        "Summary": "Kentucky New Vehicle Insurance Verification System Goes Live Jan. 1, Closing the Gap on Uninsured Drivers USA Herald"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Closing the Reading Gap with Bishop Edgar L. Vann II - FOX 2 Detroit",
+        "Link": "https://www.fox2detroit.com/video/fmc-v6ft4oysxc5ph4bi",
+        "Published": "Sat, 19 Dec 2026 19:35:28 GMT",
+        "Summary": "Closing the Reading Gap with Bishop Edgar L. Vann II FOX 2 Detroit"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Closing the AI judgment gap in early-career marketing talent - MarTech",
+        "Link": "https://martech.org/closing-the-ai-judgment-gap-in-early-career-marketing-talent/",
+        "Published": "Mon, 21 Dec 2026 01:44:10 GMT",
+        "Summary": "Closing the AI judgment gap in early-career marketing talent MarTech"
       }
     ],
     "Shoe Carnival": [
@@ -209,16 +121,6 @@
         "Summary": "77-year-old family-owned shoe chain closing all stores TheStreet"
       }
     ],
-    "Shoe Sensation": [
-      {
-        "company_name": "Shoe Sensation",
-        "event_type": "Closing",
-        "Title": "Emotions run high as state school board approves closing 10 schools - My Buckhannon",
-        "Link": "https://www.mybuckhannon.com/emotions-run-high-as-state-school-board-approves-closing-10-schools/",
-        "Published": "Fri, 18 Dec 2026 01:13:00 GMT",
-        "Summary": "Emotions run high as state school board approves closing 10 schools My Buckhannon"
-      }
-    ],
     "SNIPES": [
       {
         "company_name": "SNIPES",
@@ -229,14 +131,14 @@
         "Summary": "Fergie Baby Drops Harlem Is Heaven Following Full-Circle Performance at SNIPES Bronx Point Grand Opening The Source Magazine"
       }
     ],
-    "Stuart Weitzman": [
+    "Steve Madden": [
       {
-        "company_name": "Stuart Weitzman",
-        "event_type": "Opening",
-        "Title": "Stuart Weitzman debuts new store concept at Florida's Aventura Mall - FashionNetwork France",
-        "Link": "https://us.fashionnetwork.com/news/Stuart-weitzman-debuts-new-store-concept-at-florida-s-aventura-mall,1894426.html",
-        "Published": "Fri, 18 Dec 2026 03:32:37 GMT",
-        "Summary": "Stuart Weitzman debuts new store concept at Florida's Aventura Mall FashionNetwork France"
+        "company_name": "Steve Madden",
+        "event_type": "Closing",
+        "Title": "77-year-old family-owned shoe chain closing all stores - AOL.com",
+        "Link": "https://www.aol.com/articles/77-old-family-owned-shoe-011700000.html",
+        "Published": "Sun, 20 Dec 2026 01:17:00 GMT",
+        "Summary": "77-year-old family-owned shoe chain closing all stores AOL.com"
       }
     ],
     "Tempur-Pedic": [
@@ -245,48 +147,8 @@
         "event_type": "Opening",
         "Title": "Ashley Marks Grand Opening of Relocated Palmdale Store - Furniture World Magazine",
         "Link": "https://www.furninfo.com/furniture-industry-news/26630",
-        "Published": "Fri, 18 Dec 2026 23:53:18 GMT",
+        "Published": "Sat, 19 Dec 2026 20:12:00 GMT",
         "Summary": "Ashley Marks Grand Opening of Relocated Palmdale Store Furniture World Magazine"
-      }
-    ],
-    "Tracfone Wireless": [
-      {
-        "company_name": "Tracfone Wireless",
-        "event_type": "Opening",
-        "Title": "OXIO completes acquisition of Movistar Mexico - LatamList",
-        "Link": "https://latamlist.com/oxio-completes-acquisition-of-movistar-mexico/",
-        "Published": "Fri, 18 Dec 2026 17:28:23 GMT",
-        "Summary": "OXIO completes acquisition of Movistar Mexico LatamList"
-      }
-    ],
-    "Tumbles": [
-      {
-        "company_name": "Tumbles",
-        "event_type": "Closing",
-        "Title": "CAS chaos: Sensex briefly tumbles 780 points from closing levels, Nifty slips up to 25,500. What lies ahea - The Economic Times",
-        "Link": "https://m.economictimes.com/markets/stocks/news/cas-chaos-sensex-briefly-tumbles-780-points-from-closing-levels-nifty-slips-up-to-25500-what-lies-ahead/articleshow/136848430.cms",
-        "Published": "Fri, 18 Dec 2026 10:34:50 GMT",
-        "Summary": "CAS chaos: Sensex briefly tumbles 780 points from closing levels, Nifty slips up to 25,500. What lies ahea The Economic Times"
-      }
-    ],
-    "Westin Hotels & Resorts": [
-      {
-        "company_name": "Westin Hotels & Resorts",
-        "event_type": "Closing",
-        "Title": "White Lodging & Host Hotels & Resorts Announce Joint Venture Investments in Two Charlotte Hotels - Hospitality Net",
-        "Link": "https://www.hospitalitynet.org/news/4136151/white-lodging-host-hotels-resorts-announce-joint-venture-investments-in-two-charlotte-hotels",
-        "Published": "Fri, 18 Dec 2026 09:15:50 GMT",
-        "Summary": "White Lodging & Host Hotels & Resorts Announce Joint Venture Investments in Two Charlotte Hotels Hospitality Net"
-      }
-    ],
-    "Wilder": [
-      {
-        "company_name": "Wilder",
-        "event_type": "Closing",
-        "Title": "Parents fear 'elementary school desert' in rural area with potential school closure - KING5.com",
-        "Link": "https://www.king5.com/article/news/education/parents-fear-elementary-school-desert-in-rural-area-potential-school-closure/281-3e1600c2-c2e2-4720-8c1f-1874483fb212",
-        "Published": "Fri, 18 Dec 2026 07:16:00 GMT",
-        "Summary": "Parents fear 'elementary school desert' in rural area with potential school closure KING5.com"
       }
     ]
   }
