@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "data": {
     "DoDo": [
       {
@@ -11,44 +11,14 @@
         "Summary": "Dodos Rising - GTA 6 Guide IGN"
       }
     ],
-    "Eyeglass World": [
+    "HCA Healthcare": [
       {
-        "company_name": "Eyeglass World",
-        "event_type": "Opening",
-        "Title": "Weekly Recap: EYE adjusted operating income rises and reiterates 2026 guidance - TradingView",
-        "Link": "https://www.tradingview.com/news/tradingview:cd4f76dcab4ee:0-weekly-recap-eye-adjusted-operating-income-rises-and-reiterates-2026-guidance/",
-        "Published": "Mon, 21 Dec 2026 11:00:00 GMT",
-        "Summary": "Weekly Recap: EYE adjusted operating income rises and reiterates 2026 guidance TradingView"
-      }
-    ],
-    "HOKA ONE ONE": [
-      {
-        "company_name": "HOKA ONE ONE",
-        "event_type": "Opening",
-        "Title": "Run With Us Closes 2026 With ASICS Shoe Launch Night on Lake Avenue \n\nRun With Us, the running store on North Lake Avenue in Pasadena, will close out its 2026 event calendar Monday, Dec. 21, with a launch night for the ASICS GEL-Nimbus 29 running shoe. \n---> https://www.pasadenanow.com/weekendr/run-with-us-closes-2026-with-asics-shoe-launch-night-on-lake-avenue/ - Facebook",
-        "Link": "https://www.facebook.com/pasadena.now/photos/run-with-us-closes-2026-with-asics-shoe-launch-night-on-lake-avenue-run-with-us-/1837587064403383/",
-        "Published": "Mon, 21 Dec 2026 17:18:54 GMT",
-        "Summary": "Run With Us Closes 2026 With ASICS Shoe Launch Night on Lake Avenue Run With Us, the running store on North Lake Avenue in Pasadena, will close out its 2026 event calendar Monday, Dec. 21, with a launch night for the ASICS GEL-Nimbus 29 running shoe. ---> https://www.pasadenanow.com/weekendr/run-with-us-closes-2026-with-asics-shoe-launch-night-on-lake-avenue/ Facebook"
-      }
-    ],
-    "Joss & Main": [
-      {
-        "company_name": "Joss & Main",
-        "event_type": "Opening",
-        "Title": "Wayfair to open large store in Framingham, its first big-box in home state - The Boston Globe",
-        "Link": "https://www.bostonglobe.com/2026/12/21/business/wayfair-retail-framingham-big-box-store-massachusetts/",
-        "Published": "Mon, 21 Dec 2026 07:10:00 GMT",
-        "Summary": "Wayfair to open large store in Framingham, its first big-box in home state The Boston Globe"
-      }
-    ],
-    "Jersey Mike's": [
-      {
-        "company_name": "Jersey Mike's",
-        "event_type": "Opening",
-        "Title": "WATCH: Jersey Mike's Subs now open for business in Geneseo - Livingston County News",
-        "Link": "https://www.thelcn.com/news/watch-jersey-mikes-subs-now-open-for-business-in-geneseo/article_0db650b1-0e15-4844-982b-e54a90c3343b.html",
-        "Published": "Tue, 22 Dec 2026 09:00:00 GMT",
-        "Summary": "WATCH: Jersey Mike's Subs now open for business in Geneseo Livingston County News"
+        "company_name": "HCA Healthcare",
+        "event_type": "Closing",
+        "Title": "Deals tracker: CentraCare to acquire Mille Lacs Health System - Modern Healthcare",
+        "Link": "https://www.modernhealthcare.com/mergers-acquisitions/mh-healthcare-deals-live-updates/",
+        "Published": "Tue, 22 Dec 2026 08:00:00 GMT",
+        "Summary": "Deals tracker: CentraCare to acquire Mille Lacs Health System Modern Healthcare"
       }
     ],
     "Jersey Mike's Subs": [
@@ -67,188 +37,44 @@
         "Link": "https://www.thelcn.com/news/watch-jersey-mikes-subs-now-open-for-business-in-geneseo/article_0db650b1-0e15-4844-982b-e54a90c3343b.html",
         "Published": "Tue, 22 Dec 2026 09:00:00 GMT",
         "Summary": "WATCH: Jersey Mike's Subs now open for business in Geneseo Livingston County News"
-      },
-      {
-        "company_name": "Jersey Mike's Subs",
-        "event_type": "Opening",
-        "Title": "Jersey Mike's Subs Opens in Geneseo - Livingston County News",
-        "Link": "https://www.thelcn.com/multimedia/jersey-mikes-subs-opens-in-geneseo/video_e3230273-43d0-427b-b7cf-09a6dc0bdb09.html",
-        "Published": "Mon, 21 Dec 2026 21:09:00 GMT",
-        "Summary": "Jersey Mike's Subs Opens in Geneseo Livingston County News"
       }
     ],
-    "Krispy Kreme Doughnuts": [
+    "Jersey Mike's": [
       {
-        "company_name": "Krispy Kreme Doughnuts",
+        "company_name": "Jersey Mike's",
         "event_type": "Opening",
-        "Title": "Krispy Kreme to open 50 new shops as investment firm acquires Canadian operations - Yahoo! Finance Canada",
-        "Link": "https://ca.finance.yahoo.com/news/krispy-kreme-open-50-shops-194602383.html",
-        "Published": "Mon, 21 Dec 2026 19:46:02 GMT",
-        "Summary": "Krispy Kreme to open 50 new shops as investment firm acquires Canadian operations Yahoo! Finance Canada"
-      },
-      {
-        "company_name": "Krispy Kreme Doughnuts",
-        "event_type": "Opening",
-        "Title": "Krispy Kreme planning to have lots more doughnut shops in Canada within 5 years - Guelph Mercury",
-        "Link": "https://www.guelphmercury.com/business/krispy-kreme-canada-planning-expansion/article_9484e160-adf7-5118-914f-c8a7428d1acc.html",
-        "Published": "Mon, 21 Dec 2026 18:42:00 GMT",
-        "Summary": "Krispy Kreme planning to have lots more doughnut shops in Canada within 5 years Guelph Mercury"
-      },
-      {
-        "company_name": "Krispy Kreme Doughnuts",
-        "event_type": "Opening",
-        "Title": "Krispy Kreme planning to have lots more doughnut shops in Canada within 5 years - Toronto.com",
-        "Link": "https://www.toronto.com/business/krispy-kreme-canada-planning-expansion/article_06fa2656-fe2f-5751-b1f7-0ac3cf9a08c8.html",
-        "Published": "Mon, 21 Dec 2026 18:42:00 GMT",
-        "Summary": "Krispy Kreme planning to have lots more doughnut shops in Canada within 5 years Toronto.com"
-      },
-      {
-        "company_name": "Krispy Kreme Doughnuts",
-        "event_type": "Opening",
-        "Title": "Investment firm to acquire Krispy Kreme's Canadian operations, triple store locations - BNN Bloomberg",
-        "Link": "https://www.bnnbloomberg.ca/business/company-news/2026/12/21/investment-firm-to-acquire-krispy-kremes-canadian-operations-triple-store-locations/",
-        "Published": "Mon, 21 Dec 2026 15:27:42 GMT",
-        "Summary": "Investment firm to acquire Krispy Kreme's Canadian operations, triple store locations BNN Bloomberg"
+        "Title": "WATCH: Jersey Mike's Subs now open for business in Geneseo - Livingston County News",
+        "Link": "https://www.thelcn.com/news/watch-jersey-mikes-subs-now-open-for-business-in-geneseo/article_0db650b1-0e15-4844-982b-e54a90c3343b.html",
+        "Published": "Tue, 22 Dec 2026 09:00:00 GMT",
+        "Summary": "WATCH: Jersey Mike's Subs now open for business in Geneseo Livingston County News"
       }
     ],
-    "Gap": [
+    "SNIPES": [
       {
-        "company_name": "Gap",
+        "company_name": "SNIPES",
         "event_type": "Opening",
-        "Title": "New Bay Trail at Point Molate set to open this spring - Grandview Independent",
-        "Link": "https://www.grandviewindependent.com/new-bay-trail-at-point-molate-set-to-open-this-spring/",
-        "Published": "Mon, 21 Dec 2026 18:21:07 GMT",
-        "Summary": "New Bay Trail at Point Molate set to open this spring Grandview Independent"
+        "Title": "“It’s time to take over the world”: Fergie Baby reflects on honoring Harlem with his debut album and his aspirations beyond rap - NewsBreak: Local News & Alerts",
+        "Link": "https://www.newsbreak.com/revolt-321437244/5087672357356-it-s-time-to-take-over-the-world-fergie-baby-reflects-on-honoring-harlem-with-his-debut-album-and-his-aspirations-beyond-rap",
+        "Published": "Wed, 23 Dec 2026 17:40:52 GMT",
+        "Summary": "“It’s time to take over the world”: Fergie Baby reflects on honoring Harlem with his debut album and his aspirations beyond rap NewsBreak: Local News & Alerts"
       },
       {
-        "company_name": "Gap",
+        "company_name": "SNIPES",
         "event_type": "Closing",
-        "Title": "Closing the Pain Gap: Compassionate Palliative Care for Every Generation - eHospice",
-        "Link": "https://ehospice.com/africa_posts/closing-the-pain-gap-compassionate-palliative-care-for-every-generation/",
-        "Published": "Wed, 23 Dec 2026 01:45:45 GMT",
-        "Summary": "Closing the Pain Gap: Compassionate Palliative Care for Every Generation eHospice"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Closing the AI Literacy Gap: How AI Education Helps Small Businesses Grow - Intuit",
-        "Link": "https://www.intuit.com/blog/innovative-thinking/ai-literacy-small-business-growth/",
-        "Published": "Wed, 23 Dec 2026 01:19:55 GMT",
-        "Summary": "Closing the AI Literacy Gap: How AI Education Helps Small Businesses Grow Intuit"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Textile Microfiber Reference Materials: Closing the Measurement Gap in Microplastics Analysis - AZoM",
-        "Link": "https://www.azom.com/article.aspx?ArticleID=25756",
-        "Published": "Tue, 22 Dec 2026 14:18:57 GMT",
-        "Summary": "Textile Microfiber Reference Materials: Closing the Measurement Gap in Microplastics Analysis AZoM"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Funding for research into key areas of women’s health is ‘vital step towards closing gender gap’ - Med-Tech Insights",
-        "Link": "https://med-techinsights.com/funding-for-research-into-key-areas-of-womens-health-is-vital-step-towards-closing-gender-gap/",
-        "Published": "Tue, 22 Dec 2026 13:44:57 GMT",
-        "Summary": "Funding for research into key areas of women’s health is ‘vital step towards closing gender gap’ Med-Tech Insights"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "The Machine-Speed Mismatch: Closing the Gap Between AI Attackers and Defenders - Cybersecurity Insiders",
-        "Link": "https://www.cybersecurity-insiders.com/the-machine-speed-mismatch-closing-the-gap-between-ai-attackers-and-defenders/",
-        "Published": "Tue, 22 Dec 2026 08:10:38 GMT",
-        "Summary": "The Machine-Speed Mismatch: Closing the Gap Between AI Attackers and Defenders Cybersecurity Insiders"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "‘We are slowly eking closer’ – Mercedes are closing the gap to the front, says Hamilton - Formula 1",
-        "Link": "https://www.formula1.com/it-IT/video/we-are-slowly-eking-closer-mercedes-are-closing-the-gap-to-the-front-says-hamilton.1799496384917730085",
-        "Published": "Mon, 21 Dec 2026 20:46:49 GMT",
-        "Summary": "‘We are slowly eking closer’ – Mercedes are closing the gap to the front, says Hamilton Formula 1"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Gap HQ layoffs, store closures to affect at least 215 jobs, filings show - Investing.com",
-        "Link": "https://www.investing.com/news/stock-market-news/gap-layoffs-store-closures-to-affect-at-least-215-jobs-filings-show-5098710",
-        "Published": "Mon, 21 Dec 2026 19:53:55 GMT",
-        "Summary": "Gap HQ layoffs, store closures to affect at least 215 jobs, filings show Investing.com"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Closing the gap between AI and IT security with deep packet inspection - SDxCentral",
-        "Link": "https://www.sdxcentral.com/resources/closing-the-gap-between-ai-and-it-security-with-deep-packet-inspection/",
-        "Published": "Mon, 21 Dec 2026 15:39:26 GMT",
-        "Summary": "Closing the gap between AI and IT security with deep packet inspection SDxCentral"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Closing the Discharge Gap: How Care Navigation Speeds Long-Term Care Placement - MedCity News",
-        "Link": "https://medcitynews.com/2026/12/closing-the-discharge-gap-how-care-navigation-speeds-long-term-care-placement/",
-        "Published": "Mon, 21 Dec 2026 15:00:44 GMT",
-        "Summary": "Closing the Discharge Gap: How Care Navigation Speeds Long-Term Care Placement MedCity News"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Closing the gap together: a recap of our Women’s Discovery Day - OC Transpo",
-        "Link": "https://www.octranspo.com/en/news/article/closing-the-gap-together-a-recap-of-our-womens-discovery-day/",
-        "Published": "Mon, 21 Dec 2026 14:11:57 GMT",
-        "Summary": "Closing the gap together: a recap of our Women’s Discovery Day OC Transpo"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Mind the Gap: Kinaxis Bets on Closing the Signal-to-Action Lag - ARC Advisory",
-        "Link": "https://www.arcweb.com/blog/mind-gap-kinaxis-bets-closing-signal-action-lag",
-        "Published": "Mon, 21 Dec 2026 12:00:00 GMT",
-        "Summary": "Mind the Gap: Kinaxis Bets on Closing the Signal-to-Action Lag ARC Advisory"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Christmas Appeal: the charity closing the female healthcare gap - The Times",
-        "Link": "https://www.thetimes.com/uk/healthcare/article/christmas-appeal-the-charity-closing-the-female-healthcare-gap-6n0c6mqzv",
-        "Published": "Mon, 21 Dec 2026 08:27:32 GMT",
-        "Summary": "Christmas Appeal: the charity closing the female healthcare gap The Times"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Closing the gap between technology investment and business value - Bizcommunity",
-        "Link": "https://www.bizcommunity.com/article/closing-the-gap-between-technology-investment-and-business-value-182816a",
-        "Published": "Mon, 21 Dec 2026 08:25:00 GMT",
-        "Summary": "Closing the gap between technology investment and business value Bizcommunity"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Continuous Promotion: Closing the Gap Between GitOps and Continuous Delivery - devmio",
-        "Link": "https://devm.io/continuous-delivery/gitops-continuous-promotion",
-        "Published": "Mon, 21 Dec 2026 04:33:34 GMT",
-        "Summary": "Continuous Promotion: Closing the Gap Between GitOps and Continuous Delivery devmio"
+        "Title": "Mac’s Speed Shop in downtown Greenville announces closure with sign on door - FOX Carolina News",
+        "Link": "https://www.foxcarolina.com/2026/12/23/macs-speed-shop-downtown-greenville-announces-closure-with-sign-door/",
+        "Published": "Wed, 23 Dec 2026 19:25:00 GMT",
+        "Summary": "Mac’s Speed Shop in downtown Greenville announces closure with sign on door FOX Carolina News"
       }
     ],
-    "Quest Diagnostics": [
+    "Spectrum": [
       {
-        "company_name": "Quest Diagnostics",
-        "event_type": "Opening",
-        "Title": "AI-Powered Health Advice Before Doctor Visits? ChatGPT Launches New Medical Features, Sparking Netizen Discussions That Clinicians Will Face New Pressure - 36Kr",
-        "Link": "https://eu.36kr.com/en/p/4120183780169601",
-        "Published": "Mon, 21 Dec 2026 00:12:59 GMT",
-        "Summary": "AI-Powered Health Advice Before Doctor Visits? ChatGPT Launches New Medical Features, Sparking Netizen Discussions That Clinicians Will Face New Pressure 36Kr"
-      },
-      {
-        "company_name": "Quest Diagnostics",
+        "company_name": "Spectrum",
         "event_type": "Closing",
-        "Title": "Quest Diagnostics Lab Order System Hack Affects 2.45 Million - BankInfoSecurity",
-        "Link": "https://www.bankinfosecurity.com/quest-diagnostics-lab-order-system-hack-affects-245-million-a-33768",
-        "Published": "Mon, 21 Dec 2026 23:22:27 GMT",
-        "Summary": "Quest Diagnostics Lab Order System Hack Affects 2.45 Million BankInfoSecurity"
+        "Title": "TDS Unit Array Signs $1.5 Billion C-Band Spectrum Sale to Verizon: Proposed Deal Remains Conditional - Minichart",
+        "Link": "https://www.minichart.com.sg/2026/12/23/mc-hkex-811a6ad032f3112cf95ce39c9a152876-tds-unit-array-signs-1-5-billion-c-band-spectrum-sale-to-verizon-proposed-deal-remains-conditional/",
+        "Published": "Wed, 23 Dec 2026 03:42:00 GMT",
+        "Summary": "TDS Unit Array Signs $1.5 Billion C-Band Spectrum Sale to Verizon: Proposed Deal Remains Conditional Minichart"
       }
     ],
     "Stuart Weitzman": [
@@ -271,42 +97,102 @@
         "Summary": "Ashley Relocates Palmdale, CA Store and Celebrates Grand Re-Opening Home Furnishings Business"
       }
     ],
-    "The UPS Store": [
+    "Gap": [
       {
-        "company_name": "The UPS Store",
+        "company_name": "Gap",
         "event_type": "Closing",
-        "Title": "Columbus Christmas 2026: Mail delivery, trash collection and closures - AOL.com",
-        "Link": "https://www.aol.com/articles/columbus-christmas-2026-mail-delivery-130000000.html",
-        "Published": "Mon, 21 Dec 2026 17:31:11 GMT",
-        "Summary": "Columbus Christmas 2026: Mail delivery, trash collection and closures AOL.com"
-      }
-    ],
-    "Vans": [
-      {
-        "company_name": "Vans",
-        "event_type": "Opening",
-        "Title": "Bristol's Largest EV Charging Hub Opens Spring 2027 - Fuel Cells Works",
-        "Link": "https://fuelcellsworks.com/2026/12/21/battery/greater-bristol-s-largest-public-ev-charging-hub-breaks-ground-with-20-ultra-rapid-bays",
-        "Published": "Mon, 21 Dec 2026 15:44:00 GMT",
-        "Summary": "Bristol's Largest EV Charging Hub Opens Spring 2027 Fuel Cells Works"
-      }
-    ],
-    "Trimble": [
-      {
-        "company_name": "Trimble",
-        "event_type": "Closing",
-        "Title": "Trimble sells transport arm to focus on construction - Spatial Source",
-        "Link": "https://www.spatialsource.com.au/trimble-sells-transport-arm-to-focus-on-construction/",
-        "Published": "Tue, 22 Dec 2026 02:16:26 GMT",
-        "Summary": "Trimble sells transport arm to focus on construction Spatial Source"
+        "Title": "Closing the gap in cyber risk and compliance - ARNnet",
+        "Link": "https://www.arnnet.com.au/article/4264732/closing-the-gap-in-cyber-risk-and-compliance.html",
+        "Published": "Wed, 23 Dec 2026 22:32:48 GMT",
+        "Summary": "Closing the gap in cyber risk and compliance ARNnet"
       },
       {
-        "company_name": "Trimble",
+        "company_name": "Gap",
         "event_type": "Closing",
-        "Title": "Weekly Recap: Trimble agrees to sell logistics businesses and three other units - TradingView",
-        "Link": "https://www.tradingview.com/news/tradingview:cd4051b454ef7:0-weekly-recap-trimble-agrees-to-sell-logistics-businesses-and-three-other-units/",
-        "Published": "Mon, 21 Dec 2026 11:00:00 GMT",
-        "Summary": "Weekly Recap: Trimble agrees to sell logistics businesses and three other units TradingView"
+        "Title": "Closing Construction’s Information Gap - Geo Week News",
+        "Link": "https://www.geoweeknews.com/articles/closing-constructions-information-gap/",
+        "Published": "Wed, 23 Dec 2026 20:40:08 GMT",
+        "Summary": "Closing Construction’s Information Gap Geo Week News"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Closing the gap: Strategies for improving suburban transit access - Streets.mn",
+        "Link": "https://streets.mn/2026/12/23/closing-the-gap-strategies-for-improving-suburban-transit-access/",
+        "Published": "Wed, 23 Dec 2026 18:16:25 GMT",
+        "Summary": "Closing the gap: Strategies for improving suburban transit access Streets.mn"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Russia’s Shadow Fleet: Closing Canada’s Financial Intelligence Gap – NAOC - NATO Association",
+        "Link": "https://natoassociation.ca/russias-shadow-fleet-closing-canadas-financial-intelligence-gap/",
+        "Published": "Wed, 23 Dec 2026 17:00:00 GMT",
+        "Summary": "Russia’s Shadow Fleet: Closing Canada’s Financial Intelligence Gap – NAOC NATO Association"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Is upskilling existing tech staff key to closing Ireland’s skills gap? - Silicon Republic",
+        "Link": "https://www.siliconrepublic.com/careers/upskilling-existing-tech-staff-key-closing-irelands-skills-gap-ict",
+        "Published": "Wed, 23 Dec 2026 13:52:04 GMT",
+        "Summary": "Is upskilling existing tech staff key to closing Ireland’s skills gap? Silicon Republic"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "North-South house price gap closing - BuyAssociation Group",
+        "Link": "https://www.buyassociationgroup.com/en-gb/news/north-south-house-price-gap-closing/",
+        "Published": "Wed, 23 Dec 2026 09:52:35 GMT",
+        "Summary": "North-South house price gap closing BuyAssociation Group"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Closing medicine’s diversity gap must include Jamaica - Jamaica Observer",
+        "Link": "https://www.jamaicaobserver.com/2026/12/23/closing-medicines-diversity-gap-must-include-jamaica/",
+        "Published": "Wed, 23 Dec 2026 06:32:13 GMT",
+        "Summary": "Closing medicine’s diversity gap must include Jamaica Jamaica Observer"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Darko Rajakovic sees FIBA-NBA gap closing: “There are no secrets” - Eurohoops",
+        "Link": "https://www.eurohoops.net/en/nba-news/2054207/darko-rajakovic-talks-international-coaches-europe-fiba-nba/",
+        "Published": "Wed, 23 Dec 2026 06:12:00 GMT",
+        "Summary": "Darko Rajakovic sees FIBA-NBA gap closing: “There are no secrets” Eurohoops"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Closing the Pain Gap: Compassionate Palliative Care for Every Generation - eHospice",
+        "Link": "https://ehospice.com/africa_posts/closing-the-pain-gap-compassionate-palliative-care-for-every-generation/",
+        "Published": "Wed, 23 Dec 2026 01:45:13 GMT",
+        "Summary": "Closing the Pain Gap: Compassionate Palliative Care for Every Generation eHospice"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Closing the AI Literacy Gap: How AI Education Helps Small Businesses Grow - Intuit",
+        "Link": "https://www.intuit.com/blog/innovative-thinking/ai-literacy-small-business-growth/",
+        "Published": "Wed, 23 Dec 2026 01:19:55 GMT",
+        "Summary": "Closing the AI Literacy Gap: How AI Education Helps Small Businesses Grow Intuit"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Funding for research into key areas of women’s health is ‘vital step towards closing gender gap’ - Med-Tech Insights",
+        "Link": "https://med-techinsights.com/funding-for-research-into-key-areas-of-womens-health-is-vital-step-towards-closing-gender-gap/",
+        "Published": "Tue, 22 Dec 2026 13:44:57 GMT",
+        "Summary": "Funding for research into key areas of women’s health is ‘vital step towards closing gender gap’ Med-Tech Insights"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "The Machine-Speed Mismatch: Closing the Gap Between AI Attackers and Defenders - Cybersecurity Insiders",
+        "Link": "https://www.cybersecurity-insiders.com/the-machine-speed-mismatch-closing-the-gap-between-ai-attackers-and-defenders/",
+        "Published": "Tue, 22 Dec 2026 08:10:38 GMT",
+        "Summary": "The Machine-Speed Mismatch: Closing the Gap Between AI Attackers and Defenders Cybersecurity Insiders"
       }
     ],
     "Wayfair": [
@@ -317,22 +203,16 @@
         "Link": "https://www.nbcboston.com/video/on-air/as-seen-on/wayfair-to-open-first-big-box-store-in-massachusetts-in-2028/4067221/",
         "Published": "Tue, 22 Dec 2026 15:15:40 GMT",
         "Summary": "Wayfair to open first big-box store in Massachusetts in 2028 NBC Boston"
-      },
+      }
+    ],
+    "Wilder": [
       {
-        "company_name": "Wayfair",
-        "event_type": "Opening",
-        "Title": "Wayfair announces new store location in Framingham - NewsBreak: Local News & Alerts",
-        "Link": "https://www.newsbreak.com/news/5083903866916-wayfair-announces-new-store-location-in-framingham",
-        "Published": "Mon, 21 Dec 2026 23:14:41 GMT",
-        "Summary": "Wayfair announces new store location in Framingham NewsBreak: Local News & Alerts"
-      },
-      {
-        "company_name": "Wayfair",
-        "event_type": "Opening",
-        "Title": "Wayfair to Open Boston-Area Brick-and-Mortar Store in 2028 - NewsBreak: Local News & Alerts",
-        "Link": "https://www.newsbreak.com/news/5083708209512-wayfair-to-open-boston-area-brick-and-mortar-store-in-2028",
-        "Published": "Mon, 21 Dec 2026 17:40:28 GMT",
-        "Summary": "Wayfair to Open Boston-Area Brick-and-Mortar Store in 2028 NewsBreak: Local News & Alerts"
+        "company_name": "Wilder",
+        "event_type": "Closing",
+        "Title": "Country singer and Pittsburgh native Jack Wilder stops by PTL - CBS News",
+        "Link": "https://www.cbsnews.com/pittsburgh/video/country-singer-and-pittsburgh-native-jack-wilder-stops-by-ptl/",
+        "Published": "Tue, 22 Dec 2026 20:46:00 GMT",
+        "Summary": "Country singer and Pittsburgh native Jack Wilder stops by PTL CBS News"
       }
     ],
     "Wren Kitchens": [
