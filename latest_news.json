@@ -1,25 +1,17 @@
 {
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-27",
   "data": {
     "Gap": [
       {
         "company_name": "Gap",
         "event_type": "Closing",
-        "Title": "From AI-Ready Laboratories to Manufacturing: Closing the Technology Transfer Gap in Biopharma - ARC Advisory",
-        "Link": "https://www.arcweb.com/blog/ai-ready-laboratories-manufacturing-closing-technology-transfer-gap-biopharma",
-        "Published": "Thu, 24 Dec 2026 12:00:00 GMT",
-        "Summary": "From AI-Ready Laboratories to Manufacturing: Closing the Technology Transfer Gap in Biopharma ARC Advisory"
+        "Title": "Closing The Death Gap In America Pt.2: How Dirty Laundry Saves Lives - The Black Chronicle",
+        "Link": "https://blackchronicle.com/news/closing-the-death-gap-in-america-pt-2-how-dirty-laundry-saves-lives/",
+        "Published": "Sat, 26 Dec 2026 20:03:42 GMT",
+        "Summary": "Closing The Death Gap In America Pt.2: How Dirty Laundry Saves Lives The Black Chronicle"
       }
     ],
     "Jersey Mike's": [
-      {
-        "company_name": "Jersey Mike's",
-        "event_type": "Closing",
-        "Title": "What's open and closed on Christmas Eve 2026? Today's hours for stores, restaurants, banks and more. - CBS News",
-        "Link": "https://www.cbsnews.com/news/whats-open-closed-christmas-eve-2026/",
-        "Published": "Thu, 24 Dec 2026 10:00:00 GMT",
-        "Summary": "What's open and closed on Christmas Eve 2026? Today's hours for stores, restaurants, banks and more. CBS News"
-      },
       {
         "company_name": "Jersey Mike's",
         "event_type": "Closing",
@@ -29,70 +21,52 @@
         "Summary": "What's open and closed on Christmas Day 2026? Today's hours for restaurants, post offices, banks and more. CBS News"
       }
     ],
-    "Guardian Pharmacy": [
+    "Levi Strauss & Co.": [
       {
-        "company_name": "Guardian Pharmacy",
+        "company_name": "Levi Strauss & Co.",
         "event_type": "Closing",
-        "Title": "What's open and what's closed in Niverville over the festive holidays - NivervilleOnline",
-        "Link": "https://nivervilleonline.com/articles/whats-open-and-whats-closed-in-niverville-over-the-festive-holidays-",
-        "Published": "Thu, 24 Dec 2026 17:15:57 GMT",
-        "Summary": "What's open and what's closed in Niverville over the festive holidays NivervilleOnline"
+        "Title": "Levi's closure adds to growing manufacturing jobs crisis in South Africa - IOL",
+        "Link": "https://iol.co.za/business/jobs/2026-12-05-levis-closure-adds-to-growing-manufacturing-jobs-crisis-in-south-africa/",
+        "Published": "Sun, 27 Dec 2026 00:45:48 GMT",
+        "Summary": "Levi's closure adds to growing manufacturing jobs crisis in South Africa IOL"
       }
     ],
-    "Stuart Weitzman": [
+    "Quest Diagnostics": [
       {
-        "company_name": "Stuart Weitzman",
-        "event_type": "Closing",
-        "Title": "Madison Beer Matches Her Babydoll Dress With Stuart Weitzman Lace Heels - NewsBreak: Local News & Alerts",
-        "Link": "https://www.newsbreak.com/reality-tea-1552139/5090871578880-madison-beer-matches-her-babydoll-dress-with-stuart-weitzman-lace-heels",
-        "Published": "Fri, 25 Dec 2026 14:57:55 GMT",
-        "Summary": "Madison Beer Matches Her Babydoll Dress With Stuart Weitzman Lace Heels NewsBreak: Local News & Alerts"
-      }
-    ],
-    "UGG": [
-      {
-        "company_name": "UGG",
-        "event_type": "Closing",
-        "Title": "Tems’ “What You Need” Named Best R&B Song of 2026 - Hip Hop Vibe",
-        "Link": "https://hip-hopvibe.com/news/tems-what-you-need-named-best-rb-song-of-2026-by-billboard/",
-        "Published": "Thu, 24 Dec 2026 18:07:03 GMT",
-        "Summary": "Tems’ “What You Need” Named Best R&B Song of 2026 Hip Hop Vibe"
-      },
-      {
-        "company_name": "UGG",
-        "event_type": "Closing",
-        "Title": "Disney Springs Could Welcome Two-Story Lululemon After Under Armour’s Reported 2027 Exit - disneydining.com",
-        "Link": "https://www.disneydining.com/disney-springs-could-welcome-two-story-lululemon-after-under-armours-reported-2027-exit-sb1/",
-        "Published": "Fri, 25 Dec 2026 00:45:44 GMT",
-        "Summary": "Disney Springs Could Welcome Two-Story Lululemon After Under Armour’s Reported 2027 Exit disneydining.com"
-      }
-    ],
-    "Wilder": [
-      {
-        "company_name": "Wilder",
-        "event_type": "Closing",
-        "Title": "Billy Wilder's Classic Closing Lines - IMDb",
-        "Link": "https://www.imdb.com/hi/list/ls028035723/mediaviewer/rm2362619905/",
-        "Published": "Thu, 24 Dec 2026 16:01:59 GMT",
-        "Summary": "Billy Wilder's Classic Closing Lines IMDb"
+        "company_name": "Quest Diagnostics",
+        "event_type": "Opening",
+        "Title": "Quest Diagnostics Breach Affects 2.45 Million, Here Is What to Do - Technobezz",
+        "Link": "https://www.technobezz.com/news/quest-diagnostics-breach-exposes-million-peoples-data",
+        "Published": "Sat, 26 Dec 2026 12:41:04 GMT",
+        "Summary": "Quest Diagnostics Breach Affects 2.45 Million, Here Is What to Do Technobezz"
       }
     ],
     "Wayfair": [
       {
         "company_name": "Wayfair",
         "event_type": "Opening",
-        "Title": "Five things you need to know and holiday hot takes - The Business Journals",
-        "Link": "https://www.bizjournals.com/boston/news/2026/12/24/five-things-you-need-to-know-in-boston-business.html",
-        "Published": "Thu, 24 Dec 2026 11:00:00 GMT",
-        "Summary": "Five things you need to know and holiday hot takes The Business Journals"
+        "Title": "Wayfair Plans 88000 Square Foot Big Box Store at Shoppers World in Framingham Opening in 2028 - NewsBreak: Local News & Alerts",
+        "Link": "https://www.newsbreak.com/news/5092031510181-wayfair-plans-88000-square-foot-big-box-store-at-shoppers-world-in-framingham-opening-in-2028",
+        "Published": "Sat, 26 Dec 2026 10:59:22 GMT",
+        "Summary": "Wayfair Plans 88000 Square Foot Big Box Store at Shoppers World in Framingham Opening in 2028 NewsBreak: Local News & Alerts"
+      }
+    ],
+    "Whole Earth Provision Co": [
+      {
+        "company_name": "Whole Earth Provision Co",
+        "event_type": "Opening",
+        "Title": "Whole Earth Provision Co. - Texas Outdoor Specialty Retailer - yespress.io",
+        "Link": "https://yespress.io/whole-earth-provision",
+        "Published": "Sat, 26 Dec 2026 17:05:04 GMT",
+        "Summary": "Whole Earth Provision Co. - Texas Outdoor Specialty Retailer yespress.io"
       },
       {
-        "company_name": "Wayfair",
+        "company_name": "Whole Earth Provision Co",
         "event_type": "Closing",
-        "Title": "Wayfair Makes MA Debut + Major Shoe Retailer Shutters: Business Week - Patch",
-        "Link": "https://patch.com/massachusetts/across-ma/wayfair-makes-ma-debut-major-shoe-retailer-shutters-business-week",
-        "Published": "Thu, 24 Dec 2026 14:27:22 GMT",
-        "Summary": "Wayfair Makes MA Debut + Major Shoe Retailer Shutters: Business Week Patch"
+        "Title": "The restaurants, stores we lost in 2026 — from downtown Neiman Marcus to Tiffany's at Galleria - The Business Journals",
+        "Link": "https://www.bizjournals.com/dallas/news/2026/12/25/dallas-fort-worth-restaurant-store-closures-2026.html",
+        "Published": "Fri, 25 Dec 2026 13:00:00 GMT",
+        "Summary": "The restaurants, stores we lost in 2026 — from downtown Neiman Marcus to Tiffany's at Galleria The Business Journals"
       }
     ]
   }
