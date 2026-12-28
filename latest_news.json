@@ -1,7 +1,15 @@
 {
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "data": {
     "Gap": [
+      {
+        "company_name": "Gap",
+        "event_type": "Opening",
+        "Title": "“97% Equipment, 3% Driver” – Cleetus McFarland Breaks Down the Biggest Difference Between NASCAR and Drag Racing - EssentiallySports",
+        "Link": "https://www.essentiallysports.com/nascar-news-ninety-seven-percent-equipment-three-percent-driver-cleetus-mcfarland-breaks-down-the-biggest-difference-between-nascar-and-drag-racing/",
+        "Published": "Sun, 27 Dec 2026 19:00:00 GMT",
+        "Summary": "“97% Equipment, 3% Driver” – Cleetus McFarland Breaks Down the Biggest Difference Between NASCAR and Drag Racing EssentiallySports"
+      },
       {
         "company_name": "Gap",
         "event_type": "Closing",
@@ -11,27 +19,25 @@
         "Summary": "Closing The Death Gap In America Pt.2: How Dirty Laundry Saves Lives The Black Chronicle"
       }
     ],
-    "Jersey Mike's": [
-      {
-        "company_name": "Jersey Mike's",
-        "event_type": "Closing",
-        "Title": "What's open and closed on Christmas Day 2026? Today's hours for restaurants, post offices, banks and more. - CBS News",
-        "Link": "https://www.cbsnews.com/news/whats-open-closed-christmas-day-2026/",
-        "Published": "Fri, 25 Dec 2026 10:00:12 GMT",
-        "Summary": "What's open and closed on Christmas Day 2026? Today's hours for restaurants, post offices, banks and more. CBS News"
-      }
-    ],
     "Levi Strauss & Co.": [
       {
         "company_name": "Levi Strauss & Co.",
         "event_type": "Closing",
         "Title": "Levi's closure adds to growing manufacturing jobs crisis in South Africa - IOL",
         "Link": "https://iol.co.za/business/jobs/2026-12-05-levis-closure-adds-to-growing-manufacturing-jobs-crisis-in-south-africa/",
-        "Published": "Sun, 27 Dec 2026 00:45:48 GMT",
+        "Published": "Sat, 26 Dec 2026 08:00:00 GMT",
         "Summary": "Levi's closure adds to growing manufacturing jobs crisis in South Africa IOL"
       }
     ],
     "Quest Diagnostics": [
+      {
+        "company_name": "Quest Diagnostics",
+        "event_type": "Opening",
+        "Title": "EAST LYME SCOOP: Swell bringing acai bowls & smoothies to East Lyme - The Connecticut Scoop",
+        "Link": "https://www.theconnecticutscoop.com/all-new-london-county-posts/east-lyme-scoop-swell-bringing-acai-bowls-smoothies-to-east-lyme",
+        "Published": "Sun, 27 Dec 2026 23:53:58 GMT",
+        "Summary": "EAST LYME SCOOP: Swell bringing acai bowls & smoothies to East Lyme The Connecticut Scoop"
+      },
       {
         "company_name": "Quest Diagnostics",
         "event_type": "Opening",
@@ -41,13 +47,41 @@
         "Summary": "Quest Diagnostics Breach Affects 2.45 Million, Here Is What to Do Technobezz"
       }
     ],
+    "Spectrum": [
+      {
+        "company_name": "Spectrum",
+        "event_type": "Closing",
+        "Title": "We Rock the Spectrum – North Dakota announces permanent closure - WDAY Radio",
+        "Link": "https://www.wdayradionow.com/news/local-news/we-rock-the-spectrum-north-dakota-announces-permanent-closure/",
+        "Published": "Mon, 28 Dec 2026 02:25:48 GMT",
+        "Summary": "We Rock the Spectrum – North Dakota announces permanent closure WDAY Radio"
+      },
+      {
+        "company_name": "Spectrum",
+        "event_type": "Closing",
+        "Title": "Fargo’s “We Rock the Spectrum” permanently closing - Valley News Live",
+        "Link": "https://www.valleynewslive.com/2026/12/28/fargos-we-rock-spectrum-permanently-closing/",
+        "Published": "Mon, 28 Dec 2026 00:06:00 GMT",
+        "Summary": "Fargo’s “We Rock the Spectrum” permanently closing Valley News Live"
+      }
+    ],
+    "UGG": [
+      {
+        "company_name": "UGG",
+        "event_type": "Closing",
+        "Title": "Shooting at NJ American Dream Mall leads to evacuation; police say nobody in custody - ABC7 Los Angeles",
+        "Link": "https://abc7.com/story/american-dream-mall-shooting-gunfire-jd-sports-east-rutherford-new-jersey-leads-evacuation-police-say-shooter-not-custody/20199318/",
+        "Published": "Sun, 27 Dec 2026 11:36:37 GMT",
+        "Summary": "Shooting at NJ American Dream Mall leads to evacuation; police say nobody in custody ABC7 Los Angeles"
+      }
+    ],
     "Wayfair": [
       {
         "company_name": "Wayfair",
         "event_type": "Opening",
         "Title": "Wayfair Plans 88000 Square Foot Big Box Store at Shoppers World in Framingham Opening in 2028 - NewsBreak: Local News & Alerts",
         "Link": "https://www.newsbreak.com/news/5092031510181-wayfair-plans-88000-square-foot-big-box-store-at-shoppers-world-in-framingham-opening-in-2028",
-        "Published": "Sat, 26 Dec 2026 10:59:22 GMT",
+        "Published": "Sat, 26 Dec 2026 15:35:39 GMT",
         "Summary": "Wayfair Plans 88000 Square Foot Big Box Store at Shoppers World in Framingham Opening in 2028 NewsBreak: Local News & Alerts"
       }
     ],
@@ -59,14 +93,6 @@
         "Link": "https://yespress.io/whole-earth-provision",
         "Published": "Sat, 26 Dec 2026 17:05:04 GMT",
         "Summary": "Whole Earth Provision Co. - Texas Outdoor Specialty Retailer yespress.io"
-      },
-      {
-        "company_name": "Whole Earth Provision Co",
-        "event_type": "Closing",
-        "Title": "The restaurants, stores we lost in 2026 — from downtown Neiman Marcus to Tiffany's at Galleria - The Business Journals",
-        "Link": "https://www.bizjournals.com/dallas/news/2026/12/25/dallas-fort-worth-restaurant-store-closures-2026.html",
-        "Published": "Fri, 25 Dec 2026 13:00:00 GMT",
-        "Summary": "The restaurants, stores we lost in 2026 — from downtown Neiman Marcus to Tiffany's at Galleria The Business Journals"
       }
     ]
   }
