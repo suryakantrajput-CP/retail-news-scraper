@@ -1,6 +1,24 @@
 {
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "data": {
+    "Gap": [
+      {
+        "company_name": "Gap",
+        "event_type": "Opening",
+        "Title": "Solar Yearbook 2026: UK solar breaks records as balcony PV opens new market - pv magazine Global",
+        "Link": "https://www.pv-magazine.com/2026/12/29/solar-yearbook-2026-uk-solar-breaks-records-as-balcony-pv-opens-new-market/",
+        "Published": "Tue, 29 Dec 2026 10:07:18 GMT",
+        "Summary": "Solar Yearbook 2026: UK solar breaks records as balcony PV opens new market pv magazine Global"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Major apparel retailer plans more store closures, cuts 215 jobs - TheStreet",
+        "Link": "https://www.thestreet.com/retail/gap-store-closures-2027-layoffs",
+        "Published": "Mon, 28 Dec 2026 21:17:00 GMT",
+        "Summary": "Major apparel retailer plans more store closures, cuts 215 jobs TheStreet"
+      }
+    ],
     "Disney Store": [
       {
         "company_name": "Disney Store",
@@ -13,38 +31,28 @@
       {
         "company_name": "Disney Store",
         "event_type": "Closing",
+        "Title": "Another Disney Springs Store Is Closing PERMANENTLY - Disney Food Blog",
+        "Link": "https://www.disneyfoodblog.com/2026/12/29/another-disney-springs-store-is-closing-permanently/",
+        "Published": "Tue, 29 Dec 2026 15:56:38 GMT",
+        "Summary": "Another Disney Springs Store Is Closing PERMANENTLY Disney Food Blog"
+      },
+      {
+        "company_name": "Disney Store",
+        "event_type": "Closing",
         "Title": "Superdry Reportedly Closing at Disney Springs After More Than 10 Years - LaughingPlace.com",
         "Link": "https://www.laughingplace.com/disney-parks/superdry-closing-disney-springs/",
         "Published": "Mon, 28 Dec 2026 22:42:13 GMT",
         "Summary": "Superdry Reportedly Closing at Disney Springs After More Than 10 Years LaughingPlace.com"
       }
     ],
-    "Gap": [
+    "LensCrafters": [
       {
-        "company_name": "Gap",
+        "company_name": "LensCrafters",
         "event_type": "Opening",
-        "Title": "“97% Equipment, 3% Driver” – Cleetus McFarland Breaks Down the Biggest Difference Between NASCAR and Drag Racing - EssentiallySports",
-        "Link": "https://www.essentiallysports.com/nascar-news-ninety-seven-percent-equipment-three-percent-driver-cleetus-mcfarland-breaks-down-the-biggest-difference-between-nascar-and-drag-racing/",
-        "Published": "Sun, 27 Dec 2026 19:00:00 GMT",
-        "Summary": "“97% Equipment, 3% Driver” – Cleetus McFarland Breaks Down the Biggest Difference Between NASCAR and Drag Racing EssentiallySports"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Major apparel retailer plans more store closures, cuts 215 jobs - TheStreet",
-        "Link": "https://www.thestreet.com/retail/gap-store-closures-2027-layoffs",
-        "Published": "Mon, 28 Dec 2026 21:17:00 GMT",
-        "Summary": "Major apparel retailer plans more store closures, cuts 215 jobs TheStreet"
-      }
-    ],
-    "Panera Bread": [
-      {
-        "company_name": "Panera Bread",
-        "event_type": "Closing",
-        "Title": "Panera Bread will close this Staten Island location before the new year - SILive.com",
-        "Link": "https://www.silive.com/dining/2026/12/panera-bread-will-close-this-staten-island-location-before-the-new-year.html",
-        "Published": "Mon, 28 Dec 2026 18:26:00 GMT",
-        "Summary": "Panera Bread will close this Staten Island location before the new year SILive.com"
+        "Title": "Retailer files $600K renovation plan as North Star Mall's tenant lineup shifts - The Business Journals",
+        "Link": "https://www.bizjournals.com/sanantonio/news/2026/12/29/eyewear-retailer-files-plans-remodel-construction.html",
+        "Published": "Tue, 29 Dec 2026 17:54:00 GMT",
+        "Summary": "Retailer files $600K renovation plan as North Star Mall's tenant lineup shifts The Business Journals"
       }
     ],
     "One Medical": [
@@ -55,14 +63,6 @@
         "Link": "https://www.sourceofthespring.com/silver-spring-business-openings-and-closures-one-medical-moco-crust/",
         "Published": "Mon, 28 Dec 2026 15:00:30 GMT",
         "Summary": "Silver Spring Business Openings and Closures: One Medical, MoCo Crust Source of the Spring"
-      },
-      {
-        "company_name": "One Medical",
-        "event_type": "Closing",
-        "Title": "Silver Spring Business Openings and Closures: One Medical, MoCo Crust - NewsBreak: Local News & Alerts",
-        "Link": "https://www.newsbreak.com/source-of-the-spring-512599/5095193923518-silver-spring-business-openings-and-closures-one-medical-moco-crust",
-        "Published": "Mon, 28 Dec 2026 15:56:40 GMT",
-        "Summary": "Silver Spring Business Openings and Closures: One Medical, MoCo Crust NewsBreak: Local News & Alerts"
       },
       {
         "company_name": "One Medical",
@@ -103,14 +103,32 @@
         "Summary": "Nike LeBron NXXT Gen by JuJu Chrome Camo Restock IQ8494-900: Price, Sizes and Where It Is Live stupidDOPE"
       }
     ],
-    "Steve Madden": [
+    "Site for Sore Eyes": [
       {
-        "company_name": "Steve Madden",
-        "event_type": "Opening",
-        "Title": "Ulta Beauty, Birkenstock and Steve Madden Join TikTok Shop as Creators Drive $1B Holiday Frenzy - Fashion Times UK",
-        "Link": "https://www.fashiontimes.co.uk/tiktok-shop-creators-drive-billion-dollar-sales-1769947",
-        "Published": "Tue, 29 Dec 2026 00:03:46 GMT",
-        "Summary": "Ulta Beauty, Birkenstock and Steve Madden Join TikTok Shop as Creators Drive $1B Holiday Frenzy Fashion Times UK"
+        "company_name": "Site for Sore Eyes",
+        "event_type": "Closing",
+        "Title": "Culpeper County High School grad clicks into social networki... - culpepertimes.com",
+        "Link": "https://www.culpepertimes.com/news/culpeper-county-high-school-grad-clicks-into-social-networking-career-b689f8da",
+        "Published": "Mon, 28 Dec 2026 23:54:46 GMT",
+        "Summary": "Culpeper County High School grad clicks into social networki... culpepertimes.com"
+      }
+    ],
+    "Spectrum": [
+      {
+        "company_name": "Spectrum",
+        "event_type": "Closing",
+        "Title": "We Rock the Spectrum – North Dakota announces permanent closure - The Flag - AM 1100 and FM 92.3 WZFG",
+        "Link": "https://www.am1100theflag.com/news/we-rock-the-spectrum-north-dakota-announces-permanent-closure/",
+        "Published": "Mon, 28 Dec 2026 02:26:25 GMT",
+        "Summary": "We Rock the Spectrum – North Dakota announces permanent closure The Flag - AM 1100 and FM 92.3 WZFG"
+      },
+      {
+        "company_name": "Spectrum",
+        "event_type": "Closing",
+        "Title": "Fargo’s “We Rock the Spectrum” permanently closing - Valley News Live",
+        "Link": "https://www.valleynewslive.com/2026/12/28/fargos-we-rock-spectrum-permanently-closing/",
+        "Published": "Mon, 28 Dec 2026 00:06:00 GMT",
+        "Summary": "Fargo’s “We Rock the Spectrum” permanently closing Valley News Live"
       }
     ],
     "Stride Rite": [
@@ -123,50 +141,54 @@
         "Summary": "How Brooklyn Chick-Fil-A Owner-Operator Brandon J. Hurst Is Building A Legacy Beyond The Restaurant NewsBreak: Local News & Alerts"
       }
     ],
-    "Spectrum": [
+    "Panera Bread": [
       {
-        "company_name": "Spectrum",
-        "event_type": "Opening",
-        "Title": "Gruff’s Tap & Grille in Dunnellon to open under new ownership after holiday break - 352Today.com",
-        "Link": "https://352today.com/news/257752-gruffs-tap-grille-in-dunnellon-to-open-under-new-ownership-after-holiday-break/",
-        "Published": "Mon, 28 Dec 2026 16:25:38 GMT",
-        "Summary": "Gruff’s Tap & Grille in Dunnellon to open under new ownership after holiday break 352Today.com"
-      },
-      {
-        "company_name": "Spectrum",
+        "company_name": "Panera Bread",
         "event_type": "Closing",
-        "Title": "We Rock the Spectrum – North Dakota announces permanent closure - WDAY Radio",
-        "Link": "https://www.wdayradionow.com/news/local-news/we-rock-the-spectrum-north-dakota-announces-permanent-closure/",
-        "Published": "Mon, 28 Dec 2026 02:25:48 GMT",
-        "Summary": "We Rock the Spectrum – North Dakota announces permanent closure WDAY Radio"
-      },
-      {
-        "company_name": "Spectrum",
-        "event_type": "Closing",
-        "Title": "Fargo’s “We Rock the Spectrum” permanently closing - Valley News Live",
-        "Link": "https://www.valleynewslive.com/2026/12/28/fargos-we-rock-spectrum-permanently-closing/",
-        "Published": "Mon, 28 Dec 2026 00:06:00 GMT",
-        "Summary": "Fargo’s “We Rock the Spectrum” permanently closing Valley News Live"
+        "Title": "Panera Bread will close this Staten Island location before the new year - SILive.com",
+        "Link": "https://www.silive.com/dining/2026/12/panera-bread-will-close-this-staten-island-location-before-the-new-year.html",
+        "Published": "Mon, 28 Dec 2026 18:26:00 GMT",
+        "Summary": "Panera Bread will close this Staten Island location before the new year SILive.com"
       }
     ],
-    "UGG": [
+    "True Value Hardware": [
       {
-        "company_name": "UGG",
-        "event_type": "Closing",
-        "Title": "Shooting at NJ American Dream Mall leads to evacuation; police say nobody in custody - ABC11 News",
-        "Link": "https://abc11.com/story/american-dream-mall-shooting-gunfire-jd-sports-east-rutherford-new-jersey-leads-evacuation-police-say-shooter-not-custody/20199318/",
-        "Published": "Sun, 27 Dec 2026 11:37:25 GMT",
-        "Summary": "Shooting at NJ American Dream Mall leads to evacuation; police say nobody in custody ABC11 News"
+        "company_name": "True Value Hardware",
+        "event_type": "Opening",
+        "Title": "True Value Hardware to close, Scottdale Business Commons on the horizon - Moody on the Market",
+        "Link": "https://www.moodyonthemarket.com/true-value-hardware-to-close-scottdale-business-commons-on-the-horizon/",
+        "Published": "Wed, 30 Dec 2026 01:04:43 GMT",
+        "Summary": "True Value Hardware to close, Scottdale Business Commons on the horizon Moody on the Market"
       }
     ],
-    "Wayfair": [
+    "Trimble": [
       {
-        "company_name": "Wayfair",
+        "company_name": "Trimble",
         "event_type": "Opening",
-        "Title": "San Francisco Finalizes $4.5 Million Deal to Buy Post and Larkin Site for Lower Nob Hill Park - NewsBreak: Local News & Alerts",
-        "Link": "https://www.newsbreak.com/news/5093938647511-san-francisco-finalizes-4-5-million-deal-to-buy-post-and-larkin-site-for-lower-nob-hill-park",
-        "Published": "Sun, 27 Dec 2026 18:21:02 GMT",
-        "Summary": "San Francisco Finalizes $4.5 Million Deal to Buy Post and Larkin Site for Lower Nob Hill Park NewsBreak: Local News & Alerts"
+        "Title": "Louisville fans get latest Seth Trimble injury update ahead of Virginia Tech showdown - Big Red Louie",
+        "Link": "https://bigredlouie.com/louisville-fans-get-latest-seth-trimble-injury-update-ahead-of-virginia-tech-showdown-",
+        "Published": "Tue, 29 Dec 2026 17:16:09 GMT",
+        "Summary": "Louisville fans get latest Seth Trimble injury update ahead of Virginia Tech showdown Big Red Louie"
+      }
+    ],
+    "Steve Madden": [
+      {
+        "company_name": "Steve Madden",
+        "event_type": "Opening",
+        "Title": "Ulta Beauty, Birkenstock and Steve Madden Join TikTok Shop as Creators Drive $1B Holiday Frenzy - Fashion Times UK",
+        "Link": "https://www.fashiontimes.co.uk/tiktok-shop-creators-drive-billion-dollar-sales-1769947",
+        "Published": "Tue, 29 Dec 2026 00:03:46 GMT",
+        "Summary": "Ulta Beauty, Birkenstock and Steve Madden Join TikTok Shop as Creators Drive $1B Holiday Frenzy Fashion Times UK"
+      }
+    ],
+    "WSS": [
+      {
+        "company_name": "WSS",
+        "event_type": "Closing",
+        "Title": "Champs Sports - yespress.io",
+        "Link": "https://yespress.io/champs-sports",
+        "Published": "Tue, 29 Dec 2026 16:59:35 GMT",
+        "Summary": "Champs Sports yespress.io"
       }
     ]
   }
