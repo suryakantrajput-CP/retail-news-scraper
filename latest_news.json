@@ -1,6 +1,26 @@
 {
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "data": {
+    "Boost Mobile": [
+      {
+        "company_name": "Boost Mobile",
+        "event_type": "Opening",
+        "Title": "DeKalb businesses that opened in 2026 - Shaw Local",
+        "Link": "https://www.shawlocal.com/daily-chronicle/2026/12/31/dekalb-businesses-that-opened-in-2026/",
+        "Published": "Thu, 31 Dec 2026 22:12:14 GMT",
+        "Summary": "DeKalb businesses that opened in 2026 Shaw Local"
+      }
+    ],
+    "Carhartt": [
+      {
+        "company_name": "Carhartt",
+        "event_type": "Closing",
+        "Title": "Carhartt's Quilted Heavyweight Jacket Is on Sale for as Low as $75 at Amazon - AOL.co.uk",
+        "Link": "https://www.aol.co.uk/articles/carhartts-quilted-heavyweight-jacket-sale-133000000.html",
+        "Published": "Thu, 31 Dec 2026 13:30:00 GMT",
+        "Summary": "Carhartt's Quilted Heavyweight Jacket Is on Sale for as Low as $75 at Amazon AOL.co.uk"
+      }
+    ],
     "Cohen's Fashion Optical": [
       {
         "company_name": "Cohen's Fashion Optical",
@@ -11,88 +31,22 @@
         "Summary": "Kay Jewelers joins retailers leaving Stamford Town Center for SoNo Stamford Advocate"
       }
     ],
-    "Disney Store": [
-      {
-        "company_name": "Disney Store",
-        "event_type": "Closing",
-        "Title": "Another Disney Springs Store Is Closing PERMANENTLY - Disney Food Blog",
-        "Link": "https://www.disneyfoodblog.com/2026/12/29/another-disney-springs-store-is-closing-permanently/",
-        "Published": "Tue, 29 Dec 2026 15:56:38 GMT",
-        "Summary": "Another Disney Springs Store Is Closing PERMANENTLY Disney Food Blog"
-      }
-    ],
-    "J.Crew": [
-      {
-        "company_name": "J.Crew",
-        "event_type": "Opening",
-        "Title": "What's Opening In Middlesex Co. In 2027? New Restaurants, Stores On The Way - Patch",
-        "Link": "https://patch.com/new-jersey/southbrunswick/whats-opening-middlesex-co-2027-new-restaurants-stores-way",
-        "Published": "Tue, 29 Dec 2026 15:17:54 GMT",
-        "Summary": "What's Opening In Middlesex Co. In 2027? New Restaurants, Stores On The Way Patch"
-      }
-    ],
-    "Jersey Mike's Subs": [
-      {
-        "company_name": "Jersey Mike's Subs",
-        "event_type": "Opening",
-        "Title": "Jersey Mike's Subs now open on Parmer Lane in Cedar Park - Community Impact",
-        "Link": "https://communityimpact.com/cedar-park/dining/jersey-mike-s-subs-now-open-on-parmer-lane-in-cedar-park/",
-        "Published": "Thu, 31 Dec 2026 03:00:00 GMT",
-        "Summary": "Jersey Mike's Subs now open on Parmer Lane in Cedar Park Community Impact"
-      }
-    ],
-    "Jersey Mike's": [
-      {
-        "company_name": "Jersey Mike's",
-        "event_type": "Opening",
-        "Title": "Jersey Mike’s Franchisee Setting Up Shop in North Dallas Shopping Center - Whatnow",
-        "Link": "https://whatnow.com/dallas/restaurants/jersey-mikes-franchisee-setting-up-shop-in-north-dallas-shopping-center/",
-        "Published": "Tue, 29 Dec 2026 18:02:17 GMT",
-        "Summary": "Jersey Mike’s Franchisee Setting Up Shop in North Dallas Shopping Center Whatnow"
-      },
-      {
-        "company_name": "Jersey Mike's",
-        "event_type": "Opening",
-        "Title": "Jersey Mike's Subs now open on Parmer Lane in Cedar Park - Community Impact",
-        "Link": "https://communityimpact.com/cedar-park/dining/jersey-mike-s-subs-now-open-on-parmer-lane-in-cedar-park/",
-        "Published": "Thu, 31 Dec 2026 03:00:00 GMT",
-        "Summary": "Jersey Mike's Subs now open on Parmer Lane in Cedar Park Community Impact"
-      }
-    ],
-    "LensCrafters": [
-      {
-        "company_name": "LensCrafters",
-        "event_type": "Opening",
-        "Title": "Retailer files $600K renovation plan as North Star Mall's tenant lineup shifts - The Business Journals",
-        "Link": "https://www.bizjournals.com/sanantonio/news/2026/12/29/eyewear-retailer-files-plans-remodel-construction.html",
-        "Published": "Tue, 29 Dec 2026 17:54:00 GMT",
-        "Summary": "Retailer files $600K renovation plan as North Star Mall's tenant lineup shifts The Business Journals"
-      }
-    ],
     "Gap": [
       {
         "company_name": "Gap",
         "event_type": "Opening",
-        "Title": "Solar Yearbook 2026: UK solar breaks records as balcony PV opens new market - pv magazine Global",
-        "Link": "https://www.pv-magazine.com/2026/12/29/solar-yearbook-2026-uk-solar-breaks-records-as-balcony-pv-opens-new-market/",
-        "Published": "Tue, 29 Dec 2026 10:07:18 GMT",
-        "Summary": "Solar Yearbook 2026: UK solar breaks records as balcony PV opens new market pv magazine Global"
+        "Title": "Arsenal come from behind at Fulham to open six-point gap - Yahoo Sports",
+        "Link": "https://sports.yahoo.com/soccer/articles/fulham-x-arsenal-highlights-summary-195700669.html",
+        "Published": "Wed, 30 Dec 2026 19:57:00 GMT",
+        "Summary": "Arsenal come from behind at Fulham to open six-point gap Yahoo Sports"
       },
       {
         "company_name": "Gap",
         "event_type": "Closing",
-        "Title": "Vons, TJ Max, See's, Gap, Chick-fil-A Among CA Retail Closures To Watch In 2027: - Patch",
+        "Title": "Vons, TJ Max, See's, Gap, Chick-fil-A Among CA Retail Closures To Watch In 2027 - Patch",
         "Link": "https://patch.com/california/walnutcreek/vons-tj-max-sees-gap-chick-fil-among-ca-retail-closures-watch-2027",
         "Published": "Wed, 30 Dec 2026 22:36:30 GMT",
-        "Summary": "Vons, TJ Max, See's, Gap, Chick-fil-A Among CA Retail Closures To Watch In 2027: Patch"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Apple iPhone 18e May Boast Key Camera Upgrade, Closing Gap With iPhone 18 - Forbes",
-        "Link": "https://www.forbes.com/sites/davidphelan/2026/12/30/apple-iphone-18e-may-boast-key-camera-upgrade-closing-gap-with-iphone-18/",
-        "Published": "Wed, 30 Dec 2026 17:45:01 GMT",
-        "Summary": "Apple iPhone 18e May Boast Key Camera Upgrade, Closing Gap With iPhone 18 Forbes"
+        "Summary": "Vons, TJ Max, See's, Gap, Chick-fil-A Among CA Retail Closures To Watch In 2027 Patch"
       },
       {
         "company_name": "Gap",
@@ -105,46 +59,72 @@
       {
         "company_name": "Gap",
         "event_type": "Closing",
-        "Title": "Why Electronics Buyers Still Struggle with Unstructured Supplier Data — and How Hybrid AI Is Closing the Gap - AsiaTechDaily",
-        "Link": "https://asiatechdaily.com/why-electronics-buyers-still-struggle-with-unstructured-supplier-data-and-how-hy",
-        "Published": "Wed, 30 Dec 2026 14:11:34 GMT",
-        "Summary": "Why Electronics Buyers Still Struggle with Unstructured Supplier Data — and How Hybrid AI Is Closing the Gap AsiaTechDaily"
+        "Title": "‘Closing the Fulfillment Gap’ is the Must-Read for the ‘Season of Shift’ - LAmag",
+        "Link": "https://lamag.com/books/closing-the-fulfillment-gap-is-the-must-read-for-the-season-of-shift/",
+        "Published": "Thu, 31 Dec 2026 22:50:16 GMT",
+        "Summary": "‘Closing the Fulfillment Gap’ is the Must-Read for the ‘Season of Shift’ LAmag"
       },
       {
         "company_name": "Gap",
         "event_type": "Closing",
-        "Title": "Could Closing the Gap to Asset Value Matter as Much as the Dividend for Dream Unlimited Shareholders? - kalkine.ca",
-        "Link": "https://kalkine.ca/news/dividend-stocks/could-closing-the-gap-to-asset-value-matter-as-much-as-the-dividend-for-dream-unlimited-shareholders",
-        "Published": "Wed, 30 Dec 2026 08:18:00 GMT",
-        "Summary": "Could Closing the Gap to Asset Value Matter as Much as the Dividend for Dream Unlimited Shareholders? kalkine.ca"
+        "Title": "From PDFs to Shipments: Closing the Execution Gap in Cross-Border China Trade - AsiaTechDaily",
+        "Link": "https://asiatechdaily.com/from-pdfs-to-shipments-closing-the-execution-gap-in-cross-border-china-trade",
+        "Published": "Thu, 31 Dec 2026 14:17:39 GMT",
+        "Summary": "From PDFs to Shipments: Closing the Execution Gap in Cross-Border China Trade AsiaTechDaily"
+      }
+    ],
+    "Jersey Mike's": [
+      {
+        "company_name": "Jersey Mike's",
+        "event_type": "Opening",
+        "Title": "Jersey Mike's Subs Opens New Cedar Park Shop on Parmer Lane - Hoodline",
+        "Link": "https://hoodline.com/2026/12/jersey-mike-s-subs-opens-new-cedar-park-shop-on-parmer-lane/",
+        "Published": "Thu, 31 Dec 2026 13:58:52 GMT",
+        "Summary": "Jersey Mike's Subs Opens New Cedar Park Shop on Parmer Lane Hoodline"
       },
       {
-        "company_name": "Gap",
+        "company_name": "Jersey Mike's",
+        "event_type": "Opening",
+        "Title": "Jersey Mike's Subs now open on Parmer Lane in Cedar Park - Community Impact",
+        "Link": "https://communityimpact.com/cedar-park/dining/jersey-mike-s-subs-now-open-on-parmer-lane-in-cedar-park/",
+        "Published": "Thu, 31 Dec 2026 03:00:00 GMT",
+        "Summary": "Jersey Mike's Subs now open on Parmer Lane in Cedar Park Community Impact"
+      }
+    ],
+    "Jersey Mike's Subs": [
+      {
+        "company_name": "Jersey Mike's Subs",
+        "event_type": "Opening",
+        "Title": "Kewanee to get Jersey Mike’s Subs restaurant this spring - Kewanee Voice",
+        "Link": "https://kewaneevoice.com/kewanee-to-get-jersey-mikes-subs-restaurant-this-spring/",
+        "Published": "Thu, 31 Dec 2026 14:15:54 GMT",
+        "Summary": "Kewanee to get Jersey Mike’s Subs restaurant this spring Kewanee Voice"
+      },
+      {
+        "company_name": "Jersey Mike's Subs",
+        "event_type": "Opening",
+        "Title": "Jersey Mike's Subs Opens New Cedar Park Shop on Parmer Lane - Hoodline",
+        "Link": "https://hoodline.com/2026/12/jersey-mike-s-subs-opens-new-cedar-park-shop-on-parmer-lane/",
+        "Published": "Thu, 31 Dec 2026 13:58:52 GMT",
+        "Summary": "Jersey Mike's Subs Opens New Cedar Park Shop on Parmer Lane Hoodline"
+      },
+      {
+        "company_name": "Jersey Mike's Subs",
+        "event_type": "Opening",
+        "Title": "Jersey Mike's Subs now open on Parmer Lane in Cedar Park - Community Impact",
+        "Link": "https://communityimpact.com/cedar-park/dining/jersey-mike-s-subs-now-open-on-parmer-lane-in-cedar-park/",
+        "Published": "Thu, 31 Dec 2026 03:00:00 GMT",
+        "Summary": "Jersey Mike's Subs now open on Parmer Lane in Cedar Park Community Impact"
+      }
+    ],
+    "The Dump": [
+      {
+        "company_name": "The Dump",
         "event_type": "Closing",
-        "Title": "Gap is shuttering stores and laying off staff in the new year - Yahoo Finance",
-        "Link": "https://finance.yahoo.com/markets/stocks/articles/gap-shuttering-stores-laying-off-150628464.html",
-        "Published": "Tue, 29 Dec 2026 15:06:28 GMT",
-        "Summary": "Gap is shuttering stores and laying off staff in the new year Yahoo Finance"
-      }
-    ],
-    "Steve Madden": [
-      {
-        "company_name": "Steve Madden",
-        "event_type": "Opening",
-        "Title": "Ulta Beauty, Birkenstock and Steve Madden Join TikTok Shop as Creators Drive $1B Holiday Frenzy - Fashion Times UK",
-        "Link": "https://www.fashiontimes.co.uk/tiktok-shop-creators-drive-billion-dollar-sales-1769947",
-        "Published": "Tue, 29 Dec 2026 00:03:46 GMT",
-        "Summary": "Ulta Beauty, Birkenstock and Steve Madden Join TikTok Shop as Creators Drive $1B Holiday Frenzy Fashion Times UK"
-      }
-    ],
-    "Trimble": [
-      {
-        "company_name": "Trimble",
-        "event_type": "Opening",
-        "Title": "Louisville fans get latest Seth Trimble injury update ahead of Virginia Tech showdown - Big Red Louie",
-        "Link": "https://bigredlouie.com/louisville-fans-get-latest-seth-trimble-injury-update-ahead-of-virginia-tech-showdown-",
-        "Published": "Tue, 29 Dec 2026 17:16:09 GMT",
-        "Summary": "Louisville fans get latest Seth Trimble injury update ahead of Virginia Tech showdown Big Red Louie"
+        "Title": "Dump truck crashes into building in Clarksville causing road closures, 1 person injured - WZTV",
+        "Link": "https://fox17.com/news/local/dump-truck-crashes-into-building-in-clarksville-causing-road-closures-1-person-injured",
+        "Published": "Thu, 31 Dec 2026 19:08:24 GMT",
+        "Summary": "Dump truck crashes into building in Clarksville causing road closures, 1 person injured WZTV"
       }
     ],
     "True Value Hardware": [
@@ -157,6 +137,16 @@
         "Summary": "True Value Hardware to close, Scottdale Business Commons on the horizon Moody on the Market"
       }
     ],
+    "Verizon Wireless": [
+      {
+        "company_name": "Verizon Wireless",
+        "event_type": "Closing",
+        "Title": "Verizon Buys Fidium for $6.5B, Adds $1.5B Spectrum - shattered.io",
+        "Link": "https://shattered.io/verizon-fidium-6-5-billion-array-spectrum-1-5-billion-dec-31/",
+        "Published": "Thu, 31 Dec 2026 04:00:43 GMT",
+        "Summary": "Verizon Buys Fidium for $6.5B, Adds $1.5B Spectrum shattered.io"
+      }
+    ],
     "W Hotels": [
       {
         "company_name": "W Hotels",
@@ -167,14 +157,32 @@
         "Summary": "Morrisons is Closing 36 Supermarkets in 2027: Full List of Closures Time Out Worldwide"
       }
     ],
-    "WSS": [
+    "Wayfair": [
       {
-        "company_name": "WSS",
+        "company_name": "Wayfair",
+        "event_type": "Opening",
+        "Title": "Monmouth County Gets Dave's Hot Chicken, Cheessteaks, Wayfair Outlet Among Recent Openings - Shore News Network",
+        "Link": "https://www.shorenewsnetwork.com/monmouth-county-gets-daves-hot-chicken-cheessteaks-wayfair-outlet/",
+        "Published": "Thu, 31 Dec 2026 13:57:25 GMT",
+        "Summary": "Monmouth County Gets Dave's Hot Chicken, Cheessteaks, Wayfair Outlet Among Recent Openings Shore News Network"
+      },
+      {
+        "company_name": "Wayfair",
         "event_type": "Closing",
-        "Title": "Champs Sports - yespress.io",
-        "Link": "https://yespress.io/champs-sports",
-        "Published": "Tue, 29 Dec 2026 16:59:35 GMT",
-        "Summary": "Champs Sports yespress.io"
+        "Title": "Monmouth County Gets Dave's Hot Chicken, Cheessteaks, Wayfair Outlet Among Recent Openings - Shore News Network",
+        "Link": "https://www.shorenewsnetwork.com/monmouth-county-gets-daves-hot-chicken-cheessteaks-wayfair-outlet/",
+        "Published": "Thu, 31 Dec 2026 13:57:25 GMT",
+        "Summary": "Monmouth County Gets Dave's Hot Chicken, Cheessteaks, Wayfair Outlet Among Recent Openings Shore News Network"
+      }
+    ],
+    "World Market": [
+      {
+        "company_name": "World Market",
+        "event_type": "Closing",
+        "Title": "Screw-Cap Threaded Closures Market Demand Advances Toward 2035 as Packaged Consumption Expands - IndexBox",
+        "Link": "https://www.indexbox.io/blog/screw-cap-threaded-closures-market-demand-advances-toward-2035-as-packaged-consumption-expands/",
+        "Published": "Thu, 31 Dec 2026 12:36:19 GMT",
+        "Summary": "Screw-Cap Threaded Closures Market Demand Advances Toward 2035 as Packaged Consumption Expands IndexBox"
       }
     ]
   }
