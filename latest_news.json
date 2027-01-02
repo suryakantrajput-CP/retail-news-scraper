@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "data": {
     "Boost Mobile": [
       {
@@ -11,51 +11,27 @@
         "Summary": "DeKalb businesses that opened in 2026 Shaw Local"
       }
     ],
-    "Carhartt": [
+    "DoDo": [
       {
-        "company_name": "Carhartt",
+        "company_name": "DoDo",
         "event_type": "Closing",
-        "Title": "Carhartt's Quilted Heavyweight Jacket Is on Sale for as Low as $75 at Amazon - AOL.co.uk",
-        "Link": "https://www.aol.co.uk/articles/carhartts-quilted-heavyweight-jacket-sale-133000000.html",
-        "Published": "Thu, 31 Dec 2026 13:30:00 GMT",
-        "Summary": "Carhartt's Quilted Heavyweight Jacket Is on Sale for as Low as $75 at Amazon AOL.co.uk"
+        "Title": "Pre-match Marsaxlokk FC vs Tarxien Rainbows, Closing Malta Round 2 - BeSoccer Livescore",
+        "Link": "https://www.besoccer.com/match/tarxien-rainbows/marsaxlokk-fc/2026257941/preview",
+        "Published": "Fri, 01 Jan 2027 05:07:29 GMT",
+        "Summary": "Pre-match Marsaxlokk FC vs Tarxien Rainbows, Closing Malta Round 2 BeSoccer Livescore"
       }
     ],
-    "Cohen's Fashion Optical": [
+    "J.Crew": [
       {
-        "company_name": "Cohen's Fashion Optical",
-        "event_type": "Closing",
-        "Title": "Kay Jewelers joins retailers leaving Stamford Town Center for SoNo - Stamford Advocate",
-        "Link": "https://www.stamfordadvocate.com/business/article/kay-jewelers-closes-stamford-town-center-sono-22603400.php",
-        "Published": "Wed, 30 Dec 2026 22:42:13 GMT",
-        "Summary": "Kay Jewelers joins retailers leaving Stamford Town Center for SoNo Stamford Advocate"
+        "company_name": "J.Crew",
+        "event_type": "Opening",
+        "Title": "🛒 Several New York Customer Service & Retail Roles From $17–$115K - NewsBreak: Local News & Alerts",
+        "Link": "https://www.newsbreak.com/new-york-ny-daily-brief-372334867/5098010926617-several-new-york-customer-service-retail-roles-from-17-115k",
+        "Published": "Thu, 31 Dec 2026 04:10:00 GMT",
+        "Summary": "🛒 Several New York Customer Service & Retail Roles From $17–$115K NewsBreak: Local News & Alerts"
       }
     ],
     "Gap": [
-      {
-        "company_name": "Gap",
-        "event_type": "Opening",
-        "Title": "Arsenal come from behind at Fulham to open six-point gap - Yahoo Sports",
-        "Link": "https://sports.yahoo.com/soccer/articles/fulham-x-arsenal-highlights-summary-195700669.html",
-        "Published": "Wed, 30 Dec 2026 19:57:00 GMT",
-        "Summary": "Arsenal come from behind at Fulham to open six-point gap Yahoo Sports"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Vons, TJ Max, See's, Gap, Chick-fil-A Among CA Retail Closures To Watch In 2027 - Patch",
-        "Link": "https://patch.com/california/walnutcreek/vons-tj-max-sees-gap-chick-fil-among-ca-retail-closures-watch-2027",
-        "Published": "Wed, 30 Dec 2026 22:36:30 GMT",
-        "Summary": "Vons, TJ Max, See's, Gap, Chick-fil-A Among CA Retail Closures To Watch In 2027 Patch"
-      },
-      {
-        "company_name": "Gap",
-        "event_type": "Closing",
-        "Title": "Gap to close stores and lay off 215 workers in 2027 as retailer restructures business - The American Bazaar",
-        "Link": "https://americanbazaaronline.com/2026/12/30/gap-to-close-stores-and-lay-off-215-workers-in-2027-495683/",
-        "Published": "Wed, 30 Dec 2026 16:54:28 GMT",
-        "Summary": "Gap to close stores and lay off 215 workers in 2027 as retailer restructures business The American Bazaar"
-      },
       {
         "company_name": "Gap",
         "event_type": "Closing",
@@ -67,10 +43,18 @@
       {
         "company_name": "Gap",
         "event_type": "Closing",
-        "Title": "From PDFs to Shipments: Closing the Execution Gap in Cross-Border China Trade - AsiaTechDaily",
-        "Link": "https://asiatechdaily.com/from-pdfs-to-shipments-closing-the-execution-gap-in-cross-border-china-trade",
-        "Published": "Thu, 31 Dec 2026 14:17:39 GMT",
-        "Summary": "From PDFs to Shipments: Closing the Execution Gap in Cross-Border China Trade AsiaTechDaily"
+        "Title": "Long-Life Systems, Short-Life Silicon: Closing the Obsolescence Gap - EE Times",
+        "Link": "https://www.eetimes.com/long-life-systems-short-life-silicon-closing-the-obsolescence-gap/",
+        "Published": "Fri, 01 Jan 2027 14:01:15 GMT",
+        "Summary": "Long-Life Systems, Short-Life Silicon: Closing the Obsolescence Gap EE Times"
+      },
+      {
+        "company_name": "Gap",
+        "event_type": "Closing",
+        "Title": "Specialist engineering is the solution to closing the UK's gap between data centre ambition and delivery - Data Centre Solutions",
+        "Link": "https://datacentre.solutions/blogs/25480-specialist-engineering-is-the-solution-to-closing-the-uks-gap-between-data-centre-ambition-and-delivery",
+        "Published": "Fri, 01 Jan 2027 10:55:05 GMT",
+        "Summary": "Specialist engineering is the solution to closing the UK's gap between data centre ambition and delivery Data Centre Solutions"
       }
     ],
     "Jersey Mike's": [
@@ -89,6 +73,14 @@
         "Link": "https://communityimpact.com/cedar-park/dining/jersey-mike-s-subs-now-open-on-parmer-lane-in-cedar-park/",
         "Published": "Thu, 31 Dec 2026 03:00:00 GMT",
         "Summary": "Jersey Mike's Subs now open on Parmer Lane in Cedar Park Community Impact"
+      },
+      {
+        "company_name": "Jersey Mike's",
+        "event_type": "Opening",
+        "Title": "New Jersey Mike’s location coming to Holyoke - Western Mass News",
+        "Link": "https://www.westernmassnews.com/2027/01/01/new-jersey-mikes-location-coming-holyoke/",
+        "Published": "Fri, 01 Jan 2027 18:33:00 GMT",
+        "Summary": "New Jersey Mike’s location coming to Holyoke Western Mass News"
       }
     ],
     "Jersey Mike's Subs": [
@@ -115,6 +107,14 @@
         "Link": "https://communityimpact.com/cedar-park/dining/jersey-mike-s-subs-now-open-on-parmer-lane-in-cedar-park/",
         "Published": "Thu, 31 Dec 2026 03:00:00 GMT",
         "Summary": "Jersey Mike's Subs now open on Parmer Lane in Cedar Park Community Impact"
+      },
+      {
+        "company_name": "Jersey Mike's Subs",
+        "event_type": "Closing",
+        "Title": "Rockford-area restaurant closures and openings in 2026 - Rock River Current",
+        "Link": "https://www.rockrivercurrent.com/2026/12/rockford-area-restaurant-closures-and-openings-in-2026/",
+        "Published": "Thu, 31 Dec 2026 20:06:42 GMT",
+        "Summary": "Rockford-area restaurant closures and openings in 2026 Rock River Current"
       }
     ],
     "The Dump": [
@@ -123,18 +123,8 @@
         "event_type": "Closing",
         "Title": "Dump truck crashes into building in Clarksville causing road closures, 1 person injured - WZTV",
         "Link": "https://fox17.com/news/local/dump-truck-crashes-into-building-in-clarksville-causing-road-closures-1-person-injured",
-        "Published": "Thu, 31 Dec 2026 19:08:24 GMT",
+        "Published": "Thu, 31 Dec 2026 19:09:36 GMT",
         "Summary": "Dump truck crashes into building in Clarksville causing road closures, 1 person injured WZTV"
-      }
-    ],
-    "True Value Hardware": [
-      {
-        "company_name": "True Value Hardware",
-        "event_type": "Opening",
-        "Title": "True Value Hardware to close, Scottdale Business Commons on the horizon - Moody on the Market",
-        "Link": "https://www.moodyonthemarket.com/true-value-hardware-to-close-scottdale-business-commons-on-the-horizon/",
-        "Published": "Wed, 30 Dec 2026 01:04:43 GMT",
-        "Summary": "True Value Hardware to close, Scottdale Business Commons on the horizon Moody on the Market"
       }
     ],
     "Verizon Wireless": [
@@ -147,16 +137,6 @@
         "Summary": "Verizon Buys Fidium for $6.5B, Adds $1.5B Spectrum shattered.io"
       }
     ],
-    "W Hotels": [
-      {
-        "company_name": "W Hotels",
-        "event_type": "Closing",
-        "Title": "Morrisons is Closing 36 Supermarkets in 2027: Full List of Closures - Time Out Worldwide",
-        "Link": "https://www.timeout.com/uk/news/morrisons-supermarket-closures-2027-list-123026",
-        "Published": "Wed, 30 Dec 2026 13:46:00 GMT",
-        "Summary": "Morrisons is Closing 36 Supermarkets in 2027: Full List of Closures Time Out Worldwide"
-      }
-    ],
     "Wayfair": [
       {
         "company_name": "Wayfair",
@@ -165,24 +145,6 @@
         "Link": "https://www.shorenewsnetwork.com/monmouth-county-gets-daves-hot-chicken-cheessteaks-wayfair-outlet/",
         "Published": "Thu, 31 Dec 2026 13:57:25 GMT",
         "Summary": "Monmouth County Gets Dave's Hot Chicken, Cheessteaks, Wayfair Outlet Among Recent Openings Shore News Network"
-      },
-      {
-        "company_name": "Wayfair",
-        "event_type": "Closing",
-        "Title": "Monmouth County Gets Dave's Hot Chicken, Cheessteaks, Wayfair Outlet Among Recent Openings - Shore News Network",
-        "Link": "https://www.shorenewsnetwork.com/monmouth-county-gets-daves-hot-chicken-cheessteaks-wayfair-outlet/",
-        "Published": "Thu, 31 Dec 2026 13:57:25 GMT",
-        "Summary": "Monmouth County Gets Dave's Hot Chicken, Cheessteaks, Wayfair Outlet Among Recent Openings Shore News Network"
-      }
-    ],
-    "World Market": [
-      {
-        "company_name": "World Market",
-        "event_type": "Closing",
-        "Title": "Screw-Cap Threaded Closures Market Demand Advances Toward 2035 as Packaged Consumption Expands - IndexBox",
-        "Link": "https://www.indexbox.io/blog/screw-cap-threaded-closures-market-demand-advances-toward-2035-as-packaged-consumption-expands/",
-        "Published": "Thu, 31 Dec 2026 12:36:19 GMT",
-        "Summary": "Screw-Cap Threaded Closures Market Demand Advances Toward 2035 as Packaged Consumption Expands IndexBox"
       }
     ]
   }
